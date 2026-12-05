@@ -17,12 +17,11 @@ Use this skill when asked to update this fork from the original
 3. If the user has asked to sync, use the guarded script:
 
    ```sh
-   .opencode/skills/sync-upstream-fork/scripts/sync-upstream-main.sh
+   .agents/skills/sync-upstream-fork/scripts/sync-upstream-main.sh
    ```
 
    It requires a clean working tree, fetches both `main` branches, creates a
-   dated branch from `origin/main`, and merges `upstream/main`. It does not push
-   or create a pull request.
+   dated branch from `origin/main`, and merges `upstream/main`.
 4. If the script stops because the working tree is dirty, stop and explain
    what it found. Do not stash, delete, or move those changes without asking.
 
@@ -41,6 +40,8 @@ Use this skill when asked to update this fork from the original
   side blindly.
 - If a conflict needs a product or deployment decision, stop and ask the user.
   Do not silently drop fork-only commits or behavior.
+- If conflicts are resolved, finish the merge commit and continue with
+  validation and publication; do not restart the merge script.
 
 ## Validation and delivery
 
@@ -50,4 +51,14 @@ Use this skill when asked to update this fork from the original
 3. Report any checks that could not be run. Do not claim ARM64 compatibility
    was verified without a successful ARM64 build.
 4. Summarize the upstream/fork commit counts, conflict resolutions, and
-   validation results. Push the branch or open a PR only when the user asks.
+   validation results.
+5. After checks finish, publish automatically with:
+
+   ```sh
+   .agents/skills/sync-upstream-fork/scripts/sync-upstream-main.sh --publish <branch-name>
+   ```
+
+   This pushes the branch to `origin` and creates a PR targeting `origin/main`
+   using `gh`. If a PR already exists, it updates the branch and reports the
+   existing PR. If `gh` is unavailable or unauthenticated, stop and explain
+   what the user needs to configure; do not silently skip publication.

@@ -6,14 +6,22 @@ readonly UPSTREAM_URL="https://github.com/5etools-mirror-3/5etools-2014-src.git"
 usage() {
 	cat <<'EOF'
 Usage: sync-upstream-main.sh [branch-name]
+       sync-upstream-main.sh --publish [branch-name]
 
-Fetches origin/main and upstream/main, creates a new sync branch from
-origin/main, then merges upstream/main. Requires a clean working tree.
-Does not push or create a pull request.
+Default mode fetches origin/main and upstream/main, creates a branch from
+origin/main, then merges upstream/main. After validation, --publish pushes the
+branch and creates or updates a pull request against origin/main.
 
-If no branch name is provided, uses sync/upstream-YYYYMMDD.
+If no branch name is provided in default mode, uses sync/upstream-YYYYMMDD.
+In --publish mode, the current branch is used if no name is provided.
 EOF
 }
+
+mode="sync"
+if [[ "${1:-}" == "--publish" ]]; then
+	mode="publish"
+	shift
+fi
 
 if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
 	usage
@@ -67,6 +75,67 @@ else
 	git remote add upstream "$UPSTREAM_URL"
 fi
 
+if [[ "$mode" == "publish" ]]; then
+	current_branch=$(git branch --show-current)
+	branch_name="${1:-$current_branch}"
+	if [[ -z "$branch_name" || "$branch_name" != "$current_branch" ]]; then
+		echo "Error: publish must run on the target branch (currently: ${current_branch:-detached HEAD})." >&2
+		exit 2
+	fi
+
+	case "$origin_url" in
+		https://github.com/*) origin_repo="${origin_url#https://github.com/}" ;;
+		ssh://git@github.com/*) origin_repo="${origin_url#ssh://git@github.com/}" ;;
+		git@github.com:*) origin_repo="${origin_url#git@github.com:}" ;;
+		*)
+			echo "Error: cannot determine the GitHub repository from origin: $origin_url" >&2
+			exit 2
+			;;
+	esac
+	origin_repo="${origin_repo%.git}"
+	if [[ ! "$origin_repo" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]; then
+		echo "Error: unexpected GitHub origin repository path: $origin_repo" >&2
+		exit 2
+	fi
+
+	if ! command -v gh >/dev/null 2>&1 || ! gh auth status --hostname github.com >/dev/null 2>&1; then
+		echo "Error: GitHub CLI (gh) must be installed and authenticated to publish." >&2
+		exit 2
+	fi
+
+	echo "Refreshing origin/main..."
+	git fetch origin main:refs/remotes/origin/main
+	ahead_count=$(git rev-list --count "origin/main..$branch_name")
+	if [[ "$ahead_count" -eq 0 ]]; then
+		echo "Error: $branch_name has no commits to propose against origin/main." >&2
+		exit 2
+	fi
+
+	git diff --check origin/main...HEAD
+	echo "Pushing $branch_name to origin..."
+	git push --set-upstream origin "$branch_name"
+
+	if pull_request_url=$(gh pr view "$branch_name" --repo "$origin_repo" --json url --jq .url 2>/dev/null); then
+		echo "Pull request already exists: $pull_request_url"
+		exit 0
+	fi
+
+	echo "Creating pull request in $origin_repo..."
+	gh pr create \
+		--repo "$origin_repo" \
+		--base main \
+		--head "$branch_name" \
+		--title "Merge upstream main into fork" \
+		--body "## Summary
+- Merge upstream/main into this fork.
+- Preserve fork-specific functionality, including ARM64 Docker support.
+
+## Validation
+- git diff --check passes.
+- Review CI results for project and Docker validation."
+	exit 0
+fi
+
 branch_name="${1:-sync/upstream-$(date +%Y%m%d)}"
 if ! git check-ref-format --branch "$branch_name" >/dev/null 2>&1; then
 	echo "Error: invalid branch name: $branch_name" >&2
@@ -83,6 +152,10 @@ git fetch upstream main:refs/remotes/upstream/main
 
 read -r fork_only upstream_only < <(git rev-list --left-right --count origin/main...upstream/main)
 echo "Ahead/behind before merge: $fork_only fork-only, $upstream_only upstream-only commit(s)."
+if [[ "$upstream_only" -eq 0 ]]; then
+	echo "Fork is already up to date with upstream/main; no branch or PR created."
+	exit 0
+fi
 
 echo "Creating $branch_name from origin/main..."
 git switch --create "$branch_name" origin/main
@@ -99,4 +172,5 @@ fi
 git diff --check origin/main...HEAD
 echo
 echo "Sync merge completed on $branch_name."
-echo "Review conflicts and run project/Docker validation before pushing or opening a PR."
+echo "Run relevant project/Docker validation, then push and open a PR with:"
+echo "  $0 --publish $branch_name"
