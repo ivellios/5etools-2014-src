@@ -594,7 +594,7 @@
 														{
 															"type": "item",
 															"name": "Getting the Egg",
-															"entry": "The characters need to reconnoiter the museum in search of security measures, steal the Murkmire Stone at an opportune time (see \"Stealing the Murkmire Stone\" below), and deliver it to Dr. Dannell. She'll wait for them in an alley between the museum and the Sage's Quill."
+															"entry": "The characters need to reconnoiter the museum in search of security measures, steal the Murkmire Stone at an opportune time (see \"{@area Stealing the Murkmire Stone|019|x}\" below), and deliver it to Dr. Dannell. She'll wait for them in an alley between the museum and the Sage's Quill."
 														},
 														{
 															"type": "item",
@@ -1119,7 +1119,7 @@
 													"id": "031",
 													"page": 18,
 													"entries": [
-														"A character who spends at least 1 minute studying the pedestal during the gala realizes it has an elaborate defense mechanism (see area V13)."
+														"A character who spends at least 1 minute studying the pedestal during the gala realizes it has an elaborate defense mechanism (see {@area area V13|064|x})."
 													]
 												}
 											]
@@ -2968,7 +2968,7 @@
 											"id": "099",
 											"page": 31,
 											"entries": [
-												"Entering an employee-only area requires a pass card (see \"Employee Pass Cards\" earlier in the adventure).",
+												"Entering an employee-only area requires a pass card (see \"{@area Employee Pass Cards|090|x}\" earlier in the adventure).",
 												"Security guards who encounter unauthorized individuals in employee-only areas immediately try to usher them out. If those individuals resist, the guards attempt to apprehend the intruders and take them to the holding cells ({@area area A17|0d7|x})."
 											]
 										},
@@ -4948,7 +4948,7 @@
 													"id": "0bb",
 													"page": 36,
 													"entries": [
-														"When the characters first arrive here, the tournament is in full swing. Its eight remaining participants (see the \"Tournament Participants\" sidebar) are arranged as shown in the Tournament Seating table. Between rounds of the tournament, characters are free to mingle and chat with the tournament participants."
+														"When the characters first arrive here, the tournament is in full swing. Its eight remaining participants (see the \"{@area Tournament Participants|0bd|x}\" sidebar) are arranged as shown in the Tournament Seating table. Between rounds of the tournament, characters are free to mingle and chat with the tournament participants."
 													]
 												}
 											]
@@ -5299,7 +5299,7 @@
 											"page": 39,
 											"entries": [
 												"{@i Employee-Only Area}",
-												"This area holds six jail cells and two padlocked wooden chests (see \"Wooden Chests\" below). The keys in the security office (area A16) unlock the cells and the chests. As an action, a character using thieves' tools can try to pick a lock, doing so with a successful {@dc 17} Dexterity check. If the character tries to pick the lock of a cell door from inside the cell, the check is made with disadvantage.",
+												"This area holds six jail cells and two padlocked wooden chests (see \"{@area Wooden Chests|0d8|x}\" below). The keys in the security office (area A16) unlock the cells and the chests. As an action, a character using thieves' tools can try to pick a lock, doing so with a successful {@dc 17} Dexterity check. If the character tries to pick the lock of a cell door from inside the cell, the check is made with disadvantage.",
 												{
 													"type": "entries",
 													"name": "Wooden Chests",
@@ -5337,7 +5337,7 @@
 											"page": 39,
 											"entries": [
 												"{@i Employee-Only Area}",
-												"The double door leading to the vault has cast-iron devil faces mounted on its south side. If a creature without an employee pass card comes within 10 feet of the double door, the devil faces open their mouths and breathe a 10-foot-wide, 30-foot-long line of fire down the hallway. Each creature in the line must make a {@dc 14} Dexterity saving throw, taking 10 ({@dice 3d6}) fire damage on a failed save, or half as much damage on a successful one. This trap resets at the next dawn.",
+												"The double door leading to the vault has cast-iron devil faces mounted on its south side. If a creature without an employee pass card comes within 10 feet of the double door, the devil faces open their mouths and breathe a 10-foot-wide, 30-foot-long line of fire down the hallway. Each creature in the line must make a {@dc 14} Dexterity saving throw, taking 10 ({@damage 3d6}) fire damage on a failed save, or half as much damage on a successful one. This trap resets at the next dawn.",
 												"When the characters peer into the vault for the first time, read the following:",
 												{
 													"type": "insetReadaloud",
@@ -5677,7 +5677,7 @@
 														],
 														[
 															"2",
-															"Doors and windows in the room grow biting teeth. A creature that passes through a door or window in the room must succeed on a {@dc 13} Dexterity saving throw or take 5 ({@dice 2d4}) piercing damage. A creature can take this damage only once per turn."
+															"Doors and windows in the room grow biting teeth. A creature that passes through a door or window in the room must succeed on a {@dc 13} Dexterity saving throw or take 5 ({@damage 2d4}) piercing damage. A creature can take this damage only once per turn."
 														],
 														[
 															"3",
@@ -5685,7 +5685,7 @@
 														],
 														[
 															"4",
-															"An animated shadow of the creature that caused the surge appears in its space while it is in the room. Until the creature leaves the room, immediately after it makes an ability check, an attack roll, or casts a spell on its turn, the shadow makes a melee spell attack ({@hit 4} to hit) against a random creature within 5 feet of it, dealing 5 ({@dice 2d4}) necrotic damage on a hit."
+															"An animated shadow of the creature that caused the surge appears in its space while it is in the room. Until the creature leaves the room, immediately after it makes an ability check, an attack roll, or casts a spell on its turn, the shadow makes a melee spell attack ({@hit 4} to hit) against a random creature within 5 feet of it, dealing 5 ({@damage 2d4}) necrotic damage on a hit."
 														]
 													]
 												}
@@ -7263,7 +7263,7 @@
 											"entries": [
 												"This walk-in closet contains four cabinets, each one filled with carefully organized material components.",
 												"{@b Treasure}. Characters who search the cabinets can find a material component for any 1st- or 2nd-level spell, provided the component has a value less than 1 gp. Characters also find a potion, its bubbling green liquid stained by a drop of some dark substance (octopus ink).",
-												"The alchemists in {@area area D13|116|x} concocted the potion, which functions as a {@item potion of poison} but has an additional property. When the poison effect ends, the imbiber sprouts a tentacle made of inky shadow. This shadowy tentacle lasts for 1 hour. As a bonus action, the potion's imbiber can use the tentacle to make a melee weapon attack ({@hit 4} to hit) against a creature the imbiber can see within 5 feet of itself. On a hit, the target takes 4 ({@dice 1d8}) necrotic damage."
+												"The alchemists in {@area area D13|116|x} concocted the potion, which functions as a {@item potion of poison} but has an additional property. When the poison effect ends, the imbiber sprouts a tentacle made of inky shadow. This shadowy tentacle lasts for 1 hour. As a bonus action, the potion's imbiber can use the tentacle to make a melee weapon attack ({@hit 4} to hit) against a creature the imbiber can see within 5 feet of itself. On a hit, the target takes 4 ({@damage 1d8}) necrotic damage."
 											]
 										},
 										{
@@ -7325,7 +7325,7 @@
 													"page": 50,
 													"entries": [
 														"The cloaked figures are four neutral, human {@creature Cultist||cultists} who are taking notes on the eldritch surges that occur in this area. These cultists defend themselves if attacked but otherwise pose no threat. They know Markos is performing a ritual in {@area area D27|137|x} but won't share this information until the statue is destroyed.",
-														"{@b Statue}. The statue depicts Krokulmar and was created with the aid of a {@item spell scroll} of {@spell stone shape}. Any creature that touches the statue for the first time on a turn must succeed on a {@dc 11} Wisdom saving throw or take 3 ({@dice 1d6}) psychic damage.",
+														"{@b Statue}. The statue depicts Krokulmar and was created with the aid of a {@item spell scroll} of {@spell stone shape}. Any creature that touches the statue for the first time on a turn must succeed on a {@dc 11} Wisdom saving throw or take 3 ({@damage 1d6}) psychic damage.",
 														"The statue amplifies the eldritch surges, which a character can ascertain by examining the statue and then succeeding on a {@dc 15} Intelligence ({@skill Arcana}) check. If the statue is destroyed, the eldritch surges stop occurring throughout the mansion. The statue is a Medium object with AC 17, 36 hit points, and immunity to poison and psychic damage."
 													]
 												}
@@ -7421,7 +7421,7 @@
 														"As an action, a character can make a {@dc 14} Charisma ({@skill Persuasion}) check to try to convince Markos he's being controlled. If the check fails, nothing happens and the action is wasted. If the check succeeds, Markos has disadvantage on attack rolls and ability checks until the end of his next turn as he wrestles with the possibility that he's not in control of his actions.",
 														"{@b Crystals}. As a bonus action, a character can make a {@dc 15} Intelligence ({@skill Arcana}) to ascertain the purpose of the large crystals sprouting from the floor. These crystals focus the ritual's extraplanar energy, allowing the {@creature fragment of Krokulmar|KftGV} to remain on the Material Plane long enough for it to bond with the {@creature headless body|KftGV}. A character who succeeds on the check also knows that destroying all four crystals stops the ritual. Each crystal is a Large object with AC 13, 10 hit points, vulnerability to bludgeoning and thunder damage, and immunity to poison and psychic damage.",
 														"Each time a crystal is destroyed, Markos has disadvantage on attack rolls and ability checks until the end of his next turn as he confronts the possibility that he might not be in control of his actions.",
-														"{@b Ending the Threat}. If all four crystals are destroyed, if Krokulmar or the body it's attached to drops to 0 hit points, or if Markos drops to 0 hit points before the ritual is completed, the {@creature fragment of Krokulmar|KftGV} returns to the Far Realm. Sending the fragment back to the Far Realm ends the eldritch surges in Delphi Mansion, frees Markos from Krokulmar's influence (see \"Conclusion\" below), restores {@creature Zala Morphus|KftGV} and Esquire to their former human selves, and causes the cultists in area {@dice D24} to flee."
+														"{@b Ending the Threat}. If all four crystals are destroyed, if Krokulmar or the body it's attached to drops to 0 hit points, or if Markos drops to 0 hit points before the ritual is completed, the {@creature fragment of Krokulmar|KftGV} returns to the Far Realm. Sending the fragment back to the Far Realm ends the eldritch surges in Delphi Mansion, frees Markos from Krokulmar's influence (see \"{@area Conclusion|13b|x}\" below), restores {@creature Zala Morphus|KftGV} and Esquire to their former human selves, and causes the cultists in area {@dice D24} to flee."
 													]
 												},
 												{
@@ -7577,7 +7577,7 @@
 							"id": "145",
 							"page": 55,
 							"entries": [
-								"After years of financial hardship due to their stolen fortune, the mountain dwarves of Clan Axebreaker have located the lost treasure but have been unable to access it. A representative of the clan, Varrin Axebreaker, wishes to hire the characters to learn how to access the treasure. If you're not using the Golden Vault as a patron (see \"Using the Golden Vault\" below), here are some possible ways Varrin learned about the characters:",
+								"After years of financial hardship due to their stolen fortune, the mountain dwarves of Clan Axebreaker have located the lost treasure but have been unable to access it. A representative of the clan, Varrin Axebreaker, wishes to hire the characters to learn how to access the treasure. If you're not using the Golden Vault as a patron (see \"{@area Using the Golden Vault|146|x}\" below), here are some possible ways Varrin learned about the characters:",
 								{
 									"type": "list",
 									"style": "list-hang-notitle",
@@ -7633,7 +7633,7 @@
 										"\"The catch here is the person who knows how to open the vault is rotting away in the prison of Revel's End. She's proved uncooperative with my people in the past, but I recently discovered the vault where she hid what she stole from us. I need you to question her and learn how to open the vault. How you do that is up to you; if you need to spring her from the prison in exchange for this information, please do so. I can provide you with a way in, as well as the layout of Revel's End and a few useful tricks.\""
 									]
 								},
-								"Give the players a copy of {@adventure map 4.1|KftGV|4|Map 4.1: Players' Map} (see \"The Breaker's Map\" below), and read the following text:",
+								"Give the players a copy of {@adventure map 4.1|KftGV|4|Map 4.1: Players' Map} (see \"{@area The Breaker's Map|14b|x}\" below), and read the following text:",
 								{
 									"type": "insetReadaloud",
 									"id": "14a",
@@ -9000,7 +9000,7 @@
 													]
 												},
 												"The cabinets hold enough supplies to assemble twenty {@item Healer's Kit|PHB|healer's kits}, five vials of {@item Antitoxin (vial)|PHB|antitoxin}, and various other medicines and tinctures.",
-												"Some of these substances are poisonous if ingested in the wrong proportion. A character proficient with alchemist's supplies, a poisoner's kit, an herbalist's kit, or the {@skill Medicine} skill can identify the tinctures and combine them into an ingested poison. A creature that ingests the poison must make a {@dc 13} Constitution saving throw. On a failed saving throw, it takes 10 ({@dice 3d6}) poison damage and becomes {@condition poisoned} for 1 hour. On a successful saving throw, it takes half as much damage and isn't {@condition poisoned}. In either case, the creature has painful stomach cramps until it finishes a short rest, drinks a vial of antitoxin, or is targeted by an effect that ends the {@condition poisoned} condition. If a prisoner suffers these cramps, the guards bring the prisoner to the hospital to be examined and treated. Characters disguised as guards can volunteer for or be assigned that duty."
+												"Some of these substances are poisonous if ingested in the wrong proportion. A character proficient with alchemist's supplies, a poisoner's kit, an herbalist's kit, or the {@skill Medicine} skill can identify the tinctures and combine them into an ingested poison. A creature that ingests the poison must make a {@dc 13} Constitution saving throw. On a failed saving throw, it takes 10 ({@damage 3d6}) poison damage and becomes {@condition poisoned} for 1 hour. On a successful saving throw, it takes half as much damage and isn't {@condition poisoned}. In either case, the creature has painful stomach cramps until it finishes a short rest, drinks a vial of antitoxin, or is targeted by an effect that ends the {@condition poisoned} condition. If a prisoner suffers these cramps, the guards bring the prisoner to the hospital to be examined and treated. Characters disguised as guards can volunteer for or be assigned that duty."
 											]
 										},
 										{
@@ -9334,7 +9334,7 @@
 													"id": "17f",
 													"page": 66,
 													"entries": [
-														"Members of the Absolution Council gather here to weigh the merits of releasing prisoners whom one or more council members have recommended for parole. No prisoner can receive such consideration more than once a year. Prisoners up for parole are brought to this room in manacles and given a chance to sway the council members before votes are cast. The warden (see area R21), who always attends such meetings, sits in the middle chair and casts the tiebreaking vote, if necessary."
+														"Members of the Absolution Council gather here to weigh the merits of releasing prisoners whom one or more council members have recommended for parole. No prisoner can receive such consideration more than once a year. Prisoners up for parole are brought to this room in manacles and given a chance to sway the council members before votes are cast. The warden (see {@area area R21|180|x}), who always attends such meetings, sits in the middle chair and casts the tiebreaking vote, if necessary."
 													]
 												}
 											]
@@ -9352,7 +9352,7 @@
 													"id": "181",
 													"page": 66,
 													"entries": [
-														"The calm and unflappable warden of Revel's End is Marta Marthannis, a lawful good, human {@creature mage} who speaks Common, Draconic, Dwarvish, and Orc. She wears a red robe with gold trim and keeps a ring with seven tiny keys hanging from it in one pocket. One key unlocks the warden's chest (see \"Treasure\" below); the others unlock the desk drawer and the cabinets in the warden's office ({@area area R22|184|x}).",
+														"The calm and unflappable warden of Revel's End is Marta Marthannis, a lawful good, human {@creature mage} who speaks Common, Draconic, Dwarvish, and Orc. She wears a red robe with gold trim and keeps a ring with seven tiny keys hanging from it in one pocket. One key unlocks the warden's chest (see \"{@area Treasure|183|x}\" below); the others unlock the desk drawer and the cabinets in the warden's office ({@area area R22|184|x}).",
 														"Warden Marthannis is secretly a member of the Harpers, a faction that works behind the scenes to keep power out of the hands of evildoers. In her current position, she works to keep some of the Sword Coast's worst malefactors behind bars. So far, the warden has managed to conceal her Harper affiliation from everyone else in the prison."
 													]
 												},
@@ -10022,7 +10022,7 @@
 											"id": "1a2",
 											"page": 75,
 											"entries": [
-												"Any creature that falls into Little Lockford's magma lake is likely to be killed instantly unless that creature is immune to fire damage. Any creature that enters the magma for the first time on a turn or starts its turn there takes 55 ({@dice 10d10}) fire damage."
+												"Any creature that falls into Little Lockford's magma lake is likely to be killed instantly unless that creature is immune to fire damage. Any creature that enters the magma for the first time on a turn or starts its turn there takes 55 ({@damage 10d10}) fire damage."
 											]
 										},
 										{
@@ -11495,7 +11495,7 @@
 													"page": 84,
 													"entries": [
 														"If she fled to this chamber using {@spell dimension door}, {@creature Tixie Tockworth|KftGV} (see her description and stat block at the end of the adventure) is next to the console. She has attached an experimental jet pack to her body, giving her a flying speed of 30 feet and the ability to hover. She accuses the characters of being pawns and mocks their heroics. She occasionally speaks to an imaginary friend named Poots, saying things like, \"We'll show them, Poots!\" and \"No one can stop us!\"",
-														"If Tockworth is reduced to 0 hit points, her jet pack explodes in a 20-foot-radius sphere, blowing Tockworth to smithereens. Every other creature within that sphere must succeed on a {@dc 15} Dexterity saving throw or take 16 ({@dice 3d10}) piercing damage from flying shrapnel. If the explosion occurs under the crystal dome, the dome shatters, showering creatures in the room with harmless, confetti-sized quartz particles."
+														"If Tockworth is reduced to 0 hit points, her jet pack explodes in a 20-foot-radius sphere, blowing Tockworth to smithereens. Every other creature within that sphere must succeed on a {@dc 15} Dexterity saving throw or take 16 ({@damage 3d10}) piercing damage from flying shrapnel. If the explosion occurs under the crystal dome, the dome shatters, showering creatures in the room with harmless, confetti-sized quartz particles."
 													]
 												}
 											]
@@ -11646,7 +11646,7 @@
 							"id": "1f6",
 							"page": 87,
 							"entries": [
-								"If you're not using the Golden Vault as a patron (see \"Using the Golden Vault\" below), you can use any of the following hooks to help motivate the characters:",
+								"If you're not using the Golden Vault as a patron (see \"{@area Using the Golden Vault|1f7|x}\" below), you can use any of the following hooks to help motivate the characters:",
 								{
 									"type": "list",
 									"style": "list-hang-notitle",
@@ -13453,7 +13453,7 @@
 													"entries": [
 														"The northernmost door has a \"No Trespassers!\" sign hanging on the outside of it and is nailed shut on the inside (a fact not discernible from the outside). As an action, a character can try to force open the door using brute strength, doing so with a successful {@dc 13} Strength ({@skill Athletics}) check. Breaking down the door puts the guildhouse on high alert unless a {@spell silence} spell or similar magic is used to muffle the noise.",
 														"A character who searches the door for traps can make a {@dc 12} Wisdom ({@skill Perception}) check. If the check is successful, the character notices that the doorknob is loose and attached to a vial of poison gas hidden in the door itself. As an action, a character can try to disable the trap using thieves' tools, doing so with a successful {@dc 15} Dexterity check.",
-														"Unless the trap is disabled, tugging or turning the knob causes the vial in the door to break, releasing a cloud of poisonous gas that fills a 10-foot-radius sphere centered on the door. The trap also triggers if the door is forced open. Each creature in the trap's area must make a {@dc 14} Constitution saving throw. On a failed save, the creature takes 16 ({@dice 3d10}) poison damage and is {@condition poisoned} for 1 minute; on a successful save, the creature takes half as much damage and isn't {@condition poisoned}. The trap can be triggered only once."
+														"Unless the trap is disabled, tugging or turning the knob causes the vial in the door to break, releasing a cloud of poisonous gas that fills a 10-foot-radius sphere centered on the door. The trap also triggers if the door is forced open. Each creature in the trap's area must make a {@dc 14} Constitution saving throw. On a failed save, the creature takes 16 ({@damage 3d10}) poison damage and is {@condition poisoned} for 1 minute; on a successful save, the creature takes half as much damage and isn't {@condition poisoned}. The trap can be triggered only once."
 													]
 												},
 												{
@@ -13932,7 +13932,7 @@
 														"This tower chamber is lit by a pewter chandelier suspended from beams that support a conical roof. A cluttered writing desk and a padded chair are positioned opposite the descending staircase. A gold-framed painting of a beautiful, well-dressed man hangs in a shallow alcove near the top of the stairs."
 													]
 												},
-												"Characters who search the guildmaster's cluttered desk find sketches and descriptions of deadly mechanical traps, including a rough sketch of the trap in this room (see \"Trap\" below).",
+												"Characters who search the guildmaster's cluttered desk find sketches and descriptions of deadly mechanical traps, including a rough sketch of the trap in this room (see \"{@area Trap|263|x}\" below).",
 												{
 													"type": "entries",
 													"name": "Constantori's Portrait",
@@ -13949,7 +13949,7 @@
 													"id": "263",
 													"page": 98,
 													"entries": [
-														"Canisters of poisonous gas are hidden in the wall behind the painting. Removing the painting from its hooks without first disabling the trap causes the gas to spew from tiny holes previously concealed by the painting. Each creature in the room when the gas is released must make a {@dc 14} Constitution saving throw, taking 36 ({@dice 8d8}) poison damage on a failed save, or half as much damage on a successful one.",
+														"Canisters of poisonous gas are hidden in the wall behind the painting. Removing the painting from its hooks without first disabling the trap causes the gas to spew from tiny holes previously concealed by the painting. Each creature in the room when the gas is released must make a {@dc 14} Constitution saving throw, taking 36 ({@damage 8d8}) poison damage on a failed save, or half as much damage on a successful one.",
 														"A character who searches the alcove for traps spots the holes behind the painting with a successful {@dc 12} Wisdom ({@skill Perception}) check. This check is made with advantage if the character saw the trap's sketch in Dusk's diary. Once the trap is detected, a character can spend 1 minute trying to disable it, either by plugging the holes or by placing counterweights on the hooks as someone else carefully lifts the painting. The character trying to disable the trap must make a {@dc 15} Dexterity ({@skill Sleight of Hand}) check, disabling the trap on a success and triggering the trap on a failure."
 													]
 												}
@@ -14061,7 +14061,7 @@
 													"id": "26c",
 													"page": 99,
 													"entries": [
-														"Below the trapdoor is a 4-foot-wide, 4-foot-high tunnel filled with murky water and a hungry {@creature swarm of quippers} (see area G29 for details). Characters who follow this tunnel west come to a dead end unless they previously opened that end of tunnel in area G29."
+														"Below the trapdoor is a 4-foot-wide, 4-foot-high tunnel filled with murky water and a hungry {@creature swarm of quippers} (see {@area area G29|269|x} for details). Characters who follow this tunnel west come to a dead end unless they previously opened that end of tunnel in area G29."
 													]
 												}
 											]
@@ -14830,7 +14830,7 @@
 											"id": "2b3",
 											"page": 111,
 											"entries": [
-												"Sythian owes money to various loan sharks and banks. Characters who claim to represent one of these individuals or institutions must succeed on a {@dc 15} Charisma ({@skill Deception}) check to convince Sythian that they are who they say they are. If one or more characters fail this check, Sythian becomes suspicious (see \"Sythian's Suspicion\" below).",
+												"Sythian owes money to various loan sharks and banks. Characters who claim to represent one of these individuals or institutions must succeed on a {@dc 15} Charisma ({@skill Deception}) check to convince Sythian that they are who they say they are. If one or more characters fail this check, Sythian becomes suspicious (see \"{@area Sythian's Suspicion|2b4|x}\" below).",
 												"If the characters trick Sythian into believing they are debt collectors and demand a payment of no more than 200 gp, Sythian fetches the sum from his study ({@area area C14|2d3|x}) while Joster keeps a watchful eye on the characters. After making the payment, Sythian sends the characters on their way. If the characters demand more than 200 gp or anything other than coins, Sythian becomes suspicious (see below).",
 												{
 													"type": "entries",
@@ -16262,7 +16262,7 @@
 							"id": "2e4",
 							"page": 116,
 							"entries": [
-								"Once Golden Axe is safely in their possession, the characters must decide whether to keep it for themselves (in which case the adventure ends here) or return it to its rightful owner (see \"Buried Again\" below).",
+								"Once Golden Axe is safely in their possession, the characters must decide whether to keep it for themselves (in which case the adventure ends here) or return it to its rightful owner (see \"{@area Buried Again|2e5|x}\" below).",
 								{
 									"type": "entries",
 									"name": "Buried Again",
@@ -17229,7 +17229,7 @@
 													"id": "314",
 													"page": 126,
 													"entries": [
-														"Any character who has a passive Wisdom ({@skill Perception}) score of 15 or higher notices the floor is unusually clean in a 10-foot square in front of the gem crates. When a creature steps on this area, the floor collapses into a 10-foot-deep pit with poisoned spikes lining its floor. Any creature on the collapsing floor falls into the pit, taking 3 ({@dice 1d6}) bludgeoning damage and landing {@condition prone}. In addition, the creature must succeed on a {@dc 14} Dexterity saving throw or be impaled by {@dice 1d3} spikes, each of which deals 3 ({@dice 1d6}) piercing damage plus 7 ({@dice 2d6}) poison damage.",
+														"Any character who has a passive Wisdom ({@skill Perception}) score of 15 or higher notices the floor is unusually clean in a 10-foot square in front of the gem crates. When a creature steps on this area, the floor collapses into a 10-foot-deep pit with poisoned spikes lining its floor. Any creature on the collapsing floor falls into the pit, taking 3 ({@damage 1d6}) bludgeoning damage and landing {@condition prone}. In addition, the creature must succeed on a {@dc 14} Dexterity saving throw or be impaled by {@dice 1d3} spikes, each of which deals 3 ({@damage 1d6}) piercing damage plus 7 ({@damage 2d6}) poison damage.",
 														"A character who searches the floor for traps and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check detects the trap, which can be disabled by placing a strong object such as a pole or crowbar between the floor panels. If the check made to detect the trap succeeds by 5 or more, the character also spots a concealed switch on one wall that disables the trap."
 													]
 												},
@@ -17272,7 +17272,7 @@
 													"id": "319",
 													"page": 126,
 													"entries": [
-														"The four shelves each hold eight potions in vials (see \"Treasure\" below). Any character who has a passive Wisdom ({@skill Perception}) score of 18 or higher notices the shelves are precariously balanced. To safely remove a potion from a shelf, someone must steady the shelf with a successful {@dc 12} Dexterity ({@skill Sleight of Hand}) check or the shelf collapses, shattering all the potion vials on it. Each creature within 5 feet of a collapsing shelf must make a {@dc 12} Dexterity saving throw, taking 17 ({@dice 5d6}) acid damage on a failed save, or half as much damage on a successful one. The noise alerts the guards in the lobby ({@area area T1|307|x}), who arrive 2 rounds later to investigate."
+														"The four shelves each hold eight potions in vials (see \"Treasure\" below). Any character who has a passive Wisdom ({@skill Perception}) score of 18 or higher notices the shelves are precariously balanced. To safely remove a potion from a shelf, someone must steady the shelf with a successful {@dc 12} Dexterity ({@skill Sleight of Hand}) check or the shelf collapses, shattering all the potion vials on it. Each creature within 5 feet of a collapsing shelf must make a {@dc 12} Dexterity saving throw, taking 17 ({@damage 5d6}) acid damage on a failed save, or half as much damage on a successful one. The noise alerts the guards in the lobby ({@area area T1|307|x}), who arrive 2 rounds later to investigate."
 													]
 												},
 												{
@@ -17376,7 +17376,7 @@
 													"id": "322",
 													"page": 127,
 													"entries": [
-														"When a creature steps on a square marked T on {@area map 8.2|284|x}, the statue closest to that square breathes magical fire, which fills the two squares between the statue and the door nearest to it. Any creature in that area must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 4d10}) fire damage on a failed save, or half as much damage on a successful one.",
+														"When a creature steps on a square marked T on {@area map 8.2|284|x}, the statue closest to that square breathes magical fire, which fills the two squares between the statue and the door nearest to it. Any creature in that area must make a {@dc 15} Dexterity saving throw, taking 22 ({@damage 4d10}) fire damage on a failed save, or half as much damage on a successful one.",
 														"As an action, a character can search a trapped area and make a {@dc 15} Intelligence ({@skill Investigation}) check. If this check succeeds, the character finds a tiny switch on the wall next to the nearest door. Flipping the switch temporarily disables whichever statue breathes fire toward that door. The trap reactivates 1 minute later."
 													]
 												},
@@ -17552,7 +17552,7 @@
 													"id": "336",
 													"page": 128,
 													"entries": [
-														"Any creature that falls into the pit is impaled by {@dice 1d3} spikes, each of which deals 3 ({@dice 1d6}) piercing damage plus 7 ({@dice 2d6}) poison damage."
+														"Any creature that falls into the pit is impaled by {@dice 1d3} spikes, each of which deals 3 ({@damage 1d6}) piercing damage plus 7 ({@damage 2d6}) poison damage."
 													]
 												}
 											]
@@ -17586,7 +17586,7 @@
 														"On the second floor's large balcony, a table and chairs allow for dining while enjoying a lovely view of the city. The view is unimpeded by a low railing. To the east, a rope ladder hangs from the balcony to the ground fifteen feet below. A double door leads into the building."
 													]
 												},
-												"A creature that falls off the balcony can catch the railing with a successful {@dc 16} Dexterity saving throw. On a failed save, the creature falls to the ground 15 feet below, taking 3 ({@dice 1d6}) bludgeoning damage from the fall.",
+												"A creature that falls off the balcony can catch the railing with a successful {@dc 16} Dexterity saving throw. On a failed save, the creature falls to the ground 15 feet below, taking 3 ({@damage 1d6}) bludgeoning damage from the fall.",
 												{
 													"type": "entries",
 													"name": "Guards",
@@ -17700,7 +17700,7 @@
 													"page": 129,
 													"entries": [
 														"All four cabinets in this room are locked and trapped. A character who examines the cabinets for 1 minute can make a {@dc 15} Intelligence ({@skill Investigation}) check, finding all four traps on a success. Inside each cabinet is a delicate glass vial containing poison gas. The vial breaks if the cabinet is opened by any means other than using the proper key (which is in Vidorant's possession). A character can use thieves' tools to try to disarm one of these traps, doing so with a successful {@dc 18} Dexterity check. Failing the check by 5 or more triggers the trap.",
-														"A character can use thieves' tools to try to unlock a cabinet, doing so with a successful {@dc 15} Dexterity check. However, if the trap hasn't been disarmed, the cabinet releases its poison gas. The gas from one vial is enough to fill the room but dissipates quickly. Each creature in the room when the gas is released must succeed on a {@dc 12} Constitution saving throw or take 11 ({@dice 2d10}) poison damage."
+														"A character can use thieves' tools to try to unlock a cabinet, doing so with a successful {@dc 15} Dexterity check. However, if the trap hasn't been disarmed, the cabinet releases its poison gas. The gas from one vial is enough to fill the room but dissipates quickly. Each creature in the room when the gas is released must succeed on a {@dc 12} Constitution saving throw or take 11 ({@damage 2d10}) poison damage."
 													]
 												},
 												{
@@ -17727,8 +17727,8 @@
 													"id": "349",
 													"page": 129,
 													"entries": [
-														"Just behind the door, inside the room, is an electrically charged metal wire resembling a trip wire. When the door opens, it makes contact with the wire. Any creature touching the door takes 22 ({@dice 4d10}) lightning damage from the shock. The wire then snaps, disabling the trap. The trap is easy to disarm from inside the room (no check required), but it can't be disarmed from outside the room.",
-														"Characters can avoid the trap by entering the room through a secret door in the northwest corner (see area T14).",
+														"Just behind the door, inside the room, is an electrically charged metal wire resembling a trip wire. When the door opens, it makes contact with the wire. Any creature touching the door takes 22 ({@damage 4d10}) lightning damage from the shock. The wire then snaps, disabling the trap. The trap is easy to disarm from inside the room (no check required), but it can't be disarmed from outside the room.",
+														"Characters can avoid the trap by entering the room through a secret door in the northwest corner (see {@area area T14|343|x}).",
 														{
 															"type": "insetReadaloud",
 															"id": "34a",
@@ -17786,9 +17786,9 @@
 																}
 															]
 														},
-														"Each item is protected by two separate abjuration runes that trigger {@spell alarm} spells. The first rune is on the display case, and it sounds an audible alarm when that display case is opened (see \"{@area Caught in the Act|304|x}\"). The second rune is on the item itself, and it silently alerts Vidorant when that item is removed from the room (see \"Vidorant Arrives\" below).",
+														"Each item is protected by two separate abjuration runes that trigger {@spell alarm} spells. The first rune is on the display case, and it sounds an audible alarm when that display case is opened (see \"{@area Caught in the Act|304|x}\"). The second rune is on the item itself, and it silently alerts Vidorant when that item is removed from the room (see \"{@area Vidorant Arrives|34c|x}\" below).",
 														"A character who examines the various treasures and succeeds on a {@dc 15} Wisdom ({@skill Perception}) check notices the first set of runes on all the display cases. A character who succeeds on this check by 5 or more also notices the second set of runes on the items themselves.",
-														"A character can disable a particular rune (and its linked {@spell alarm} spell) with the {@spell dispel magic} spell or a successful {@dc 18} Intelligence ({@skill Arcana}) check. A character who fails the check by 5 or more triggers the alarm. The first time a character successfully disables one of these runes, the DC to do so on the others decreases to 13. Alternatively, a character can slip an item out of its case without triggering the display case alarm by succeeding on a {@dc 18} Dexterity ({@skill Sleight of Hand}) check. On a failed check, the audible alarm activates (see \"Caught in the Act\")."
+														"A character can disable a particular rune (and its linked {@spell alarm} spell) with the {@spell dispel magic} spell or a successful {@dc 18} Intelligence ({@skill Arcana}) check. A character who fails the check by 5 or more triggers the alarm. The first time a character successfully disables one of these runes, the DC to do so on the others decreases to 13. Alternatively, a character can slip an item out of its case without triggering the display case alarm by succeeding on a {@dc 18} Dexterity ({@skill Sleight of Hand}) check. On a failed check, the audible alarm activates (see \"{@area Caught in the Act|304|x}\")."
 													]
 												}
 											]
@@ -17990,7 +17990,7 @@
 							"id": "35d",
 							"page": 135,
 							"entries": [
-								"Either the Golden Vault delivers the {@item shard of Xeluan|KftGV} to the characters at the start of the adventure (see \"Using the Golden Vault\" below), or the characters come to possess the shard from one of the following individuals:",
+								"Either the Golden Vault delivers the {@item shard of Xeluan|KftGV} to the characters at the start of the adventure (see \"{@area Using the Golden Vault|35e|x}\" below), or the characters come to possess the shard from one of the following individuals:",
 								{
 									"type": "list",
 									"style": "list-hang-notitle",
@@ -18290,7 +18290,7 @@
 											"page": 139,
 											"entries": [
 												"Ventilation shafts connect Xeluan's tomb to two caves: one to the east, the other to the west. Oztocan's residents are familiar with the caves but avoid them because they're hard to reach.",
-												"The characters must climb or fly 200 feet to reach either cave, which is situated in the middle of a hillside escarpment. Any such climb requires pitons, rope, and a successful {@dc 15} Strength ({@skill Athletics}) check for every 100 feet climbed. On a failed check, a character falls 50 feet before they're caught by their climbing rope, taking 17 ({@dice 5d6}) bludgeoning damage from the fall.",
+												"The characters must climb or fly 200 feet to reach either cave, which is situated in the middle of a hillside escarpment. Any such climb requires pitons, rope, and a successful {@dc 15} Strength ({@skill Athletics}) check for every 100 feet climbed. On a failed check, a character falls 50 feet before they're caught by their climbing rope, taking 17 ({@damage 5d6}) bludgeoning damage from the fall.",
 												"Each cave is empty except for a ventilation shaft in its back wall. Both shafts are 20 feet wide, 20 feet tall, and made of smooth limestone. The east ventilation shaft leads to a corridor between areas {@area X6|388|x} and {@area X7|38e|x}. The west ventilation shaft leads to a corridor between areas {@area X12|39f|x} and {@area X13|3a2|x}.",
 												"Each ventilation shaft ends at a grate made of corroded, vertical iron bars, which the characters must bypass to enter the corridor beyond. As an action, a character can try to bend or break the rusty bars, doing so with a successful {@dc 17} Strength ({@skill Athletics}) check and creating an opening big enough for Medium or smaller creatures to pass through."
 											]
@@ -18302,7 +18302,7 @@
 											"page": 139,
 											"entries": [
 												"{@creature Rilago|KftGV}'s map mentions Ironbed Grotto\u2014a name Leandro and Tavio recognize as a cavern network east of town. Near Ironbed Grotto's easily found entrance, an underground river winds through the caverns, eventually feeding the fountain in {@area area X6|388|x}. The cave network is devoid of town guards, but monsters might dwell here at your discretion.",
-												"Once the characters near the fountain, the caverns narrow into a small underwater channel the characters must swim through, as detailed in area X6. If the characters use this route, they enter the tomb soaking wet."
+												"Once the characters near the fountain, the caverns narrow into a small underwater channel the characters must swim through, as detailed in {@area area X6|388|x}. If the characters use this route, they enter the tomb soaking wet."
 											]
 										}
 									]
@@ -19509,7 +19509,7 @@
 													"id": "383",
 													"page": 142,
 													"entries": [
-														"The first time the characters bring the {@item shard of Xeluan|KftGV} into this room or onto the mezzanine ({@area area X18|3b1|x}), the ground shakes and rubble falls from the ceiling. Each creature in these areas must succeed on a {@dc 12} Dexterity saving throw or take 3 ({@dice 1d6}) bludgeoning damage from falling debris."
+														"The first time the characters bring the {@item shard of Xeluan|KftGV} into this room or onto the mezzanine ({@area area X18|3b1|x}), the ground shakes and rubble falls from the ceiling. Each creature in these areas must succeed on a {@dc 12} Dexterity saving throw or take 3 ({@damage 1d6}) bludgeoning damage from falling debris."
 													]
 												},
 												{
@@ -19549,7 +19549,7 @@
 													"id": "385",
 													"page": 142,
 													"entries": [
-														"Chunks of oztocanite (the giant's magic-imbued remains) are gathered into crates around the room. A fist-sized chunk of oztocanite can be used as a spellcasting focus that grants a +1 bonus to spell attack rolls. However, if its wielder rolls a 1 on a spell attack roll while using it as a focus, the chunk shatters and the creature takes 10 ({@dice 3d6}) thunder damage."
+														"Chunks of oztocanite (the giant's magic-imbued remains) are gathered into crates around the room. A fist-sized chunk of oztocanite can be used as a spellcasting focus that grants a +1 bonus to spell attack rolls. However, if its wielder rolls a 1 on a spell attack roll while using it as a focus, the chunk shatters and the creature takes 10 ({@damage 3d6}) thunder damage."
 													]
 												},
 												{
@@ -19589,7 +19589,7 @@
 													]
 												},
 												"The room is {@quickref Vision and Light||2||lightly obscured} by clouds of spores. The Order of Xeluan used to harvest mushrooms from the garden, which is now the home of two {@creature Myconid Sovereign||myconid sovereigns}, four {@creature Myconid Adult||myconid adults}, and a {@creature shambling mound}. These creatures lurk amid the garden's vegetation. Characters who have a passive Wisdom ({@skill Perception}) score of 16 or higher see the creatures.",
-												"A recent effort by the Onyx Scar to clear the room for storage led to hostilities with the resident Plant creatures. The myconids and the shambling mound attack anyone who approaches the garden or emerges from the fountain (see \"Fountain\" below). If one or more myconids are killed, the surviving myconids use their Rapport Spores to signal their surrender. The shambling mound, however, fights until destroyed.",
+												"A recent effort by the Onyx Scar to clear the room for storage led to hostilities with the resident Plant creatures. The myconids and the shambling mound attack anyone who approaches the garden or emerges from the fountain (see \"{@area Fountain|38a|x}\" below). If one or more myconids are killed, the surviving myconids use their Rapport Spores to signal their surrender. The shambling mound, however, fights until destroyed.",
 												{
 													"type": "entries",
 													"name": "Fountain",
@@ -19742,7 +19742,7 @@
 													"id": "39b",
 													"page": 144,
 													"entries": [
-														"Edino experiments with oztocanite in this room. As part of his experiments, Edino has bound the souls of Xeluan's companions (from {@area area X22|3bd|x}) to four fist-sized pieces of oztocanite. One of these soul fragments sits on Edino's desk. The other three fragments are in a desk drawer. Any character who examines a fragment and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check senses there's a life force trapped inside it but has no clue how to release it (see area X22)."
+														"Edino experiments with oztocanite in this room. As part of his experiments, Edino has bound the souls of Xeluan's companions (from {@area area X22|3bd|x}) to four fist-sized pieces of oztocanite. One of these soul fragments sits on Edino's desk. The other three fragments are in a desk drawer. Any character who examines a fragment and succeeds on a {@dc 15} Intelligence ({@skill Arcana}) check senses there's a life force trapped inside it but has no clue how to release it (see {@area area X22|3bd|x})."
 													]
 												},
 												{
@@ -21129,7 +21129,7 @@
 														"{@b Figurine 4} is sorrowful and filled with regret from a life that ended too soon.",
 														"{@b Figurine 5} is full of undying loyalty to the king.",
 														"{@b Figurine 6} exudes denial and refuses to accept what is happening.",
-														"After holding a figurine and experiencing the emotion bound within it, a character can make a {@dc 14} Intelligence ({@skill Arcana}) check. On a successful check, the character realizes that the psychic power contained in each figurine can be turned against Charmayne. Specifically, each figurine can be used as a spellcasting focus once before it turns to ash. When used as the focus for a spell that targets Charmayne and requires a saving throw, Charmayne not only has disadvantage on her save but also takes 16 ({@dice 3d10}) psychic damage on a failed save, or half as much damage on a successful one."
+														"After holding a figurine and experiencing the emotion bound within it, a character can make a {@dc 14} Intelligence ({@skill Arcana}) check. On a successful check, the character realizes that the psychic power contained in each figurine can be turned against Charmayne. Specifically, each figurine can be used as a spellcasting focus once before it turns to ash. When used as the focus for a spell that targets Charmayne and requires a saving throw, Charmayne not only has disadvantage on her save but also takes 16 ({@damage 3d10}) psychic damage on a failed save, or half as much damage on a successful one."
 													]
 												}
 											]
@@ -21453,7 +21453,7 @@
 													"entries": [
 														"{@creature King Jhaeros|KftGV} guards his heart, which is hidden in a cavity under the floor. The cavity, which is just big enough to contain the heart, is covered by a 2-foot-square stone tile. Characters within 5 feet of the tile can hear the heart beating.",
 														"As an action, a character in the middle of the room can try to lift the stone tile, doing so with a successful {@dc 10} Strength ({@skill Athletics}) check. The check is made with advantage if the character uses a crowbar or similar tool. The heart can then be removed from the cavity under the tile.",
-														"Any character who touches the heart must make on a {@dc 15} Constitution saving throw, taking 22 ({@dice 4d10}) necrotic damage on a failed save, or half as much damage on a successful one. After taking this damage, the character can handle the heart safely.",
+														"Any character who touches the heart must make on a {@dc 15} Constitution saving throw, taking 22 ({@damage 4d10}) necrotic damage on a failed save, or half as much damage on a successful one. After taking this damage, the character can handle the heart safely.",
 														"The heart is twice the size of an adult human's heart. It is a Tiny object with AC 10, 5 hit points, and immunity to psychic damage. If the heart is reduced to 0 hit points, the following things happen:",
 														{
 															"type": "list",
@@ -21477,7 +21477,7 @@
 																{
 																	"type": "item",
 																	"name": "The Castle Falls",
-																	"entry": "One minute after the heart dies and the void collapses, the floating pieces of Castle Cinis (areas {@area S14|3f6|x}\u2013{@area S17|3fe|x}) fall to the ground and are destroyed. Creatures inside or underneath these areas when they fall take 55 ({@dice 10d10}) bludgeoning damage and are knocked {@condition prone}."
+																	"entry": "One minute after the heart dies and the void collapses, the floating pieces of Castle Cinis (areas {@area S14|3f6|x}\u2013{@area S17|3fe|x}) fall to the ground and are destroyed. Creatures inside or underneath these areas when they fall take 55 ({@damage 10d10}) bludgeoning damage and are knocked {@condition prone}."
 																}
 															]
 														}
@@ -21507,7 +21507,7 @@
 							"page": 158,
 							"entries": [
 								"The void above Castle Cinis is slowly consuming Ghalasine. If a creature dies in Ghalasine, the creature's soul (if it has one) becomes trapped in the void until the void collapses or the creature is raised from the dead by magic. The void already contains the souls of all those Charmayne killed, including {@creature King Jhaeros|KftGV}.",
-								"Characters would be wise to keep their distance from the void. Any creature that enters the void or starts its turn there takes 70 ({@dice 20d6}) necrotic damage. If this damage reduces the creature to 0 hit points, the creature, along with any nonmagical equipment it is wearing or carrying, turns to ash, and its soul becomes trapped in the void. Magic items that end up in the void remain trapped in it until the void is destroyed (see \"Conclusion\")."
+								"Characters would be wise to keep their distance from the void. Any creature that enters the void or starts its turn there takes 70 ({@damage 20d6}) necrotic damage. If this damage reduces the creature to 0 hit points, the creature, along with any nonmagical equipment it is wearing or carrying, turns to ash, and its soul becomes trapped in the void. Magic items that end up in the void remain trapped in it until the void is destroyed (see \"{@area Conclusion|403|x}\")."
 							]
 						},
 						{
@@ -21649,7 +21649,7 @@
 									"credit": "CoupleOfKooks"
 								},
 								"The interplanar outlaw known as {@creature the Stranger|KftGV} had humble origins. {@creature The Stranger|KftGV} was born into a slum and orphaned as an infant. Early on, they used their knack for magic to masquerade as a lost noble scion and earn patronage as a spellcasting student. Inevitably, the school {@creature the Stranger|KftGV} was attending discovered the ruse, but {@creature the Stranger|KftGV} always slipped away and reemerged at an even more prominent academy in another city with a new false identity.",
-								"{@creature The Stranger|KftGV} perpetrated many crimes, none greater than the attempted theft of a book that held the true names of many demons, devils, and yugoloths (see \"True Names\" below). When {@creature the Stranger|KftGV} tried to flee with the book, a fiendish ward caused the book to disappear. By then, {@creature the Stranger|KftGV} had already committed many of the true names to memory. {@creature The Stranger|KftGV} then set off across the multiverse, making deals with various Fiends in exchange for keeping their true names secret. {@creature The Stranger|KftGV} survived all these dealings unscathed for years, but their luck eventually ran out.",
+								"{@creature The Stranger|KftGV} perpetrated many crimes, none greater than the attempted theft of a book that held the true names of many demons, devils, and yugoloths (see \"{@area True Names|409|x}\" below). When {@creature the Stranger|KftGV} tried to flee with the book, a fiendish ward caused the book to disappear. By then, {@creature the Stranger|KftGV} had already committed many of the true names to memory. {@creature The Stranger|KftGV} then set off across the multiverse, making deals with various Fiends in exchange for keeping their true names secret. {@creature The Stranger|KftGV} survived all these dealings unscathed for years, but their luck eventually ran out.",
 								"Fiendish foes set their sights on {@creature the Stranger|KftGV}, forcing {@creature the Stranger|KftGV} to flee to the Material Plane and take refuge in the city-state of Akharin Sangar, which is ruled by a powerful angelic being. ({@adventure Akharin Sangar|JttRC|11|Akharin Sangar Gazetteer} is detailed further in {@adventure Journeys through the Radiant Citadel|JttRC}). But {@creature the Stranger|KftGV} underestimated the vigilance of Akharin Sangar's celestial host and was caught impersonating an angel. When {@creature the Stranger|KftGV} refused to divulge any information about themself, a deva enforcer named Omid was tasked with delivering {@creature the Stranger|KftGV} to Mechanus to stand trial. The prisoner was clamped in {@item dimensional shackles} and taken aboard the Concordant Express for safe transport.",
 								{
 									"type": "entries",
@@ -21858,7 +21858,7 @@
 											"page": 164,
 											"entries": [
 												"The Caboose ({@area area E1|423|x}) doubles as a train station. Inside it is a booth containing a {@creature duodrone} attendant with a built-in ticket puncher. All passengers must get their tickets punched by this duodrone before they're permitted to explore the rest of the train.",
-												"If one or more characters refuse to get their tickets punched, the duodrone whistles (no action required), causing four {@creature Tridrone||tridrones} to emerge from hidden compartments in the walls and act as described in area E1. If the characters then comply to avoid an altercation, the tridrones return to their compartments."
+												"If one or more characters refuse to get their tickets punched, the duodrone whistles (no action required), causing four {@creature Tridrone||tridrones} to emerge from hidden compartments in the walls and act as described in {@area area E1|423|x}. If the characters then comply to avoid an altercation, the tridrones return to their compartments."
 											]
 										},
 										{
@@ -21946,7 +21946,7 @@
 											"id": "41e",
 											"page": 165,
 											"entries": [
-												"If an effect would result in a creature falling off the train, the creature must succeed on a {@dc 14} Dexterity saving throw. On a success, the creature instead falls {@condition prone} in the nearest unoccupied space on the train. On a failure, the creature is sucked into the train's undercarriage, taking 33 ({@dice 6d10}) bludgeoning damage and landing {@condition prone} in an unoccupied space at either end of the nearest train car.",
+												"If an effect would result in a creature falling off the train, the creature must succeed on a {@dc 14} Dexterity saving throw. On a success, the creature instead falls {@condition prone} in the nearest unoccupied space on the train. On a failure, the creature is sucked into the train's undercarriage, taking 33 ({@damage 6d10}) bludgeoning damage and landing {@condition prone} in an unoccupied space at either end of the nearest train car.",
 												"If a character falls off the Caboose, the train's track-retrieval arms snatch up the character and deposit them into an empty cell in the Jail Car ({@area area E8|441|x})."
 											]
 										},
@@ -22036,7 +22036,7 @@
 											"rows": [
 												[
 													"1",
-													"Acheron. The train flies over a vast battlefield where legions of devils clash with hordes of demons. Whenever one creature aboard the train deals damage to another creature aboard the train, both take 4 ({@dice 1d8}) psychic damage."
+													"Acheron. The train flies over a vast battlefield where legions of devils clash with hordes of demons. Whenever one creature aboard the train deals damage to another creature aboard the train, both take 4 ({@damage 1d8}) psychic damage."
 												],
 												[
 													"2",
@@ -22048,7 +22048,7 @@
 												],
 												[
 													"4",
-													"The Nine Hells. On one of the blisteringly cold layers of the Nine Hells (either Cania or Stygia), the train passes through a frigid gorge filled with whirlwinds of ice needles. Any creature outside the train takes 5 ({@dice 2d4}) cold damage plus 5 ({@dice 2d4}) piercing damage at the start of each of its turns. Modrons that normally patrol the outside of the train lock themselves in compartments for safety until the train leaves the plane."
+													"The Nine Hells. On one of the blisteringly cold layers of the Nine Hells (either Cania or Stygia), the train passes through a frigid gorge filled with whirlwinds of ice needles. Any creature outside the train takes 5 ({@damage 2d4}) cold damage plus 5 ({@damage 2d4}) piercing damage at the start of each of its turns. Modrons that normally patrol the outside of the train lock themselves in compartments for safety until the train leaves the plane."
 												],
 												[
 													"5",
@@ -22647,7 +22647,7 @@
 											"id": "424",
 											"page": 167,
 											"entries": [
-												"The {@creature duodrone} attendant who punched the characters' tickets has another function aboard the train: making minor repairs while the train is in motion. As the train gets underway, the duodrone dons gear from a nearby locker (see \"Locker\" below). It then departs to perform its duties, whistling as it marches to the next car.",
+												"The {@creature duodrone} attendant who punched the characters' tickets has another function aboard the train: making minor repairs while the train is in motion. As the train gets underway, the duodrone dons gear from a nearby locker (see \"{@area Locker|425|x}\" below). It then departs to perform its duties, whistling as it marches to the next car.",
 												"Hidden in the walls of the Caboose are four {@creature Tridrone||tridrones} that emerge from their compartments to attack passengers who refuse to get their tickets punched or who perform an unlawful act, such as threatening the duodrone or plundering the locker."
 											]
 										},
@@ -22695,7 +22695,7 @@
 											"page": 167,
 											"entries": [
 												"The chalkboard is covered with equations explaining, rather incomprehensibly, why the Great Modron March happens only once every 289 years. To anyone other than a modron, most of the equations are utter nonsense.",
-												"A character who studies the equations for at least 10 minutes can make a {@dc 25} Intelligence ({@skill Arcana}) check at the end of that time. If the check fails, the character takes 3 ({@dice 1d6}) psychic damage and suffers a mild headache for the next hour. If the check succeeds, the character discovers a profound equation nestled among the others. Like a key, this equation unlocks something in the character's brain, with the effect determined by rolling on the Mysterious Equation table. A character who experiences this revelation gains no further benefit from studying the chalkboard equations. If any of the equations are erased, the modrons in the car turn hostile and attack, and no one can benefit from studying the equations.",
+												"A character who studies the equations for at least 10 minutes can make a {@dc 25} Intelligence ({@skill Arcana}) check at the end of that time. If the check fails, the character takes 3 ({@damage 1d6}) psychic damage and suffers a mild headache for the next hour. If the check succeeds, the character discovers a profound equation nestled among the others. Like a key, this equation unlocks something in the character's brain, with the effect determined by rolling on the Mysterious Equation table. A character who experiences this revelation gains no further benefit from studying the chalkboard equations. If any of the equations are erased, the modrons in the car turn hostile and attack, and no one can benefit from studying the equations.",
 												{
 													"type": "table",
 													"caption": "Mysterious Equation",
@@ -22773,7 +22773,7 @@
 												"A battered war machine rests at one end of this spacious car. Acid drips from a hose-like weapon mounted on the front of the vehicle, leaving a sizzling hole in the train car's floor."
 											]
 										},
-										"The war machine comes from the wastelands of Avernus, the first layer of the Nine Hells. The vehicle isn't operational, but its hose-like sprayer is. A creature standing within 5 feet of the nozzle can take an action to cause the weapon to spray acidic bile in a 30-foot cone. Each creature in the cone must make a {@dc 12} Dexterity saving throw, taking 40 ({@dice 9d8}) acid damage on a failed save, or half as much on a successful one. A creature reduced to 0 hit points by this damage is dissolved, leaving behind any objects it was carrying or wearing. Once used, the sprayer can't be used again.",
+										"The war machine comes from the wastelands of Avernus, the first layer of the Nine Hells. The vehicle isn't operational, but its hose-like sprayer is. A creature standing within 5 feet of the nozzle can take an action to cause the weapon to spray acidic bile in a 30-foot cone. Each creature in the cone must make a {@dc 12} Dexterity saving throw, taking 40 ({@damage 9d8}) acid damage on a failed save, or half as much on a successful one. A creature reduced to 0 hit points by this damage is dissolved, leaving behind any objects it was carrying or wearing. Once used, the sprayer can't be used again.",
 										"A creature that interacts with the war machine spooks six {@condition invisible} {@creature Imp||imps} lurking in its bent chassis. The imps fly out and attack the source of their fright while yelling, \"I can't go back to jail!\" in Infernal. If the infernal war machine's acid sprayer hasn't already been used, one of the imps uses it.",
 										"A character who sits in the driver's seat notices a glowing {@item Potion of Fire Resistance||potion of resistance (fire)} jammed in a dirty glove compartment along with six unpaid infernal parking tickets."
 									]
@@ -23223,7 +23223,7 @@
 											"entries": [
 												"Any object not being worn or carried that is placed inside the blazing furnace is incinerated instantly. Even magic items succumb to the blazing furnace, though the flames aren't powerful enough to harm artifacts.",
 												"If the furnace isn't replenished every hour with at least 100 gp worth of treasure, the Engine Car sputters and the train comes to a halt, causing a guard patrol (see \"{@area Guard Patrols|41f|x}\" earlier in the adventure) to investigate.",
-												"A creature that enters the furnace for the first time on a turn or starts its turn there takes 55 ({@dice 10d10}) fire damage. A creature reduced to 0 hit points by this damage dies and is reduced to a pile of ash.",
+												"A creature that enters the furnace for the first time on a turn or starts its turn there takes 55 ({@damage 10d10}) fire damage. A creature reduced to 0 hit points by this damage dies and is reduced to a pile of ash.",
 												"The furnace door can be latched from the outside. A creature trapped inside the furnace can use an action to try to force open the door, doing so with a successful {@dc 20} Strength ({@skill Athletics}) check."
 											]
 										},
@@ -23933,7 +23933,7 @@
 									"id": "46b",
 									"page": 182,
 									"entries": [
-										"Anyone who steps off the end of the dock and into the lake while the fey crossing is open appears in the courtyard of Paliset Hall ({@area area P1|473|x}), on their feet and completely dry. The fey crossing closes 10 minutes after sundown, although it can be reopened from the other side as described in area P1."
+										"Anyone who steps off the end of the dock and into the lake while the fey crossing is open appears in the courtyard of Paliset Hall ({@area area P1|473|x}), on their feet and completely dry. The fey crossing closes 10 minutes after sundown, although it can be reopened from the other side as described in {@area area P1|473|x}."
 									]
 								}
 							]
@@ -23945,7 +23945,7 @@
 							"page": 182,
 							"entries": [
 								"Paliset Hall is the winter palace of Zorhanna and {@creature Eliphas Adulare|KftGV}. It is situated in a peaceful meadow between snow-covered mountains and a mist-shrouded forest of evergreen trees. Winter's cool touch greets new arrivals, but there's no harsh wind.",
-								"Attempts by the Far Realm entity to escape from the {@item Shard Solitaire (Diamond)|KftGV|shard solitaire} have caused extraplanar energy to leak into Paliset Hall. This wayward energy has settled in the basement and is causing architectural anomalies to manifest briefly throughout the manor (see \"General Features\" below).",
+								"Attempts by the Far Realm entity to escape from the {@item Shard Solitaire (Diamond)|KftGV|shard solitaire} have caused extraplanar energy to leak into Paliset Hall. This wayward energy has settled in the basement and is causing architectural anomalies to manifest briefly throughout the manor (see \"{@area General Features|46d|x}\" below).",
 								{
 									"type": "entries",
 									"name": "General Features",
@@ -25315,7 +25315,7 @@
 													"id": "49a",
 													"page": 188,
 													"entries": [
-														"The pool is 10 feet long, 5 feet wide, 5 feet deep, and filled with frigid water. When a creature other than Zorhanna enters the water for the first time on a turn or starts its turn there, it must make a {@dc 17} Constitution saving throw, taking 14 ({@dice 4d6}) cold damage on a failed save, or half as much damage on a successful one.",
+														"The pool is 10 feet long, 5 feet wide, 5 feet deep, and filled with frigid water. When a creature other than Zorhanna enters the water for the first time on a turn or starts its turn there, it must make a {@dc 17} Constitution saving throw, taking 14 ({@damage 4d6}) cold damage on a failed save, or half as much damage on a successful one.",
 														"No more than once per day, while Zorhanna is immersed in the pool, she can use it to contact the Prince of Frost and ask him up to three questions. He can choose not to answer a question or provide a truthful answer, but he can't lie. He can then ask Zorhanna three questions, each of which must be answered truthfully or not at all."
 													]
 												},
@@ -25578,7 +25578,7 @@
 													"page": 191,
 													"entries": [
 														"The rocks that float in the extradimensional rift are flat on top and suspended in the air at roughly the same elevation. A creature can leap from one rock to its closest neighbor without having to make an ability check.",
-														"Any creature that falls off a rock plunges into the rift. At the start of that creature's next turn, energy from the rift strikes the creature for 22 ({@dice 4d10}) force damage, then teleports the creature, along with anything it is wearing or carrying, to a random unoccupied space atop one of the larger rocks. Roll a {@dice d6} to determine which rock: 1\u20132, rock A; 3\u20134, rock B; or 5\u20136, rock C."
+														"Any creature that falls off a rock plunges into the rift. At the start of that creature's next turn, energy from the rift strikes the creature for 22 ({@damage 4d10}) force damage, then teleports the creature, along with anything it is wearing or carrying, to a random unoccupied space atop one of the larger rocks. Roll a {@dice d6} to determine which rock: 1\u20132, rock A; 3\u20134, rock B; or 5\u20136, rock C."
 													]
 												},
 												{
@@ -25587,7 +25587,7 @@
 													"id": "4b2",
 													"page": 191,
 													"entries": [
-														"The Far Realm entity can't be seen, heard, targeted, attacked, or harmed. Its presence can merely be felt. At the end of each hour spent in the extradimensional space with this entity, a creature must succeed on a {@dc 17} Charisma saving throw or take 7 ({@dice 2d6}) psychic damage.",
+														"The Far Realm entity can't be seen, heard, targeted, attacked, or harmed. Its presence can merely be felt. At the end of each hour spent in the extradimensional space with this entity, a creature must succeed on a {@dc 17} Charisma saving throw or take 7 ({@damage 2d6}) psychic damage.",
 														"If the characters crave more combat or if you think they've had too easy a time so far, the entity manifests three {@creature Invisible Stalker||invisible stalkers} that are hostile toward the characters. When a stalker drops to 0 hit points, it lets out a terrible howl as it disperses. Creating these stalkers takes energy the entity needs to free itself from the extradimensional rift, so it won't create more than three of them."
 													]
 												},
@@ -26007,7 +26007,7 @@
 											"id": "4d6",
 											"page": 199,
 											"entries": [
-												"The lava around the hold and in the harbor is 10 feet deep, while the stream of lava pouring from {@area area B22|512|x} is 2 feet deep. Any creature that enters lava for the first time on a turn or starts its turn there takes 55 ({@dice 10d10}) fire damage."
+												"The lava around the hold and in the harbor is 10 feet deep, while the stream of lava pouring from {@area area B22|512|x} is 2 feet deep. Any creature that enters lava for the first time on a turn or starts its turn there takes 55 ({@damage 10d10}) fire damage."
 											]
 										},
 										{
@@ -27905,7 +27905,7 @@
 												},
 												"Eighty prisoners ({@creature Commoner||commoners}) labor here under the watchful eyes of ten {@creature duergar}.",
 												"The duergar pay little mind to anyone they believe to be on legitimate business in the hold. However, they don't allow anyone to communicate with the prisoners unless ordered to by one of the efreet. The duergar issue a stern warning the first time anyone makes unapproved contact with a prisoner, and they turn hostile after a second instance, attempting to subdue and capture the offender.",
-												"Most of the prisoners are too fearful to speak with visitors, but one prisoner named Venture (chaotic good, tiefling {@creature gladiator}) tries to get the characters' attention, seeing the party's arrival as a golden opportunity to escape. If the characters smuggle her some weapons, rope, and a grappling hook, Venture agrees to start a prison riot (see \"Prison Riot\" below).",
+												"Most of the prisoners are too fearful to speak with visitors, but one prisoner named Venture (chaotic good, tiefling {@creature gladiator}) tries to get the characters' attention, seeing the party's arrival as a golden opportunity to escape. If the characters smuggle her some weapons, rope, and a grappling hook, Venture agrees to start a prison riot (see \"{@area Prison Riot|4e8|x}\" below).",
 												{
 													"type": "entries",
 													"name": "Portcullises",

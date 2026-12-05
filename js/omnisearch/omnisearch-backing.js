@@ -22,7 +22,7 @@ export class OmnisearchBacking {
 			this.addField("sA");
 			this.setRef("id");
 		});
-		SearchUtil.removeStemmer(this._searchIndex);
+		SearchUtil.initSearchIndex(this._searchIndex);
 
 		const siteIndex = Omnidexer.decompressIndex(await DataUtil.loadJSON(`${Renderer.get().baseUrl}search/index.json`));
 		siteIndex.forEach(it => this._addToIndex(it));
@@ -134,7 +134,7 @@ export class OmnisearchBacking {
 
 		// Order is important; approx longest first
 		const ptCategory = [
-			...Object.keys(this._CATEGORY_COUNTS).map(it => it.toLowerCase().escapeRegexp()),
+			...Object.keys(this._CATEGORY_COUNTS).map(it => RegExp.escape(it.toLowerCase())),
 			...Object.keys(this._IN_CATEGORY_ALIAS),
 			...Object.keys(this._IN_CATEGORY_ALIAS_SHORT),
 		]

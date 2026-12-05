@@ -289,7 +289,7 @@ class TableDiceTest extends DataTesterBase {
 		const autoRollMode = Renderer.table.getAutoConvertedRollMode(obj, {headerRowMetas});
 		if (!autoRollMode) return;
 
-		const toRenderLabel = autoRollMode ? RollerUtil.getFullRollCol(headerRowMetas.last()[0]) : null;
+		const toRenderLabel = autoRollMode ? RollerUtil.getFullRollCol(headerRowMetas.at(-1)[0]) : null;
 		const isInfiniteResults = autoRollMode === RollerUtil.ROLL_COL_VARIABLE;
 
 		const possibleResults = new Set();
@@ -808,6 +808,10 @@ class HasFluffCheck extends DataTesterBase {
 	}
 
 	_getHashesAlt ({page, ent}) {
+		// e.g. `_subclassFluff`
+		const fluffRef = ent.fluff?.[`_${ent.__prop}Fluff`];
+		if (fluffRef) return [UrlUtil.URL_TO_HASH_BUILDER[page](fluffRef)];
+
 		if (ent.__prop === "item" && ent._variantName) return [UrlUtil.URL_TO_HASH_BUILDER[page]({name: ent._variantName, source: ent.source})];
 		return [];
 	}

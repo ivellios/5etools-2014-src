@@ -115,7 +115,7 @@
 									"entries": [
 										"The eyeball serves as both a map and a key to the cult's hideout. When a creature holding the eyeball speaks the key phrase, \"Hail the Undying,\" the eyeball glows with green light before spinning to look in the direction of the cult's hideout (acting like a compass).",
 										"A {@spell Detect Magic} spell or similar effect reveals an aura of divination magic around the eyeball. Casting {@spell Identify} while targeting the eyeball reveals its function and its key phrase. Alternatively, a character can rifle through Delvin's pockets and find a slip of parchment with the key phrase scribbled on it.",
-										"Following the activated eyeball's directions leads the characters to a catacomb entrance in one of the still-ruined sections of Neverwinter (see \"Into Neverwinter's Catacombs\")."
+										"Following the activated eyeball's directions leads the characters to a catacomb entrance in one of the still-ruined sections of Neverwinter (see \"{@area Into Neverwinter's Catacombs|00d|x}\")."
 									]
 								}
 							]
@@ -2348,7 +2348,7 @@
 													"name": "Disturbed Rubble",
 													"id": "025",
 													"entries": [
-														"When a creature enters the crawlspace for the first time, its movement disturbs some of the rubble above. The creature must succeed on a {@dc 12} Dexterity saving throw to reach the other side of the crawlspace unscathed. On a failed save, the creature takes 7 ({@dice 3d4}) bludgeoning damage from the falling rubble."
+														"When a creature enters the crawlspace for the first time, its movement disturbs some of the rubble above. The creature must succeed on a {@dc 12} Dexterity saving throw to reach the other side of the crawlspace unscathed. On a failed save, the creature takes 7 ({@damage 3d4}) bludgeoning damage from the falling rubble."
 													]
 												}
 											]
@@ -2545,7 +2545,7 @@
 													"id": "038",
 													"entries": [
 														"A character who inspects the shelves and succeeds on a {@dc 10} Intelligence ({@skill Investigation}) check finds a small ebony box. The box is locked; Zalryr in area N15 has the key. The box can be picked open by a creature that makes a successful {@dc 13} Dexterity ({@skill Sleight of Hand}) check using thieves' tools, or it can be forced open with a successful {@dc 15} Strength ({@skill Athletics}) check.",
-														"The box is trapped. A creature that opens the box by any means other than using the proper key must make a {@dc 13} Constitution saving throw, taking 7 ({@dice 2d6}) necrotic damage on a failed saved or half as much damage on a successful one. This trap can't be detected or disarmed.",
+														"The box is trapped. A creature that opens the box by any means other than using the proper key must make a {@dc 13} Constitution saving throw, taking 7 ({@damage 2d6}) necrotic damage on a failed saved or half as much damage on a successful one. This trap can't be detected or disarmed.",
 														"Inside the box are two {@item Potion of Greater Healing||Potions of Healing (greater)}."
 													]
 												}

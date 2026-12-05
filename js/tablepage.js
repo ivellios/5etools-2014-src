@@ -116,6 +116,7 @@ export class TableListPage extends ListPage {
 						const out = MiscUtil.copyFast(group);
 						delete out.tables;
 						Object.assign(out, MiscUtil.copyFast(tbl));
+						out.__prop = this._dataProps[0];
 						return out;
 					});
 			})
@@ -161,7 +162,7 @@ export class TableListPage extends ListPage {
 			const displayName = this._getDisplayName(ent);
 			const hash = UrlUtil.autoEncodeHash(ent);
 
-			const ele = veT`<div class="ve-lst__row ve-flex-col">
+			const fnGetEle = () => veT`<div class="ve-lst__row ve-flex-col">
 				<a href="#${hash}" class="ve-lst__row-border ve-lst__row-inner">${displayName}</a>
 			</div>`
 				.vee.onn("contextmenu", evt => this._openContextMenu(evt, this._listMetas[headerId].list, listItem))
@@ -169,7 +170,7 @@ export class TableListPage extends ListPage {
 
 			const listItem = new ListItem({
 				id: i,
-				ele,
+				fnGetEle,
 				name: displayName,
 				values: {},
 				data: {
@@ -253,7 +254,7 @@ export class TableListPage extends ListPage {
 
 		const entry = row.resultAttitude
 			.replace(/{@dice (?<text>[^}]+)}/g, (...m) => {
-				const [rollText, displayText] = Renderer.splitTagByPipe(m.last().text);
+				const [rollText, displayText] = Renderer.splitTagByPipe(m.at(-1).text);
 				diceTagMetas.push({rollText, displayText});
 
 				const res = doRoll(rollText);
