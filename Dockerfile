@@ -1,4 +1,4 @@
-ARG IMAGE_ID_IMG=ghcr.io/5etools-mirror-3/5etools-img
+ARG IMAGE_ID_IMG=ghcr.io/5etools-mirror-3/5etools-2014-img
 ARG IMAGE_VERSION=latest
 # The asset image is currently amd64-only. Use it only as a file source so
 # the final image can still be built for arm64.
