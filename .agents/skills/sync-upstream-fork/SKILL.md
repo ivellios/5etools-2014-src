@@ -21,7 +21,9 @@ Use this skill when asked to update this fork from the original
    ```
 
    It requires a clean working tree, fetches both `main` branches, creates a
-   dated branch from `origin/main`, and merges `upstream/main`.
+   dated branch from `origin/main` and merges `upstream/main` when there is no
+   existing sync PR. If exactly one open sync PR exists, it updates that PR's
+   branch instead of creating a duplicate.
 4. If the script stops because the working tree is dirty, stop and explain
    what it found. Do not stash, delete, or move those changes without asking.
 
@@ -42,6 +44,9 @@ Use this skill when asked to update this fork from the original
   Do not silently drop fork-only commits or behavior.
 - If conflicts are resolved, finish the merge commit and continue with
   validation and publication; do not restart the merge script.
+- If more than one open sync PR exists, the script stops without changing
+  branches. Inspect the reported PRs and resolve duplicates before retrying;
+  never close a PR automatically because it may contain review context.
 
 ## Validation and delivery
 

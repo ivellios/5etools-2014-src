@@ -12,7 +12,8 @@ Default mode fetches origin/main and upstream/main, creates a branch from
 origin/main, then merges upstream/main. After validation, --publish pushes the
 branch and creates or updates a pull request against origin/main.
 
-If no branch name is provided in default mode, uses sync/upstream-YYYYMMDD.
+If no branch name is provided in default mode, updates the existing open sync
+PR if there is exactly one; otherwise creates sync/upstream-YYYYMMDD-HHMMSS.
 In --publish mode, the current branch is used if no name is provided.
 EOF
 }
@@ -75,26 +76,26 @@ else
 	git remote add upstream "$UPSTREAM_URL"
 fi
 
+case "$origin_url" in
+	https://github.com/*) origin_repo="${origin_url#https://github.com/}" ;;
+	ssh://git@github.com/*) origin_repo="${origin_url#ssh://git@github.com/}" ;;
+	git@github.com:*) origin_repo="${origin_url#git@github.com:}" ;;
+	*)
+		echo "Error: cannot determine the GitHub repository from origin: $origin_url" >&2
+		exit 2
+		;;
+esac
+origin_repo="${origin_repo%.git}"
+if [[ ! "$origin_repo" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]; then
+	echo "Error: unexpected GitHub origin repository path: $origin_repo" >&2
+	exit 2
+fi
+
 if [[ "$mode" == "publish" ]]; then
 	current_branch=$(git branch --show-current)
 	branch_name="${1:-$current_branch}"
 	if [[ -z "$branch_name" || "$branch_name" != "$current_branch" ]]; then
 		echo "Error: publish must run on the target branch (currently: ${current_branch:-detached HEAD})." >&2
-		exit 2
-	fi
-
-	case "$origin_url" in
-		https://github.com/*) origin_repo="${origin_url#https://github.com/}" ;;
-		ssh://git@github.com/*) origin_repo="${origin_url#ssh://git@github.com/}" ;;
-		git@github.com:*) origin_repo="${origin_url#git@github.com:}" ;;
-		*)
-			echo "Error: cannot determine the GitHub repository from origin: $origin_url" >&2
-			exit 2
-			;;
-	esac
-	origin_repo="${origin_repo%.git}"
-	if [[ ! "$origin_repo" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]; then
-		echo "Error: unexpected GitHub origin repository path: $origin_repo" >&2
 		exit 2
 	fi
 
@@ -136,13 +137,8 @@ if [[ "$mode" == "publish" ]]; then
 	exit 0
 fi
 
-branch_name="${1:-sync/upstream-$(date +%Y%m%d)}"
-if ! git check-ref-format --branch "$branch_name" >/dev/null 2>&1; then
-	echo "Error: invalid branch name: $branch_name" >&2
-	exit 2
-fi
-if git show-ref --verify --quiet "refs/heads/$branch_name"; then
-	echo "Error: local branch already exists: $branch_name" >&2
+if ! command -v gh >/dev/null 2>&1 || ! gh auth status --hostname github.com >/dev/null 2>&1; then
+	echo "Error: GitHub CLI (gh) must be installed and authenticated to find or create the sync PR." >&2
 	exit 2
 fi
 
@@ -157,8 +153,68 @@ if [[ "$upstream_only" -eq 0 ]]; then
 	exit 0
 fi
 
-echo "Creating $branch_name from origin/main..."
-git switch --create "$branch_name" origin/main
+origin_owner="${origin_repo%%/*}"
+open_sync_prs_raw=$(gh pr list \
+	--repo "$origin_repo" \
+	--state open \
+	--base main \
+	--json headRefName,headRepositoryOwner,url \
+	--jq ".[] | select((.headRefName | startswith(\"sync/upstream-\")) or (.headRefName | startswith(\"sync-upstream-\"))) | select(.headRepositoryOwner.login == \"$origin_owner\") | [.headRefName, .url] | @tsv")
+open_sync_prs=()
+while IFS= read -r open_sync_pr; do
+	if [[ -n "$open_sync_pr" ]]; then
+		open_sync_prs+=("$open_sync_pr")
+	fi
+done <<< "$open_sync_prs_raw"
+
+if [[ "${#open_sync_prs[@]}" -gt 1 ]]; then
+	echo "Error: found multiple open upstream sync PRs. No branch was changed." >&2
+	printf '  %s\n' "${open_sync_prs[@]}" >&2
+	echo "Review or close the duplicates manually, then retry." >&2
+	exit 2
+fi
+
+if [[ "${#open_sync_prs[@]}" -eq 1 ]]; then
+	IFS=$'\t' read -r existing_branch existing_pr_url <<< "${open_sync_prs[0]}"
+	if [[ -n "${1:-}" && "$1" != "$existing_branch" ]]; then
+		echo "Error: open sync PR already exists on $existing_branch: $existing_pr_url" >&2
+		echo "Omit the branch name to update that PR, or close it before starting a separate sync." >&2
+		exit 2
+	fi
+	branch_name="$existing_branch"
+	echo "Updating existing sync PR branch $branch_name: $existing_pr_url"
+	git fetch origin "$branch_name:refs/remotes/origin/$branch_name"
+	if git show-ref --verify --quiet "refs/heads/$branch_name"; then
+		local_sha=$(git rev-parse "$branch_name")
+		remote_sha=$(git rev-parse "refs/remotes/origin/$branch_name")
+		if [[ "$local_sha" != "$remote_sha" ]]; then
+			if git merge-base --is-ancestor "$local_sha" "$remote_sha"; then
+				git switch "$branch_name"
+				git merge --ff-only "refs/remotes/origin/$branch_name"
+			else
+				echo "Error: local branch $branch_name differs from its PR branch on origin." >&2
+				echo "No local commits were changed; inspect the branch before retrying." >&2
+				exit 2
+			fi
+		else
+			git switch "$branch_name"
+		fi
+	else
+		git switch --create "$branch_name" --track "refs/remotes/origin/$branch_name"
+	fi
+else
+	branch_name="${1:-sync/upstream-$(date +%Y%m%d-%H%M%S)}"
+	if ! git check-ref-format --branch "$branch_name" >/dev/null 2>&1; then
+		echo "Error: invalid branch name: $branch_name" >&2
+		exit 2
+	fi
+	if git show-ref --verify --quiet "refs/heads/$branch_name"; then
+		echo "Error: local branch already exists: $branch_name" >&2
+		exit 2
+	fi
+	echo "Creating $branch_name from origin/main..."
+	git switch --create "$branch_name" origin/main
+fi
 
 echo "Merging upstream/main..."
 if ! git merge --no-edit upstream/main; then
