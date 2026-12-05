@@ -918,7 +918,7 @@ class SublistManager {
 		const out = [RollerUtil.rollOnArray(array)];
 		for (let i = 0; i < length; ++i) {
 			let next = RollerUtil.rollOnArray(array);
-			while (next === out.last()) {
+			while (next === out.at(-1)) {
 				next = RollerUtil.rollOnArray(array);
 			}
 			out.push(next);
@@ -1072,7 +1072,7 @@ class ListPage {
 
 	/**
 	 * @param opts Options object.
-	 * @param opts.dataSource Main JSON data url or function to fetch main data.
+	 * @param {function(): Promise<object>} opts.dataSource Function to fetch main data.
 	 * @param [opts.prereleaseDataSource] Function to fetch prerelease data.
 	 * @param [opts.brewDataSource] Function to fetch brew data.
 	 * @param [opts.pFnGetFluff] Function to fetch fluff for a given entity.
@@ -1085,14 +1085,13 @@ class ListPage {
 	 * @param [opts.bookViewOptions.ClsBookView]
 	 * @param [opts.bookViewOptions.pageTitle]
 	 * @param [opts.bookViewOptions.namePlural]
-	 * @param [opts.bookViewOptions.propMarkdown]
+	 * @param [opts.bookViewOptions.isIncludeFluffMarkdown]
 	 * @param [opts.bookViewOptions.fnPartition]
 	 *
 	 * @param [opts.tableViewOptions] Table view options.
 	 * @param [opts.hasAudio] True if the entities have pronunciation audio.
 	 * @param [opts.isPreviewable] True if the entities can be previewed in-line as part of the list.
 	 * @param [opts.isLoadDataAfterFilterInit] If the order of data loading and filter-state loading should be flipped.
-	 * @param [opts.isLazyLoadingItems] If list items should be lazily loaded.
 	 * @param [opts.propEntryData]
 	 * @param [opts.listSyntax]
 	 * @param [opts.compSettings]
@@ -1112,7 +1111,6 @@ class ListPage {
 		this._hasAudio = opts.hasAudio;
 		this._isPreviewable = opts.isPreviewable;
 		this._isLoadDataAfterFilterInit = !!opts.isLoadDataAfterFilterInit;
-		this._isLazyLoadingItems = !!opts.isLazyLoadingItems;
 		this._propEntryData = opts.propEntryData;
 		this._listSyntax = opts.listSyntax || new ListUiUtil.ListSyntax({fnGetDataList: () => this._dataList, pFnGetFluff: opts.pFnGetFluff});
 		this._compSettings = opts.compSettings ? opts.compSettings : null;
@@ -1207,7 +1205,7 @@ class ListPage {
 		Hist.setFnLoadSubhash(this.pDoLoadSubHash.bind(this));
 		Hist.setFnHandleUnknownHash(this.pHandleUnknownHash.bind(this));
 
-		if (this._isLazyLoadingItems) this.handleFilterChange({isLazyLoad: true});
+		this.handleFilterChange({isLazyLoad: true});
 
 		this.primaryLists.forEach(list => list.init({
 			// Throttle input changes if the user has an arbitrarily large number of items loaded
@@ -1303,7 +1301,7 @@ class ListPage {
 	async pDoLoadExportedSublistSources (exportedSublist) { /* Implement as required */ }
 
 	async _pOnLoad_pGetData () {
-		const data = await (typeof this._dataSource === "string" ? DataUtil.loadJSON(this._dataSource) : this._dataSource());
+		const data = await this._dataSource();
 		const prerelease = await (this._prereleaseDataSource ? this._prereleaseDataSource() : PrereleaseUtil.pGetBrewProcessed());
 		const homebrew = await (this._brewDataSource ? this._brewDataSource() : BrewUtil2.pGetBrewProcessed());
 
@@ -1375,7 +1373,6 @@ class ListPage {
 			const isExcluded = ExcludeUtil.isExcluded(hash, it.__prop, it.source);
 			const listItem = this.getListItem(it, this._ixData, isExcluded, hash);
 			if (!listItem) continue;
-			if (this._isPreviewable) this._doBindPreview(listItem);
 			this._addListItem(listItem);
 		}
 
@@ -1425,6 +1422,20 @@ class ListPage {
 		this._list.addItem(listItem);
 	}
 
+	_getListItemEle ({listItem, isExcluded, html}) {
+		const ele = document.createElement("div");
+
+		ele.className = `ve-lst__row ve-flex-col ${isExcluded ? "ve-lst__row--blocklisted" : ""}`;
+		ele.innerHTML = html;
+
+		ele.addEventListener("click", evt => this._list.doSelect(listItem, evt));
+		ele.addEventListener("contextmenu", evt => this._openContextMenu(evt, this._list, listItem));
+
+		if (this._isPreviewable) this._doBindPreview({listItem, ele});
+
+		return ele;
+	}
+
 	/* -------------------------------------------- */
 
 	_doBindPreviewAllButton (btn) {
@@ -1435,7 +1446,7 @@ class ListPage {
 
 				this.primaryLists.forEach(list => {
 					list.visibleItems.forEach(listItem => {
-						const {btnToggleExpand, dispExpandedOuter, dispExpandedInner} = this._getPreviewEles(listItem);
+						const {btnToggleExpand, dispExpandedOuter, dispExpandedInner} = this._getPreviewEles({ele: listItem.ele});
 
 						if (!isExpand) return this._doPreviewCollapse({dispExpandedOuter, btnToggleExpand, dispExpandedInner});
 
@@ -1447,8 +1458,8 @@ class ListPage {
 	}
 
 	/** Requires a "[+]" button as the first list column, and the item to contain a second hidden display element. */
-	_doBindPreview (listItem) {
-		const {btnToggleExpand, dispExpandedOuter, dispExpandedInner} = this._getPreviewEles(listItem);
+	_doBindPreview ({listItem, ele}) {
+		const {btnToggleExpand, dispExpandedOuter, dispExpandedInner} = this._getPreviewEles({ele});
 
 		dispExpandedOuter.addEventListener("click", evt => {
 			evt.stopPropagation();
@@ -1462,9 +1473,9 @@ class ListPage {
 		});
 	}
 
-	_getPreviewEles (listItem) {
-		const btnToggleExpand = listItem.ele.firstElementChild.firstElementChild;
-		const dispExpandedOuter = listItem.ele.lastElementChild;
+	_getPreviewEles ({ele}) {
+		const btnToggleExpand = ele.firstElementChild.firstElementChild;
+		const dispExpandedOuter = ele.lastElementChild;
 		const dispExpandedInner = dispExpandedOuter.lastElementChild;
 
 		return {
@@ -1612,8 +1623,28 @@ class ListPage {
 		);
 	}
 
+	async _pHandleClick_doCopyMarkdown ({eleCopyEffect}) {
+		await MiscUtil.pCopyTextToClipboard(this._getLastRenderedMarkdown());
+		JqueryUtil.showCopiedEffect(eleCopyEffect);
+	}
+
 	_pHandleClick_doDownloadMarkdown () {
 		DataUtil.userDownloadText(`${this._lastRender.entity._displayName || this._lastRender.entity.name}.md`, this._getLastRenderedMarkdown());
+	}
+
+	/* -------------------------------------------- */
+
+	async _pHandleClick_doCopySourceData ({eleCopyEffect}) {
+		await MiscUtil.pCopyTextToClipboard(JSON.stringify(DataUtil.cleanJson(this._lastRender.entity), null, "\t"));
+		JqueryUtil.showCopiedEffect(eleCopyEffect);
+	}
+
+	_pHandleClick_doDownloadSourceData () {
+		DataUtil.userDownload(
+			this._lastRender.entity._displayName || this._lastRender.entity.name,
+			DataUtil.cleanJson(this._lastRender.entity),
+			{isSkipAdditionalMetadata: true},
+		);
 	}
 
 	/* -------------------------------------------- */
@@ -1768,7 +1799,7 @@ class ListPage {
 			const listsWithVisibleItems = lists.filter(list => list.visibleItems.length);
 			const tgtItem = dir === 1
 				? listsWithVisibleItems[0].visibleItems[0]
-				: listsWithVisibleItems.last().visibleItems.last();
+				: listsWithVisibleItems.at(-1).visibleItems.at(-1);
 			if (tgtItem) {
 				this.setListItemHash(tgtItem.data.hashCurr ?? tgtItem.data.hash);
 			}
@@ -1794,7 +1825,7 @@ class ListPage {
 		for (; ixListOther >= 0 && ixListOther < listsCandidate.length; ixListOther += dir) {
 			if (!listsCandidate[ixListOther]?.visibleItems?.length) continue;
 
-			const tgtItemOtherList = dir === 1 ? listsCandidate[ixListOther].visibleItems[0] : listsCandidate[ixListOther].visibleItems.last();
+			const tgtItemOtherList = dir === 1 ? listsCandidate[ixListOther].visibleItems[0] : listsCandidate[ixListOther].visibleItems.at(-1);
 			if (!tgtItemOtherList) continue;
 
 			this.setListItemHash(tgtItemOtherList.data.hashCurr ?? tgtItemOtherList.data.hash);
@@ -1960,10 +1991,27 @@ class ListPage {
 			),
 			null,
 			new ContextUtil.Action(
-				"Export as Image (SHIFT to Copy Image; SHIFT+ALT to Copy in Day Theme)",
-				evt => this._pHandleClick_exportAsImage({evt, isFast: evt.shiftKey, isForceDayTheme: evt.altKey, eleCopyEffect: btnOptions}),
+				"Copy as Image (SHIFT to Copy in Day Theme)",
+				evt => this._pHandleClick_exportAsImage({evt, isFast: true, isForceDayTheme: evt.shiftKey, eleCopyEffect: btnOptions}),
+			),
+			new ContextUtil.Action(
+				"Export as Image",
+				evt => this._pHandleClick_exportAsImage({evt, eleCopyEffect: btnOptions}),
 			),
 			null,
+			new ContextUtil.Action(
+				"Copy Source Data",
+				() => this._pHandleClick_doCopySourceData({eleCopyEffect: btnOptions}),
+			),
+			new ContextUtil.Action(
+				"Download Source Data",
+				() => this._pHandleClick_doDownloadSourceData(),
+			),
+			null,
+			new ContextUtil.Action(
+				"Copy as Markdown",
+				() => this._pHandleClick_doCopyMarkdown({eleCopyEffect: btnOptions}),
+			),
 			new ContextUtil.Action(
 				"Download as Markdown",
 				() => this._pHandleClick_doDownloadMarkdown(),
@@ -2151,12 +2199,11 @@ class ListPage {
 	/* -------------------------------------------- */
 
 	handleFilterChange ({isLazyLoad = false} = {}) {
-		const f = this._filterBox.getValues();
-		const isFilterValuesUnchanged = this._lastListFilterValues != null && CollectionUtil.deepEquals(this._lastListFilterValues, f);
-		this._lastListFilterValues = f;
+		const filterValues = this._filterBox.getValues();
 
-		if (!isFilterValuesUnchanged) {
-			const listFilter = listItem => this._pageFilter.toDisplay(f, this._dataList[listItem.getId()]);
+		if (!CollectionUtil.deepEquals(this._lastListFilterValues, filterValues)) {
+			this._lastListFilterValues = filterValues;
+			const listFilter = listItem => this._pageFilter.toDisplay(filterValues, this._dataList[listItem.getId()]);
 			for (const primaryList of this.primaryLists) primaryList.filter(listFilter);
 		}
 
@@ -2169,8 +2216,6 @@ class ListPage {
 
 	async _pDoLoadHash ({id, lockToken}) {
 		this._pgContent.vee.empty();
-
-		this._doScrollStatsTop();
 
 		this._renderer.setFirstSection(true);
 		const ent = this._dataList[id];
@@ -2192,6 +2237,8 @@ class ListPage {
 		});
 
 		this._updateSelected();
+
+		this._doScrollStatsTop();
 
 		await this._renderStats_pBuildFluffTabs({
 			ent,
@@ -2674,7 +2721,7 @@ class ListPageBookView extends BookModeViewBase {
 			nameSingular,
 			namePlural,
 			isSublistItemsCountable = false,
-			propMarkdown,
+			isIncludeFluffMarkdown = false,
 			fnPartition = null,
 			...rest
 		},
@@ -2686,10 +2733,9 @@ class ListPageBookView extends BookModeViewBase {
 		this._nameSingular = nameSingular;
 		this._namePlural = namePlural;
 		this._isSublistItemsCountable = isSublistItemsCountable;
-		this._propMarkdown = propMarkdown;
+		this._isIncludeFluffMarkdown = isIncludeFluffMarkdown;
 		this._fnPartition = fnPartition;
 
-		this._bookViewToShow = null;
 		this._comp = new _ListPageBookViewComponent();
 		this._fnsCleanupCompRender = [];
 	}
@@ -2721,40 +2767,44 @@ class ListPageBookView extends BookModeViewBase {
 	async _pGetWrpControls ({wrpContent}) {
 		const out = await super._pGetWrpControls({wrpContent});
 		const {wrpPrint} = out;
-		if (this._propMarkdown) this._getControlsMarkdown().vee.appendTo(wrpPrint);
+		this._getControlsMarkdown().vee.appendTo(wrpPrint);
 		if (this._isSublistItemsCountable) this._getControlsCount().vee.appendTo(wrpPrint);
 		return out;
+	}
+
+	_getRenderableContentMeta () {
+		const entityMetas = this._sublistManager.getSublistedEntityMetas()
+			.sort(({entity: a}, {entity: b}) => this._getSorted(a, b));
+		const cntEntsPinned = entityMetas.length;
+
+		if (!cntEntsPinned) {
+			const entity = this._fnGetEntLastLoaded();
+			return {entityMetas: entity ? [{entity, count: 1}] : [], cntEntsPinned};
+		}
+
+		if (!this._fnPartition) return {entityMetas, cntEntsPinned};
+
+		// TODO(Future) refactor to keep partitions throughout pipeline
+		const partitions = [];
+		entityMetas.forEach(entityMeta => {
+			const partition = this._fnPartition(entityMeta.entity);
+			(partitions[partition] = partitions[partition] || []).push(entityMeta);
+		});
+
+		return {entityMetas: partitions.filter(Boolean).flat(), cntEntsPinned};
 	}
 
 	async _pGetRenderContentMeta ({wrpContent, wrpContentOuter}) {
 		wrpContent.vee.addClass("ve-p-2");
 
-		this._bookViewToShow = this._sublistManager.getSublistedEntityMetas()
-			.sort(this._getSorted.bind(this));
+		const {entityMetas, cntEntsPinned} = this._getRenderableContentMeta();
+		const stack = entityMetas
+			.flatMap(({entity, count}) => Array.from({length: this._comp._state.isRenderCopies ? count : 1}, () => this._getRenderedEnt(entity)));
 
-		const partitions = [];
-		if (this._fnPartition) {
-			this._bookViewToShow.forEach(entityMeta => {
-				const partition = this._fnPartition(entityMeta);
-				(partitions[partition] = partitions[partition] || []).push(entityMeta);
-			});
-		} else partitions[0] = this._bookViewToShow;
-
-		const stack = partitions
-			.filter(Boolean)
-			.flatMap(arr => {
-				return arr
-					.flatMap(({entity, count}) => Array.from({length: this._comp._state.isRenderCopies ? count : 1}, () => this._getRenderedEnt(entity)));
-			});
-
-		if (!this._bookViewToShow.length && Hist.lastLoadedId != null) {
-			stack.push(this._getRenderedEnt(this._fnGetEntLastLoaded()));
-		}
-
-		wrpContent.vee.appends(stack.join(""));
+		if (stack.length) wrpContent.vee.appends(stack.join(""));
 
 		return {
-			cntSelectedEnts: this._bookViewToShow.length,
+			cntSelectedEnts: cntEntsPinned,
 			isAnyEntityRendered: !!stack.length,
 		};
 	}
@@ -2767,43 +2817,26 @@ class ListPageBookView extends BookModeViewBase {
 		</div>`;
 	}
 
-	_getVisibleAsMarkdown () {
-		const toRender = this._bookViewToShow?.length
-			? this._bookViewToShow.map(({entity}) => entity)
-			: [this._fnGetEntLastLoaded()];
-		const parts = [...toRender]
-			.sort(this._getSorted.bind(this))
-			// Ignore count, as we presume markdown is not being printed
-			.map(entity => this._getEntityMarkdown(entity));
+	async _pGetVisibleAsMarkdown () {
+		const {entityMetas} = this._getRenderableContentMeta();
 
-		const out = [];
-		let charLimit = RendererMarkdown.CHARS_PER_PAGE;
-		for (let i = 0; i < parts.length; ++i) {
-			const part = parts[i];
-			out.push(part);
-
-			if (i < parts.length - 1) {
-				if ((charLimit -= part.length) < 0) {
-					if (VetoolsConfig.get("markdown", "isAddPageBreaks")) out.push("", "\\pagebreak", "");
-					charLimit = RendererMarkdown.CHARS_PER_PAGE;
-				}
-			}
-		}
-
-		return out.join("\n\n");
+		return RendererMarkdown.exporting.pGetMarkdownDoc({
+			ents: entityMetas.map(({entity}) => entity),
+			isIncludeFluff: this._isIncludeFluffMarkdown,
+		});
 	}
 
 	_getControlsMarkdown () {
-		const btnDownloadMarkdown = veT`<button class="ve-btn ve-btn-default ve-btn-sm">Download as Markdown</button>`
-			.vee.onn("click", () => DataUtil.userDownloadText(`${UrlUtil.getCurrentPage().replace(".html", "")}.md`, this._getVisibleAsMarkdown()));
+		const btnDownloadMarkdown = veT`<button class="ve-btn ve-btn-default ve-btn-xs">Download as Markdown</button>`
+			.vee.onn("click", async () => DataUtil.userDownloadText(`${UrlUtil.getCurrentPage().replace(".html", "")}.md`, await this._pGetVisibleAsMarkdown()));
 
-		const btnCopyMarkdown = veT`<button class="ve-btn ve-btn-default ve-btn-sm ve-px-2" title="Copy Markdown to Clipboard"><span class="glyphicon glyphicon-copy"></span></button>`
+		const btnCopyMarkdown = veT`<button class="ve-btn ve-btn-default ve-btn-xs ve-px-2" title="Copy Markdown to Clipboard"><span class="glyphicon glyphicon-copy"></span></button>`
 			.vee.onn("click", async () => {
-				await MiscUtil.pCopyTextToClipboard(this._getVisibleAsMarkdown());
+				await MiscUtil.pCopyTextToClipboard(await this._pGetVisibleAsMarkdown());
 				JqueryUtil.showCopiedEffect(btnCopyMarkdown);
 			});
 
-		const btnDownloadMarkdownSettings = veT`<button class="ve-btn ve-btn-default ve-btn-sm ve-px-2" title="Markdown Settings"><span class="glyphicon glyphicon-cog"></span></button>`
+		const btnDownloadMarkdownSettings = veT`<button class="ve-btn ve-btn-default ve-btn-xs ve-px-2" title="Markdown Settings"><span class="glyphicon glyphicon-cog"></span></button>`
 			.vee.onn("click", async () => RendererMarkdown.pShowSettingsModal());
 
 		return veT`<div class="ve-flex-v-center ve-btn-group ve-ml-3">
@@ -2822,16 +2855,12 @@ class ListPageBookView extends BookModeViewBase {
 		this._fnsCleanupCompRender.push(() => this._comp._removeHookBase("isRenderCopies", hkIsRenderCopies));
 
 		return veT`<label class="ve-flex-vh-center ve-ml-3">
-			<span class="ve-mr-2 ve-help" title="If enabled, each copy of a listed ${this._nameSingular} will be displayed separately. This may be preferable when printing handouts.">Show Duplicates</span>
 			${cbIsRenderCopies}
+			<span class="ve-ml-2 ve-help" title="If enabled, each copy of a listed ${this._nameSingular} will be displayed separately. This may be preferable when printing handouts.">Show Duplicates</span>
 		</label>`;
 	}
 
 	_getSorted (a, b) {
 		return SortUtil.ascSortLower(a.name, b.name);
-	}
-
-	_getEntityMarkdown (ent) {
-		return RendererMarkdown.get().render({type: "statblockInline", statblockType: this._propMarkdown, statblockData: ent}).trim();
 	}
 }

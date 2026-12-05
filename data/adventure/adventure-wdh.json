@@ -539,7 +539,7 @@
 									"id": "011",
 									"page": 6,
 									"entries": [
-										"Victoro and {@creature Ammalia Cassalanter|WDH} are Waterdavian nobles and secret devil worshipers. The Cassalanters plan to use the cache of dragons to buy back the souls of their children, which they traded to Asmodeus for power. Their estate, Cassalanter Villa, has a temple of Asmodeus hidden underneath it, as described in chapter 6.",
+										"Victoro and {@creature Ammalia Cassalanter|WDH} are Waterdavian nobles and secret devil worshipers. The Cassalanters plan to use the cache of dragons to buy back the souls of their children, which they traded to Asmodeus for power. Their estate, Cassalanter Villa, has a temple of Asmodeus hidden underneath it, as described in {@area chapter 6|2d5|x}.",
 										"The Cassalanters try to misdirect and discredit the characters rather than murder them. Victoro and Ammalia rely on their noble status to protect them, and the last thing they want is the City Watch on their doorstep.",
 										"If you choose the Cassalanters as the villains, the adventure takes place in the summer."
 									]
@@ -550,7 +550,7 @@
 									"id": "012",
 									"page": 6,
 									"entries": [
-										"{@creature Jarlaxle Baenre|WDH} is a drow swashbuckler and the secret lord of Luskan, the City of Sails. Jarlaxle plans to use the cache of dragons to buy his way into the Lords' Alliance, a confederation of cities and towns that band together against common threats. Jarlaxle also wants the {@item dragonstaff of Ahghairon|WDH} for leverage in his negotiations. In the magical guise of a human sea captain named Zardoz Zord, Jarlaxle runs a traveling carnival called the Sea Maidens Faire and lairs aboard a ship in Waterdeep's harbor that has a submarine (the {@i Scarlet Marpenoth}) underneath it, as described in chapter 7.",
+										"{@creature Jarlaxle Baenre|WDH} is a drow swashbuckler and the secret lord of Luskan, the City of Sails. Jarlaxle plans to use the cache of dragons to buy his way into the Lords' Alliance, a confederation of cities and towns that band together against common threats. Jarlaxle also wants the {@item dragonstaff of Ahghairon|WDH} for leverage in his negotiations. In the magical guise of a human sea captain named Zardoz Zord, Jarlaxle runs a traveling carnival called the Sea Maidens Faire and lairs aboard a ship in Waterdeep's harbor that has a submarine (the {@i Scarlet Marpenoth}) underneath it, as described in {@area chapter 7|350|x}.",
 										"Jarlaxle delights in thwarting his enemies, enjoys the complications that arise when adventurers try to meddle in his affairs, and loves to see the looks on their faces when he finally gets the better of them. He doesn't suffer fools who threaten him, however. If forced into a violent confrontation, he swiftly and brutally kills someone to make an example of them and then walks off.",
 										"If you choose Jarlaxle as the villain, the adventure takes place in the autumn."
 									]
@@ -1277,7 +1277,7 @@
 							"page": 14,
 							"entries": [
 								"Various factions have roots in Waterdeep, and any character with the faction agent background (described in the Sword Coast Adventurer's Guide) can choose to belong to one of the factions described below, provided the character meets the faction's prerequisites.",
-								"If you're using the optional renown rules described in chapter 1 of the {@book Dungeon Master's Guide|dmg}, allow a player whose character has the faction agent background to roll a {@dice d4} to determine that character's renown at the start of the adventure. See the \"Tracking Renown\" sidebar for more information.",
+								"If you're using the optional renown rules described in chapter 1 of the {@book Dungeon Master's Guide|dmg}, allow a player whose character has the faction agent background to roll a {@dice d4} to determine that character's renown at the start of the adventure. See the \"{@area Tracking Renown|032|x}\" sidebar for more information.",
 								"Characters of other backgrounds will have opportunities to join a faction later in the adventure. Any such character must meet a faction's prerequisites to be eligible to join it, and the character's starting renown is 0.",
 								"Characters who have renown greater than 0 in a faction can gain its support in times of need by reaching out to an influential NPC member of that faction. As a character's renown improves, so does the quality of the support. A faction might also help non-members who further its interests. The descriptions of the factions that follow include suggestions for how support from a faction can manifest.",
 								"You decide the extent to which a faction will assist the adventurers, based on each faction's perception of how important or valuable the adventurers are. For example, if the characters earn {@creature Laeral Silverhand|WDH}'s trust and her support of them becomes public knowledge, members of Bregan D'aerthe might aid the characters so that {@creature Jarlaxle Baenre|WDH} can curry favor with the Open Lord of Waterdeep.",
@@ -1741,7 +1741,7 @@
 														"One nearby shop stands out from the others. It has a deep purple facade, and in its window hangs a stuffed beholder. Above the door hangs a sign whose elaborate letters spell out \"Old Xoblob Shop.\""
 													]
 												},
-												"If the characters check out the shop, continue with \"Old Xoblob Shop.\" If they don't, they find the tavern without further incident; see \"The Skewered Dragon\" below."
+												"If the characters check out the shop, continue with \"Old Xoblob Shop.\" If they don't, they find the tavern without further incident; see \"{@area The Skewered Dragon|05e|x}\" below."
 											]
 										},
 										{
@@ -1865,10 +1865,10 @@
 											"imageType": "map",
 											"grid": {
 												"type": "square",
-												"size": 58,
-												"offsetX": 26,
-												"offsetY": -10,
-												"scale": 2
+												"size": 57,
+												"scale": 0.998959,
+												"offsetX": 48,
+												"offsetY": 36
 											},
 											"title": "Zhent Warehouse",
 											"mapRegions": [
@@ -2046,9 +2046,10 @@
 											"imageType": "mapPlayer",
 											"grid": {
 												"type": "square",
-												"size": 50,
-												"offsetX": 1,
-												"offsetY": 1
+												"size": 59,
+												"scale": 0.99435,
+												"offsetX": 29,
+												"offsetY": 55
 											},
 											"title": "Zhent Warehouse, Lower (Player Version)"
 										}
@@ -2287,10 +2288,10 @@
 											"imageType": "map",
 											"grid": {
 												"type": "square",
-												"size": 73,
-												"offsetX": -21,
-												"offsetY": 6,
-												"scale": 2
+												"size": 56,
+												"scale": 0.996007,
+												"offsetX": 7,
+												"offsetY": 18
 											},
 											"title": "Xanathar Guild Hideout",
 											"mapRegions": [
@@ -2698,17 +2699,18 @@
 											"imageType": "mapPlayer",
 											"grid": {
 												"type": "square",
-												"size": 50,
-												"offsetX": 3
+												"size": 65,
+												"scale": 1.005648,
+												"offsetX": 51,
+												"offsetY": 13
 											},
 											"title": "Player Version",
 											"mapParent": {
 												"id": "526",
-												"offsetX": -16,
-												"offsetY": -27,
-												"scaleX": 0.7334,
-												"scaleY": 0.7235,
-												"autoScale": true
+												"offsetX": 300,
+												"offsetY": 175,
+												"scaleX": 0.8696,
+												"scaleY": 0.870156
 											}
 										}
 									]
@@ -3036,10 +3038,10 @@
 											"imageType": "map",
 											"grid": {
 												"type": "square",
-												"size": 56,
-												"offsetX": -36,
-												"offsetY": 56,
-												"scale": 8
+												"size": 50,
+												"scale": 3.7918,
+												"offsetX": 47,
+												"offsetY": 39
 											},
 											"title": "Trollskull Alley",
 											"mapRegions": [
@@ -3307,14 +3309,18 @@
 											"imageType": "mapPlayer",
 											"grid": {
 												"type": "square",
-												"size": 56,
-												"offsetX": -36,
-												"offsetY": 56,
-												"scale": 8
+												"size": 50,
+												"scale": 3.472257,
+												"offsetX": 25,
+												"offsetY": 2
 											},
 											"title": "Player Version",
 											"mapParent": {
-												"id": "527"
+												"id": "527",
+												"offsetX": 269,
+												"offsetY": 194,
+												"scaleX": 0.915646,
+												"scaleY": 0.915816
 											}
 										}
 									]
@@ -3518,7 +3524,7 @@
 											"type": "list",
 											"items": [
 												"Rishaal is neutral.",
-												"He has these racial traits: He can use his action to exhale a 15-foot cone of fire (but can't do this again until he finishes a short or long rest); each creature in the cone must make a {@dc 10} Dexterity saving throw, taking {@dice 2d6} fire damage on a failed save, or half as much damage on a successful one. He has resistance to fire damage. He speaks Common, Draconic, Dwarvish, and Elvish."
+												"He has these racial traits: He can use his action to exhale a 15-foot cone of fire (but can't do this again until he finishes a short or long rest); each creature in the cone must make a {@dc 10} Dexterity saving throw, taking {@damage 2d6} fire damage on a failed save, or half as much damage on a successful one. He has resistance to fire damage. He speaks Common, Draconic, Dwarvish, and Elvish."
 											]
 										},
 										{
@@ -3701,7 +3707,7 @@
 											"id": "0ab",
 											"page": 35,
 											"entries": [
-												"The characters' main contact in the Emerald Enclave is {@creature Melannor Fellbranch|wdh}, the friendly but humorless groundskeeper of Phaulkonmere, a compound located one block south of Kolat Towers (see chapter 8). Phaulkonmere is owned by the Tarm and Phaulkon noble families. Melannor delivers missions by way of {@spell animal messenger} spells and is partial to using cats and pigeons as couriers. He quickly assigns new members their first mission.",
+												"The characters' main contact in the Emerald Enclave is {@creature Melannor Fellbranch|wdh}, the friendly but humorless groundskeeper of Phaulkonmere, a compound located one block south of Kolat Towers (see {@area chapter 8|3cc|x}). Phaulkonmere is owned by the Tarm and Phaulkon noble families. Melannor delivers missions by way of {@spell animal messenger} spells and is partial to using cats and pigeons as couriers. He quickly assigns new members their first mission.",
 												"{@creature Melannor Fellbranch|wdh|Melannor} is a half-elf {@creature druid}, with these changes:",
 												{
 													"type": "list",
@@ -3813,7 +3819,7 @@
 														[
 															"5th",
 															"\"{@creature Xanathar|WDH} is using intellect devourers to take control of Waterdavians in key positions throughout the city. We must deal with this problem at once. Infiltrate {@creature Xanathar|WDH}'s lair and destroy whatever is responsible for creating these creatures.\"",
-															"The characters must slay {@creature Nihiloor|WDH} the {@creature mind flayer} (see {@area appendix B|494|x}). They can stake out a Xanathar Guild hideout (see chapter 1) and wait for {@creature Nihiloor|WDH} to show up there, or confront the mind flayer in {@creature Xanathar|WDH}'s lair (see chapter 5). {@i Reward}: Each Gray Hand character gains 2 renown. Every character who participated in the raid receives a {@item potion of resistance}. In addition, Vajra covers the cost of any {@spell raise dead} spells needed to bring back dead characters."
+															"The characters must slay {@creature Nihiloor|WDH} the {@creature mind flayer} (see {@area appendix B|494|x}). They can stake out a Xanathar Guild hideout (see {@area chapter 1|049|x}) and wait for {@creature Nihiloor|WDH} to show up there, or confront the mind flayer in {@creature Xanathar|WDH}'s lair (see {@area chapter 5|25c|x}). {@i Reward}: Each Gray Hand character gains 2 renown. Every character who participated in the raid receives a {@item potion of resistance}. In addition, Vajra covers the cost of any {@spell raise dead} spells needed to bring back dead characters."
 														]
 													]
 												}
@@ -3973,7 +3979,7 @@
 														[
 															"3rd",
 															"\"A notorious thief called the {@creature Black Viper|WDH}, long thought dead, has apparently returned to Waterdeep. She has already robbed at least a dozen noble estates. No one knows her identity because she wears a mask, but it was reported in The Waterdeep Wazoo that she's a noble. Find out what else the broadsheet's publisher knows about her and report back to me.\"",
-															"The characters can meet with Gaxly Rudderbust (N male Illuskan human {@creature commoner}), the publisher of The Waterdeep Wazoo, and either succeed on a {@dc 12} Charisma (Intimidation or Persuasion) check or bribe him with at least 50 gp. If they do so, Gaxly shares his suspicions that the {@creature Black Viper|WDH} is the secret, evil twin sister of {@creature Ammalia Cassalanter|WDH} (see {@area appendix B|494|x}), and that she wears a mask to hide a disfigurement. Interviewing the Cassalanters at their villa (see chapter 6) or conducting a day-long investigation and succeeding on a {@dc 15} Intelligence (Investigation) check reveals that no such person exists. {@i Reward}: Each Order of the Gauntlet character gains 1 renown for reporting what Gaxly said."
+															"The characters can meet with Gaxly Rudderbust (N male Illuskan human {@creature commoner}), the publisher of The Waterdeep Wazoo, and either succeed on a {@dc 12} Charisma (Intimidation or Persuasion) check or bribe him with at least 50 gp. If they do so, Gaxly shares his suspicions that the {@creature Black Viper|WDH} is the secret, evil twin sister of {@creature Ammalia Cassalanter|WDH} (see {@area appendix B|494|x}), and that she wears a mask to hide a disfigurement. Interviewing the Cassalanters at their villa (see {@area chapter 6|2d5|x}) or conducting a day-long investigation and succeeding on a {@dc 15} Intelligence (Investigation) check reveals that no such person exists. {@i Reward}: Each Order of the Gauntlet character gains 1 renown for reporting what Gaxly said."
 														],
 														[
 															"4th",
@@ -4071,7 +4077,7 @@
 														[
 															"5th",
 															"\"{@creature Skeemo Weirdbottle|WDH} has betrayed us! The little worm has been feeding information to our enemies. He must be eliminated. Make it look like an accident.\"",
-															"{@creature Skeemo Weirdbottle|WDH} (see {@area appendix B|494|x}) manages to stay one step ahead of the characters. As they approach his shop, they see him ride off in a dray with five other passengers and a driver (all {@creature commoner||commoners}). If Skeemo realizes he's being followed, he casts fly and takes to the air. If the effect is dispelled or the characters maintain pursuit, he casts greater invisibility on himself and uses crowds to cover his escape. If the characters fail to nab him, he takes refuge in Kolat Towers (see chapter 8). {@i Reward}: Each Zhentarim character gains 2 renown if Skeemo is eliminated without implicating the Black Network. In addition, characters who snatch Skeemo's satchel find that it holds his spellbook (containing all the spells he has prepared), a {@item potion of mind reading}, and 150 gp in a silk coin purse."
+															"{@creature Skeemo Weirdbottle|WDH} (see {@area appendix B|494|x}) manages to stay one step ahead of the characters. As they approach his shop, they see him ride off in a dray with five other passengers and a driver (all {@creature commoner||commoners}). If Skeemo realizes he's being followed, he casts fly and takes to the air. If the effect is dispelled or the characters maintain pursuit, he casts greater invisibility on himself and uses crowds to cover his escape. If the characters fail to nab him, he takes refuge in Kolat Towers (see {@area chapter 8|3cc|x}). {@i Reward}: Each Zhentarim character gains 2 renown if Skeemo is eliminated without implicating the Black Network. In addition, characters who snatch Skeemo's satchel find that it holds his spellbook (containing all the spells he has prepared), a {@item potion of mind reading}, and 150 gp in a silk coin purse."
 														]
 													]
 												}
@@ -4575,7 +4581,7 @@
 											]
 										},
 										"The creature atop the temple is Nim, a {@creature nimblewright|WDH} (see {@area appendix B|494|x}). Nim was given to the temple as a gift from a visiting Lantanese wizard and has been creating its own inventions on the sly. One of those inventions was the nimblewright that detonated the fireball in Trollskull Alley. Another less-dangerous invention, a mechanical sparrow, is on an accidental collision course with the party.",
-										"Have the characters roll initiative. Nim's mechanical bird acts on initiative count 10, has a flying speed of 60 feet, and starts 60 feet away from the characters. It has AC 15, 1 hit point, and immunity to poison and psychic damage. On its turn, it flies toward one party member at random and makes a melee weapon attack ({@hit 0} to hit) against that character. On a hit, the bird deals 2 ({@dice 1d3}) piercing damage as it slams into the character with surprising force. On a miss, it crashes. Either way, it's destroyed on impact.",
+										"Have the characters roll initiative. Nim's mechanical bird acts on initiative count 10, has a flying speed of 60 feet, and starts 60 feet away from the characters. It has AC 15, 1 hit point, and immunity to poison and psychic damage. On its turn, it flies toward one party member at random and makes a melee weapon attack ({@hit 0} to hit) against that character. On a hit, the bird deals 2 ({@damage 1d3}) piercing damage as it slams into the character with surprising force. On a miss, it crashes. Either way, it's destroyed on impact.",
 										"After the attack, Nim withdraws into the temple's attic through a secret hatch in the roof and lies low, hoping the characters don't report the incident to the temple's acolytes."
 									]
 								},
@@ -4616,7 +4622,7 @@
 													"type": "list",
 													"items": [
 														"{@creature Valetta|WDH} is neutral.",
-														"She has these racial traits: She can use her action to exhale a 5-foot-wide, 30-foot line of lightning (but can't do this again until she finishes a short or long rest); each creature in the line must make a {@dc 11} Dexterity saving throw, taking {@dice 2d6} lightning damage on a failed save, or half as much damage on a successful one. She has resistance to lightning damage. She speaks Common and Draconic."
+														"She has these racial traits: She can use her action to exhale a 5-foot-wide, 30-foot line of lightning (but can't do this again until she finishes a short or long rest); each creature in the line must make a {@dc 11} Dexterity saving throw, taking {@damage 2d6} lightning damage on a failed save, or half as much damage on a successful one. She has resistance to lightning damage. She speaks Common and Draconic."
 													]
 												},
 												"If the characters mention the figure they saw on the roof of the temple, {@creature Valetta|wdh} identifies it as Nim, a {@creature nimblewright|wdh} that was gifted to the temple by a Lantanese wizard. If they describe the incident involving the mechanical bird, {@creature Valetta|WDH} sighs and leads them up a spiral staircase to an attic that Nim uses as a lair-only to find the attic's door fitted with a new lock. {@creature Valetta|WDH} doesn't recognize the lock or have a key to open it, but a character using thieves' tools can pick the lock with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also opens the door. {@creature Valetta|WDH} won't allow characters to break down the door, but she does permit them to speak to Nim through the door. A character can persuade Nim to unlock the door with a successful {@dc 17} Charisma (Persuasion) check. {@creature Valetta|wdh} grants advantage on the roll by strongly urging Nim to comply."
@@ -4720,7 +4726,7 @@
 													"id": "0ea",
 													"page": 48,
 													"entries": [
-														"Characters who accept Zord's offer are shuttled by dinghy to his flagship, welcomed aboard by drow crew members magically disguised as attractive humans (see chapter 7 for more information), and led to the captain's dining cabin ({@area J10|371}):",
+														"Characters who accept Zord's offer are shuttled by dinghy to his flagship, welcomed aboard by drow crew members magically disguised as attractive humans (see {@area chapter 7|350|x} for more information), and led to the captain's dining cabin ({@area J10|371}):",
 														{
 															"type": "insetReadaloud",
 															"id": "0eb",
@@ -4752,7 +4758,7 @@
 															]
 														},
 														"If the characters mention the {@item Stone of Golorr|WDH}, Zord shrugs his shoulders in a manner that suggests he doesn't know what they're talking about. He also feigns disinterest in Waterdeep politics, saying, \"Every city has problems, I suppose. My job as an entertainer is to make people forget about politics for a while.\" Characters who are suspicious of Zord can make a {@dc 24} Wisdom (Insight) check. Any character who succeeds on the check senses that there's much more to him than meets the eye.",
-														"Jarlaxle owns a {@item hat of disguise} but doesn't need it to hide his true form while he's aboard any of his ships. His disguise (and the disguises of his drow subordinates) can be dispelled only by destroying the ship's figurehead (see chapter 7). If the characters somehow discern his true form, Jarlaxle gives the party a slow nod of his head, dryly says \"Bravo!\" and lets them make the next move.",
+														"Jarlaxle owns a {@item hat of disguise} but doesn't need it to hide his true form while he's aboard any of his ships. His disguise (and the disguises of his drow subordinates) can be dispelled only by destroying the ship's figurehead (see {@area chapter 7|350|x}). If the characters somehow discern his true form, Jarlaxle gives the party a slow nod of his head, dryly says \"Bravo!\" and lets them make the next move.",
 														"When dinner is concluded, Zord bids the characters farewell and sees that they are escorted safely back to the docks."
 													]
 												}
@@ -4854,7 +4860,7 @@
 												"The characters can insert themselves into Gralhund Villa and accost its residents with impunity if they're careful to pin the violence on the Zhents or if they're able to enter and leave unseen before the City Watch shows up to arrest everyone.",
 												"Sneaking in or out of the villa without being seen or heard by neighbors and passersby requires each character to succeed on a {@dc 15} Dexterity (Stealth) check. A character who has proficiency in the Stealth skill can take disadvantage on the check to grant advantage on another party member's check (essentially compensating for a less stealthy companion).",
 												"If the characters side with the Gralhunds in the conflict, Lady Gralhund is inclined to overlook their trespass. Her demeanor sours, however, if they start asking too many questions. She vigorously denies accusations that her family is involved with the Black Network and claims the Zhents were holding her family hostage (a false claim also parroted by her husband, her bodyguard, her children, and her staff). If the characters assault any member of the household or brandish weapons in an attempt to intimidate, the Gralhunds inform the City Watch of the party's crimes.",
-												"During the characters' invasion of Gralhund Villa, the {@creature nimblewright|wdh} flees the estate with the {@item Stone of Golorr|WDH} (see chapter 4 for more information on its destination). If the characters are using Nim's nimblewright detector to track the nimblewright, the device lets them know that the nimblewright has fled the scene, but not the direction it went."
+												"During the characters' invasion of Gralhund Villa, the {@creature nimblewright|wdh} flees the estate with the {@item Stone of Golorr|WDH} (see {@area chapter 4|123|x} for more information on its destination). If the characters are using Nim's nimblewright detector to track the nimblewright, the device lets them know that the nimblewright has fled the scene, but not the direction it went."
 											]
 										}
 									]
@@ -4903,10 +4909,9 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 62,
-														"offsetX": 31,
-														"offsetY": -18,
-														"scale": 3
+														"size": 54,
+														"scale": 0.995457,
+														"offsetX": 43
 													},
 													"title": "Gralhund Villa",
 													"mapRegions": [
@@ -5629,9 +5634,17 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 54,
+														"scale": 0.995461,
+														"offsetX": 27,
+														"offsetY": 36
 													},
-													"title": "Gralhund Villa, Ground Floor (Player Version)"
+													"title": "Gralhund Villa, Ground Floor (Player Version)",
+													"mapParent": {
+														"id": "529",
+														"offsetX": 179,
+														"offsetY": 181
+													}
 												}
 											]
 										},
@@ -5955,7 +5968,7 @@
 												"Until recently, this suite was set aside for the use of {@creature Urstul Floxin|wdh}. Lord Gralhund has barricaded himself in area G15b, using heavy furniture to block the door. Forcing it open requires a successful {@dc 18} Strength (Athletics) check.",
 												"The characters encounter {@creature Urstul Floxin|wdh} (see {@area appendix B|494|x}) in area G15a. Urstul is wounded with 50 hit points remaining and has no poison coating his weapons, reducing his challenge rating to 3 (700 XP). He's trying to kick open the door to area G15b in a desperate attempt to capture Lord Gralhund and trade him for the {@item Stone of Golorr|WDH}. If he is accosted before reaching Lord Gralhund, Urstul tries to flee the villa and uses any other surviving Zhents to cover his escape. He knows the same information that Lord Gralhund does (see \"{@creature Orond Gralhund|wdh}\" below) but won't divulge it or the name of his master, {@creature Manshoon|WDH}, unless he's magically compelled to do so.",
 												"Area G15a is a bathroom. A curtain to the east has been drawn back, revealing a claw-footed bathtub.",
-												"Area G15b is a wood-paneled bedchamber with a birdcage on a table and a permanent teleportation circle inscribed on the floor. The birdcage contains three {@creature flying snake||flying snakes} that Urstul uses to deliver messages to his spies throughout the city. The circle is used by {@creature Manshoon|WDH} to meet secretly with {@creature Urstul Floxin|WDH} and to teleport Zhents to and from Kolat Towers (see chapter 8). See the {@spell teleportation circle} spell description in the {@book Player's Handbook|phb} for more information on how the circle functions.",
+												"Area G15b is a wood-paneled bedchamber with a birdcage on a table and a permanent teleportation circle inscribed on the floor. The birdcage contains three {@creature flying snake||flying snakes} that Urstul uses to deliver messages to his spies throughout the city. The circle is used by {@creature Manshoon|WDH} to meet secretly with {@creature Urstul Floxin|WDH} and to teleport Zhents to and from Kolat Towers (see {@area chapter 8|3cc|x}). See the {@spell teleportation circle} spell description in the {@book Player's Handbook|phb} for more information on how the circle functions.",
 												{
 													"type": "entries",
 													"name": "Orond Gralhund",
@@ -6818,10 +6831,10 @@
 											"imageType": "map",
 											"grid": {
 												"type": "square",
-												"size": 85,
-												"offsetX": 24,
-												"offsetY": -35,
-												"scale": 3
+												"size": 54,
+												"scale": 1.007185,
+												"offsetX": 16,
+												"offsetY": 1
 											},
 											"title": "Alley",
 											"mapRegions": [
@@ -6880,12 +6893,18 @@
 											"imageType": "mapPlayer",
 											"grid": {
 												"type": "square",
-												"size": 50
+												"size": 59,
+												"scale": 1.007673,
+												"offsetX": 16,
+												"offsetY": 36
 											},
 											"title": "Player Version",
 											"mapParent": {
 												"id": "52a",
-												"autoScale": true
+												"offsetX": 270,
+												"offsetY": 182,
+												"scaleX": 0.91562,
+												"scaleY": 0.915776
 											}
 										}
 									]
@@ -7027,7 +7046,7 @@
 											"page": 62,
 											"entries": [
 												"Choose five squares on the map. These squares contain deep puddles of muddy water. Hidden within each puddle is a spring-loaded bear trap. A creature that has a passive Perception score of 13 or higher spots a trap before accidentally stepping in it.",
-												"Any creature that steps into a trap's square must make a {@dc 10} Dexterity saving throw. On a failed save, the creature takes 3 ({@dice 1d6}) slashing damage as the trap snaps shut around its ankle, and the creature is {@condition restrained} until the trap is removed. As an action, a creature can try to pry open the trap, doing so with a successful {@dc 12} Strength (Athletics) check."
+												"Any creature that steps into a trap's square must make a {@dc 10} Dexterity saving throw. On a failed save, the creature takes 3 ({@damage 1d6}) slashing damage as the trap snaps shut around its ankle, and the creature is {@condition restrained} until the trap is removed. As an action, a creature can try to pry open the trap, doing so with a successful {@dc 12} Strength (Athletics) check."
 											]
 										},
 										{
@@ -7037,7 +7056,7 @@
 											"page": 62,
 											"entries": [
 												"The characters enter the alley followed by eight {@creature kobold||kobolds} disguised as children wearing troll masks. A {@creature bugbear} named Morga and an {@creature intellect devourer} hide in a doorway halfway down the alley and can be spotted with a successful {@dc 16} Wisdom (Perception) check.",
-												"When the characters reach Morga's hiding spot, the bugbear and the kobolds attack. The intellect devourer stays hidden and tries to take control of a character. Given the chance, Morga tries to shove a character into the nearest trap. If these creatures obtain the stone, they bring it to {@creature Xanathar|WDH} in its lair (see chapter 5)."
+												"When the characters reach Morga's hiding spot, the bugbear and the kobolds attack. The intellect devourer stays hidden and tries to take control of a character. Given the chance, Morga tries to shove a character into the nearest trap. If these creatures obtain the stone, they bring it to {@creature Xanathar|WDH} in its lair (see {@area chapter 5|25c|x})."
 											]
 										},
 										{
@@ -7103,7 +7122,7 @@
 														"A cart laden with apples comes careening toward you from the opposite direction, rolling downhill. Riding on the cart is a tiefling boy with an eye patch, screaming at the top of his lungs. \"Look out!\" he shouts."
 													]
 												},
-												"A character in the path of the apple cart must succeed on a {@dc 10} Dexterity saving throw or be struck for 5 ({@dice 2d4}) bludgeoning damage and knocked {@condition prone}. A character can forgo the Dexterity saving throw and try to stop the cart bodily, doing so with a successful {@dc 15} Strength saving throw. On a failed save, the character is struck by the cart and falls {@condition prone} as it continues to roll. After plowing through the party, the cart flips on its side, sending apples tumbling down the alley. The tiefling boy is thrown from the cart but not seriously hurt.",
+												"A character in the path of the apple cart must succeed on a {@dc 10} Dexterity saving throw or be struck for 5 ({@damage 2d4}) bludgeoning damage and knocked {@condition prone}. A character can forgo the Dexterity saving throw and try to stop the cart bodily, doing so with a successful {@dc 15} Strength saving throw. On a failed save, the character is struck by the cart and falls {@condition prone} as it continues to roll. After plowing through the party, the cart flips on its side, sending apples tumbling down the alley. The tiefling boy is thrown from the cart but not seriously hurt.",
 												"The boy is one of three street urchins who teamed up to steal the apple cart from a nearby street corner. The other two children lost control of the cart at the crest of the alley before they could hop on. They catch up to their friend after the crash, make sure he's all right, and then apologize profusely to anyone who was hurt. The urchins, harmless troublemakers, are detailed in the sidebar \"{@area The Three Urchins|14e|x}.\"",
 												"If they are asked about Fenerus, the children know who he is. They describe him as a big man with graying hair who looks like he has been in many fights, based on \"the scars he wears on his face.\" They know nothing more about him, other than that he lives alone.",
 												"If the characters don't frighten them away, the children loiter around the alley, eating apples and picking through garbage piles."
@@ -7205,7 +7224,7 @@
 											"entries": [
 												"This windowless house is occupied by two Zhents loyal to {@creature Manshoon|WDH}-the same individuals that Sora describes. Their names are Avareen Windrivver (LE female Illuskan human {@creature spy}) and Zorbog Jyarkoth (NE male Turami human {@creature thug}).",
 												"When the characters first enter the alley, Avareen is in the front doorway of the house, handing the {@item Stone of Golorr|WDH} to a high-ranking Zhent named Vevette Blackwater (CE female Tethyrian human {@creature swashbuckler|VGM}; see {@area appendix B|494|x}). Zorbog is stoking a fire in the fireplace while quietly observing the transaction. With stone in hand, Vevette scrambles up to the rooftops, leaving Avareen and Zorbog to deal with the survivors of the conflict between the characters and the bugbears.",
-												"Gagged and tied to a chair in the back room of the house is a known member of the Xanathar Guild-a shield dwarf who wears a leather skullcap stitched with fake beholder eyestalks. The dwarf, {@creature Ott Steeltoes|wdh} (see {@area appendix B|494|x}), was captured while buying fish food in a Dock Ward market. After the Zhents interrogated Ott, it became clear to them that {@creature Xanathar|WDH} would want him back. He is being held until a ransom is paid, but {@creature Xanathar|WDH} has learned where he is being kept. Any bugbears that survived the initial attack try to rescue Ott, while Avareen and Zorbog do their best to fight them off. If Ott is set free, he runs back to the waiting eyestalks of his insane beholder master. Characters who follow him are led straight to {@creature Xanathar|WDH}'s lair (see chapter 5)."
+												"Gagged and tied to a chair in the back room of the house is a known member of the Xanathar Guild-a shield dwarf who wears a leather skullcap stitched with fake beholder eyestalks. The dwarf, {@creature Ott Steeltoes|wdh} (see {@area appendix B|494|x}), was captured while buying fish food in a Dock Ward market. After the Zhents interrogated Ott, it became clear to them that {@creature Xanathar|WDH} would want him back. He is being held until a ransom is paid, but {@creature Xanathar|WDH} has learned where he is being kept. Any bugbears that survived the initial attack try to rescue Ott, while Avareen and Zorbog do their best to fight them off. If Ott is set free, he runs back to the waiting eyestalks of his insane beholder master. Characters who follow him are led straight to {@creature Xanathar|WDH}'s lair (see {@area chapter 5|25c|x})."
 											]
 										},
 										{
@@ -7255,10 +7274,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 56,
-														"offsetX": -10,
-														"offsetY": -11,
-														"scale": 3
+														"size": 50,
+														"scale": 1.494452,
+														"offsetX": 25,
+														"offsetY": 31
 													},
 													"title": "Mistshore",
 													"mapRegions": [
@@ -7447,13 +7466,17 @@
 													"grid": {
 														"type": "square",
 														"size": 50,
-														"offsetX": 4,
-														"scale": 2
+														"scale": 1.303696,
+														"offsetX": 45,
+														"offsetY": 41
 													},
 													"title": "Player Version",
 													"mapParent": {
 														"id": "52b",
-														"autoScale": true
+														"offsetX": 287,
+														"offsetY": 194,
+														"scaleX": 0.872513,
+														"scaleY": 0.872208
 													}
 												}
 											]
@@ -7577,7 +7600,7 @@
 											"page": 67,
 											"entries": [
 												"A mechanical dragon turtle, dubbed Big Belchy, sank in Deepwater Harbor almost a century ago. Lantanese gnomes working for Jarlaxle have managed to repair the construct. Two rounds after the characters corner Fel'rekt and Krebbyg, Big Belchy surfaces next to the dock on initiative count 5, close enough that the drow can leap onto its barnacle-encrusted back on their next turns.",
-												"In the round after it surfaces, the mechanism breathes a cloud of steam onto the docks in a 30-foot cube, then begins to move away at a swimming speed of 20 feet. Any creature in the cloud of steam must make a {@dc 14} Dexterity saving throw, taking 22 ({@dice 4d10}) fire damage on a failed save, or half as much damage on a successful one. Big Belchy can breathe steam only once. On each of its turns thereafter, it swims a total of 40 feet toward Jarlaxle's flagship, the {@i Eyecatcher}, which is anchored in the middle of the harbor 1 mile away.",
+												"In the round after it surfaces, the mechanism breathes a cloud of steam onto the docks in a 30-foot cube, then begins to move away at a swimming speed of 20 feet. Any creature in the cloud of steam must make a {@dc 14} Dexterity saving throw, taking 22 ({@damage 4d10}) fire damage on a failed save, or half as much damage on a successful one. Big Belchy can breathe steam only once. On each of its turns thereafter, it swims a total of 40 feet toward Jarlaxle's flagship, the {@i Eyecatcher}, which is anchored in the middle of the harbor 1 mile away.",
 												"Big Belchy has AC 18, 75 hit points, and immunity to poison and psychic damage. If it is reduced to 0 hit points, it sinks once more to the bottom of Deepwater Harbor. If the drow are still on its back when it goes down, they swim the rest of the way to the {@i Eyecatcher} but gain two levels of {@condition exhaustion} from the cold water and exertion.",
 												"If the drow are defeated while on Big Belchy's back, the {@item Stone of Golorr|WDH} tumbles off the mechanical dragon turtle's shell and drops into Deepwater Harbor. If the water is deep enough, the characters might need to borrow {@creature Grinda Garloth|WDH}'s {@item apparatus of Kwalish} to recover it."
 											]
@@ -7796,10 +7819,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 69,
-														"offsetX": -5,
-														"offsetY": -22,
-														"scale": 3
+														"size": 53,
+														"scale": 0.99278,
+														"offsetX": 45,
+														"offsetY": 7
 													},
 													"title": "Mausoleum",
 													"mapRegions": [
@@ -8234,10 +8257,18 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50,
-														"offsetX": 3
+														"size": 58,
+														"scale": 1.002385,
+														"offsetY": 1
 													},
-													"title": "Mausoleum, Ground (Player Version)"
+													"title": "Mausoleum, Ground (Player Version)",
+													"mapParent": {
+														"id": "52c",
+														"offsetX": 258,
+														"offsetY": 165,
+														"scaleX": 0.922434,
+														"scaleY": 0.922838
+													}
 												}
 											]
 										},
@@ -8379,7 +8410,7 @@
 											"page": 71,
 											"entries": [
 												"A {@spell glyph of warding} spell has been cast on the first step leading down to the underground level, set to trigger when a humanoid creature passes over the step. The glyph can't be spotted unless the dust on the floor is cleared away by a {@spell gust of wind} spell or some other means. Once the dust is swept aside, a character who searches the stairs notices the glyph with a successful {@dc 15} Intelligence (Investigation) check.",
-												"If the glyph is triggered, it erupts with magical fire in a 20-foot-radius sphere centered on it. The fire spreads around corners. Each creature in the area must make a {@dc 15} Dexterity saving throw, taking 22 ({@dice 5d8}) fire damage on a failed saving throw, or half as much damage on a successful one. The glyph disappears after it is triggered."
+												"If the glyph is triggered, it erupts with magical fire in a 20-foot-radius sphere centered on it. The fire spreads around corners. Each creature in the area must make a {@dc 15} Dexterity saving throw, taking 22 ({@damage 5d8}) fire damage on a failed saving throw, or half as much damage on a successful one. The glyph disappears after it is triggered."
 											]
 										},
 										{
@@ -8587,10 +8618,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 89,
-														"offsetX": -54,
-														"offsetY": -31,
-														"scale": 3
+														"size": 56,
+														"scale": 1.001136,
+														"offsetX": 19,
+														"offsetY": 31
 													},
 													"title": "Theater",
 													"mapRegions": [
@@ -8917,15 +8948,18 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 95,
-														"offsetX": 28,
-														"offsetY": -39,
-														"scale": 2
+														"size": 61,
+														"scale": 1.00199,
+														"offsetX": 29,
+														"offsetY": 43
 													},
 													"title": "Player Version",
 													"mapParent": {
 														"id": "52d",
-														"autoScale": true
+														"offsetX": 271,
+														"offsetY": 159,
+														"scaleX": 0.919042,
+														"scaleY": 0.918588
 													}
 												}
 											]
@@ -9201,10 +9235,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 78,
-														"offsetX": 5,
-														"offsetY": 2,
-														"scale": 3
+														"size": 50,
+														"scale": 1.060635,
+														"offsetX": 10,
+														"offsetY": 32
 													},
 													"title": "Tower",
 													"mapRegions": [
@@ -9458,9 +9492,19 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 52,
+														"scale": 1.006883,
+														"offsetX": 35,
+														"offsetY": 35
 													},
-													"title": "Tower, First Floor (Player Version)"
+													"title": "Tower, First Floor (Player Version)",
+													"mapParent": {
+														"id": "543",
+														"offsetX": 213,
+														"offsetY": 139,
+														"scaleX": 0.9127,
+														"scaleY": 0.912981
+													}
 												}
 											]
 										},
@@ -9830,10 +9874,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 86,
-														"offsetX": 7,
-														"offsetY": 21,
-														"scale": 3
+														"size": 55,
+														"scale": 1.009123,
+														"offsetX": 2,
+														"offsetY": 10
 													},
 													"title": "Courthouse",
 													"mapRegions": [
@@ -10372,9 +10416,19 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 59,
+														"scale": 0.998871,
+														"offsetX": 7,
+														"offsetY": 15
 													},
-													"title": "Courthouse, Main Level (Player Version)"
+													"title": "Courthouse, Main Level (Player Version)",
+													"mapParent": {
+														"id": "52e",
+														"offsetX": 268,
+														"offsetY": 214,
+														"scaleX": 0.922909,
+														"scaleY": 0.922559
+													}
 												}
 											]
 										},
@@ -10574,7 +10628,7 @@
 											"entries": [
 												"If Lord Cassalanter's {@creature doppelganger} valet is still at large, it kills a Watch captain and uses the victim's uniform to impersonate another Watch captain the characters have met before. Then, in the guise of Hyustus Staget (see \"{@area The Watch Arrives|0d2|x}\"), the doppelganger kills the guards in {@area H8|1d0} with its bare hands and uses their keys to open the characters' cells. \"Hyustus\" warns them that the magister is corrupt and suggests they flee the city before they're sentenced to death. \"Hyustus\" offers to deliver messages or items of import on their behalf while they make good their escape. The doppelganger is hoping that the characters will entrust the {@item Stone of Golorr|WDH} to it for safekeeping. Failing that, it hopes to wrest the stone from them during the chaos of the jailbreak.",
 												"If the characters refuse to play along, the doppelganger cries out in alarm, bringing the full weight of the courthouse garrison (ten {@creature guard||guards} and two {@creature veteran||veterans}) down upon the characters, whom \"Hyustus\" accuses of beating the cell block guards to death. These reinforcements have no reason to believe that Captain Staget isn't who he appears to be, and they side with him in any conflict.",
-												"If the doppelganger obtains the {@item Stone of Golorr|WDH}, it promptly delivers it to {@creature Victoro Cassalanter|WDH}. If the characters extricate themselves from the mess they're in, they can retrieve the stone from Cassalanter Villa (see chapter 6)."
+												"If the doppelganger obtains the {@item Stone of Golorr|WDH}, it promptly delivers it to {@creature Victoro Cassalanter|WDH}. If the characters extricate themselves from the mess they're in, they can retrieve the stone from Cassalanter Villa (see {@area chapter 6|2d5|x})."
 											]
 										},
 										{
@@ -10726,10 +10780,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 89,
-														"offsetX": 15,
-														"offsetY": -2,
-														"scale": 3
+														"size": 57,
+														"scale": 1.008664,
+														"offsetX": 4,
+														"offsetY": 27
 													},
 													"title": "Cellar Complex",
 													"mapRegions": [
@@ -11611,12 +11665,17 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 61,
+														"offsetX": 17,
+														"offsetY": 60
 													},
 													"title": "Player Version",
 													"mapParent": {
 														"id": "52f",
-														"autoScale": true
+														"offsetX": 270,
+														"offsetY": 141,
+														"scaleX": 0.92631,
+														"scaleY": 0.926632
 													}
 												}
 											]
@@ -12085,10 +12144,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 88,
-														"offsetX": -17,
-														"offsetY": 15,
-														"scale": 3
+														"size": 56,
+														"scale": 1.002726,
+														"offsetX": 44,
+														"offsetY": 24
 													},
 													"title": "Windmill",
 													"mapRegions": [
@@ -13088,9 +13147,19 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 60,
+														"scale": 0.994423,
+														"offsetX": 50,
+														"offsetY": 11
 													},
-													"title": "Windmill, Ground Floor (Player Version)"
+													"title": "Windmill, Ground Floor (Player Version)",
+													"mapParent": {
+														"id": "530",
+														"offsetX": 276,
+														"offsetY": 181,
+														"scaleX": 0.92582,
+														"scaleY": 0.925375
+													}
 												}
 											]
 										},
@@ -13129,7 +13198,7 @@
 											"page": 87,
 											"entries": [
 												"Area {@b W4a} is directly underneath area {@b W4b}. The floor of the upper chamber collapses under the weight of the first Small or larger creature to walk across it. A character who has the Stonecunning trait or proficiency with mason's tools can tell that the floor is unsafe to walk on.",
-												"Any creature standing on the floor of area W4b when it collapses falls 20 feet, landing in area W4a. Any creature in area W4a when the ceiling falls in must make a {@dc 11} Dexterity saving throw, taking 4 ({@dice 1d8}) bludgeoning damage from falling debris on a failed save, or half as much damage on a successful one."
+												"Any creature standing on the floor of area W4b when it collapses falls 20 feet, landing in area W4a. Any creature in area W4a when the ceiling falls in must make a {@dc 11} Dexterity saving throw, taking 4 ({@damage 1d8}) bludgeoning damage from falling debris on a failed save, or half as much damage on a successful one."
 											]
 										},
 										{
@@ -13420,7 +13489,7 @@
 													"type": "list",
 													"items": [
 														"He is chaotic evil.",
-														"He has these racial traits: He can use his action to exhale a 15-foot cone of fire (but can't do this again until he finishes a short or long rest); each creature in the cone must make a {@dc 13} Dexterity saving throw, taking {@dice 2d6} fire damage on a failed save, or half as much damage on a successful one. He has resistance to fire damage. He speaks Common and Draconic."
+														"He has these racial traits: He can use his action to exhale a 15-foot cone of fire (but can't do this again until he finishes a short or long rest); each creature in the cone must make a {@dc 13} Dexterity saving throw, taking {@damage 2d6} fire damage on a failed save, or half as much damage on a successful one. He has resistance to fire damage. He speaks Common and Draconic."
 													]
 												}
 											]
@@ -13703,7 +13772,7 @@
 											"id": "235",
 											"page": 94,
 											"entries": [
-												"Although conjuring up a real unicorn is likely beyond the abilities of the characters, they could ask {@creature Laeral Silverhand|WDH} or {@creature Vajra Safahr|WDH} to cast the {@spell conjure celestial} spell. The characters can gain an audience with Laeral or Vajra through {@creature Renaer Neverember|wdh} or another well-connected NPC. If the characters tell Laeral or Vajra the truth about the Vault of Dragons and promise to turn the gold over to the authorities, either one agrees to accompany the characters to the vault and cast the spell. The unicorn need not be a real unicorn to serve as this key. The Sea Maidens Faire (see chapter 7) uses a unicorn float in its parades, and a stuffed unicorn can be found in Cassalanter Villa (see chapter 6, {@area C18|317})."
+												"Although conjuring up a real unicorn is likely beyond the abilities of the characters, they could ask {@creature Laeral Silverhand|WDH} or {@creature Vajra Safahr|WDH} to cast the {@spell conjure celestial} spell. The characters can gain an audience with Laeral or Vajra through {@creature Renaer Neverember|wdh} or another well-connected NPC. If the characters tell Laeral or Vajra the truth about the Vault of Dragons and promise to turn the gold over to the authorities, either one agrees to accompany the characters to the vault and cast the spell. The unicorn need not be a real unicorn to serve as this key. The Sea Maidens Faire (see {@area chapter 7|350|x}) uses a unicorn float in its parades, and a stuffed unicorn can be found in Cassalanter Villa (see chapter 6, {@area C18|317})."
 											]
 										}
 									]
@@ -13770,10 +13839,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 77,
-														"offsetX": -25,
-														"offsetY": 16,
-														"scale": 3
+														"size": 50,
+														"scale": 2.151407,
+														"offsetX": 47,
+														"offsetY": 25
 													},
 													"title": "Vault of Dragons",
 													"mapRegions": [
@@ -14511,9 +14580,19 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 50,
+														"scale": 1.95788,
+														"offsetX": 19,
+														"offsetY": 34
 													},
-													"title": "Vault of Dragons, Main Level (Player Version)"
+													"title": "Vault of Dragons, Main Level (Player Version)",
+													"mapParent": {
+														"id": "531",
+														"offsetX": 268,
+														"offsetY": 159,
+														"scaleX": 0.910332,
+														"scaleY": 0.909781
+													}
 												}
 											]
 										},
@@ -14721,7 +14800,7 @@
 													"page": 96,
 													"entries": [
 														"A successful {@dc 17} Intelligence (Religion) check enables a character to recognize the statue as a depiction of Gorm Gulthyn, the dwarven god of vigilance also known as Fire Eyes. The statue melds seamlessly with the floor and can't be toppled. It also seems impervious to damage. A {@spell detect magic} spell reveals an aura of evocation magic on the statue.",
-														"The trapdoor is false and can't be lifted. Anyone who touches the trapdoor or its pull ring must succeed on a {@dc 18} Dexterity saving throw or be struck by rays of magical fire that spring from the statue's eyes, dealing 22 ({@dice 4d10}) fire damage. The trap doesn't trigger if the target has {@quickref Cover||3||total cover}."
+														"The trapdoor is false and can't be lifted. Anyone who touches the trapdoor or its pull ring must succeed on a {@dc 18} Dexterity saving throw or be struck by rays of magical fire that spring from the statue's eyes, dealing 22 ({@damage 4d10}) fire damage. The trap doesn't trigger if the target has {@quickref Cover||3||total cover}."
 													]
 												},
 												{
@@ -15224,10 +15303,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 55,
-														"offsetX": -13,
-														"offsetY": 32,
-														"scale": 3
+														"size": 50,
+														"scale": 1.907798,
+														"offsetX": 15,
+														"offsetY": 15
 													},
 													"title": "Xanathar Lair",
 													"mapRegions": [
@@ -17053,9 +17132,17 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 50,
+														"scale": 1.907784,
+														"offsetX": 22,
+														"offsetY": 38
 													},
-													"title": "Xanathar Lair, Level 1 (Player Version)"
+													"title": "Xanathar Lair, Level 1 (Player Version)",
+													"mapParent": {
+														"id": "532",
+														"offsetX": 206,
+														"offsetY": 224
+													}
 												}
 											]
 										},
@@ -17403,7 +17490,7 @@
 													]
 												},
 												"The maze fills the entire room but for a 10-foot-square area in the southwest corner, where {@creature Ahmaergo|WDH} keeps a wooden chest and a bed made from the skulls, bones, hide, and fur of minotaurs.",
-												"Getting through the maze takes time but isn't difficult, except that {@creature Ahmaergo|WDH} has rigged a tripwire halfway through. A character in the lead who is searching for traps spots the tripwire with a successful {@dc 12} Wisdom (Perception) check. Once spotted, it can easily be avoided or disarmed. If the trap is triggered, the walls of the maze come crashing down. Every creature in the collapsing maze is hit by debris and must make a {@dc 12} Dexterity saving throw, taking 10 ({@dice 3d6}) bludgeoning damage on a failed saving throw, or half as much damage on a successful one.",
+												"Getting through the maze takes time but isn't difficult, except that {@creature Ahmaergo|WDH} has rigged a tripwire halfway through. A character in the lead who is searching for traps spots the tripwire with a successful {@dc 12} Wisdom (Perception) check. Once spotted, it can easily be avoided or disarmed. If the trap is triggered, the walls of the maze come crashing down. Every creature in the collapsing maze is hit by debris and must make a {@dc 12} Dexterity saving throw, taking 10 ({@damage 3d6}) bludgeoning damage on a failed saving throw, or half as much damage on a successful one.",
 												{
 													"type": "entries",
 													"name": "Treasure",
@@ -18651,10 +18738,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 65,
-														"offsetX": -35,
-														"offsetY": 22,
-														"scale": 4
+														"size": 50,
+														"scale": 1.374855,
+														"offsetX": 8,
+														"offsetY": 19
 													},
 													"title": "Cassalanter Villa",
 													"mapRegions": [
@@ -19905,9 +19992,17 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 50,
+														"scale": 1.374851,
+														"offsetX": 28,
+														"offsetY": 27
 													},
-													"title": "Cassalanter Villa, Main Area (Player Version)"
+													"title": "Cassalanter Villa, Main Area (Player Version)",
+													"mapParent": {
+														"id": "533",
+														"offsetX": 131,
+														"offsetY": 104
+													}
 												}
 											]
 										},
@@ -20258,7 +20353,7 @@
 													]
 												},
 												"Stairs in this room lead to the banquet kitchen on the second floor ({@area C14|30d}).",
-												"The head chef, {@creature Jandar Chergoba|wdh} (see \"{@area Head Servants|2dc|x}\"), oversees six chefs (human {@creature commoner||commoners}). If Jandar believes the characters are a threat, he shouts \"For'zaal,\" causing ten knives to magically rise from the counters and attack. These knives are {@creature flying sword||flying swords} that deal 4 ({@dice 1d6 + 1}) piercing damage on a hit.",
+												"The head chef, {@creature Jandar Chergoba|wdh} (see \"{@area Head Servants|2dc|x}\"), oversees six chefs (human {@creature commoner||commoners}). If Jandar believes the characters are a threat, he shouts \"For'zaal,\" causing ten knives to magically rise from the counters and attack. These knives are {@creature flying sword||flying swords} that deal 4 ({@damage 1d6 + 1}) piercing damage on a hit.",
 												{
 													"type": "entries",
 													"name": "Founders' Day",
@@ -20569,7 +20664,7 @@
 													"page": 123,
 													"entries": [
 														"Both Victoro and Ammalia keep their cult regalia (see \"{@area Cult of Asmodeus|2d6|x}\"), in a solid gold lockbox (worth 750 gp) hidden under their bed. The box can be unlocked with either Victoro's or Ammalia's golden key, or by a character who makes a successful {@dc 14} Dexterity check using thieves' tools. It can also be pried open with a successful {@dc 16} Strength (Athletics) check.",
-														"If the box is opened by any means other than a golden key, poison gas sprays out from holes in the underside of the lid, filling a 15-foot-radius sphere centered on the box. This trap can't be disarmed. Any creature in its area must make a {@dc 13} Constitution saving throw, taking 22 ({@dice 4d10}) poison damage on a failed save, or half as much damage on a successful one. The gas dissipates quickly."
+														"If the box is opened by any means other than a golden key, poison gas sprays out from holes in the underside of the lid, filling a 15-foot-radius sphere centered on the box. This trap can't be disarmed. Any creature in its area must make a {@dc 13} Constitution saving throw, taking 22 ({@damage 4d10}) poison damage on a failed save, or half as much damage on a successful one. The gas dissipates quickly."
 													]
 												}
 											]
@@ -20731,7 +20826,7 @@
 													"id": "32d",
 													"page": 125,
 													"entries": [
-														"If a creature enters the vault without first saying \"Gold is my shield,\" an intense blast of magical cold fills the room. All creatures in the vault at that time must make a {@dc 16} Constitution saving throw, taking 36 ({@dice 8d8}) cold damage on a failed save, or half as much damage on a successful one.",
+														"If a creature enters the vault without first saying \"Gold is my shield,\" an intense blast of magical cold fills the room. All creatures in the vault at that time must make a {@dc 16} Constitution saving throw, taking 36 ({@damage 8d8}) cold damage on a failed save, or half as much damage on a successful one.",
 														"A {@spell detect magic} spell reveals the secret to disabling the trap: a tiny magical glyph is inscribed in the middle of the ceiling. If this glyph is dispelled with a successful casting of {@spell dispel magic} ({@dc 16}), the trap ceases to function."
 													]
 												}
@@ -20837,10 +20932,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 65,
-														"offsetX": -25,
-														"offsetY": 5,
-														"scale": 3
+														"size": 50,
+														"scale": 1.048522,
+														"offsetX": 28,
+														"offsetY": 48
 													},
 													"title": "Temple of Asmodeus",
 													"mapRegions": [
@@ -22621,9 +22716,19 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 50,
+														"scale": 1.12973,
+														"offsetX": 41,
+														"offsetY": 15
 													},
-													"title": "Temple of Asmodeus, Lower Level (Player Version)"
+													"title": "Temple of Asmodeus, Lower Level (Player Version)",
+													"mapParent": {
+														"id": "534",
+														"offsetX": 178,
+														"offsetY": 80,
+														"scaleX": 1.077702,
+														"scaleY": 1.077199
+													}
 												}
 											]
 										},
@@ -22829,8 +22934,8 @@
 													"id": "347",
 													"page": 130,
 													"entries": [
-														"The statue once depicted Siamorphe, but the Cassalanters used {@spell stone shape} spells to recast it into an image of their dread lord, Asmodeus. The massive bowl at the foot of the statue was also fashioned with {@spell stone shape} spells; it radiates a strong aura of conjuration magic when subjected to a {@spell detect magic} spell or similar magic. Magical flames erupt from the bowl as long as it remains intact. Any creature that enters the flames or starts its turn in them takes {@dice 4d10} fire damage. A creature reduced to 0 hit points by this damage turns to ashes. Nonmagical objects tossed into the flames are destroyed.",
-														"If the statue is struck by a {@item mace of disruption}, it cracks and falls to pieces, shattering the bowl as it tumbles down. Any member of the cult who witnesses the destruction of the statue takes 11 ({@dice 2d10}) psychic damage."
+														"The statue once depicted Siamorphe, but the Cassalanters used {@spell stone shape} spells to recast it into an image of their dread lord, Asmodeus. The massive bowl at the foot of the statue was also fashioned with {@spell stone shape} spells; it radiates a strong aura of conjuration magic when subjected to a {@spell detect magic} spell or similar magic. Magical flames erupt from the bowl as long as it remains intact. Any creature that enters the flames or starts its turn in them takes {@damage 4d10} fire damage. A creature reduced to 0 hit points by this damage turns to ashes. Nonmagical objects tossed into the flames are destroyed.",
+														"If the statue is struck by a {@item mace of disruption}, it cracks and falls to pieces, shattering the bowl as it tumbles down. Any member of the cult who witnesses the destruction of the statue takes 11 ({@damage 2d10}) psychic damage."
 													]
 												},
 												{
@@ -23009,7 +23114,7 @@
 									"entries": [
 										"The {@i Heartbreaker} and the {@i Hellraiser} are docked across from each other at the same pier in the Dock Ward. The characters need only walk up a ramp from the pier to {@area J1|364} on either ship. The pier is so busy that no one takes notice of the characters until they are on a vessel.",
 										"Jarlaxle's flagship is anchored in Deepwater Harbor, a mile away from his other ships. To reach the {@i Eyecatcher}, the characters must travel there by using another vessel, by swimming, or by flying. If the characters approach in a vessel known to the crew, such as a rowboat from another of Jarlaxle's ships, the characters arouse no suspicion until they are seen on deck. The crew of the {@i Eyecatcher} crew sends word to Jarlaxle immediately if the characters approach in an unknown vessel.",
-										"If the characters approach the {@i Eyecatcher} in an underwater vehicle, such as {@creature Grinda Garloth|WDH}'s {@item apparatus of Kwalish} (see chapter 4), the character piloting must succeed on a {@dc 12} Dexterity (Stealth) check to keep the vehicle from being spotted by the crew of the {@i Scarlet Marpenoth}. If the characters approach by swimming, each of them must succeed on a {@dc 10} Dexterity (Stealth) check to avoid being spotted by the crew of the {@i Eyecatcher}."
+										"If the characters approach the {@i Eyecatcher} in an underwater vehicle, such as {@creature Grinda Garloth|WDH}'s {@item apparatus of Kwalish} (see {@area chapter 4|123|x}), the character piloting must succeed on a {@dc 12} Dexterity (Stealth) check to keep the vehicle from being spotted by the crew of the {@i Scarlet Marpenoth}. If the characters approach by swimming, each of them must succeed on a {@dc 10} Dexterity (Stealth) check to avoid being spotted by the crew of the {@i Eyecatcher}."
 									]
 								},
 								{
@@ -23180,10 +23285,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 54,
-														"offsetX": -7,
-														"offsetY": 7,
-														"scale": 3
+														"size": 52,
+														"scale": 1.004752,
+														"offsetX": 10,
+														"offsetY": 10
 													},
 													"title": "Ships",
 													"mapRegions": [
@@ -24787,9 +24892,18 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 52,
+														"scale": 1.005441,
+														"offsetX": 39
 													},
-													"title": "Ships, Main Deck (Player Version)"
+													"title": "Ships, Main Deck (Player Version)",
+													"mapParent": {
+														"id": "535",
+														"offsetX": 231,
+														"offsetY": 165,
+														"scaleX": 1.000794,
+														"scaleY": 1.000575
+													}
 												}
 											]
 										},
@@ -25150,7 +25264,7 @@
 													"id": "381",
 													"page": 136,
 													"entries": [
-														"If the cargo elevator platform is lowered to this area while creatures are in the 15-foot-by-10-foot space where the platform lands, each of those creatures must succeed on a {@dc 10} Dexterity saving throw or take 11 ({@dice 2d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} until the platform is raised. A creature that succeeds on its saving throw moves to a space of its choice next to the elevator platform without provoking opportunity attacks."
+														"If the cargo elevator platform is lowered to this area while creatures are in the 15-foot-by-10-foot space where the platform lands, each of those creatures must succeed on a {@dc 10} Dexterity saving throw or take 11 ({@damage 2d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} until the platform is raised. A creature that succeeds on its saving throw moves to a space of its choice next to the elevator platform without provoking opportunity attacks."
 													]
 												},
 												{
@@ -25231,7 +25345,7 @@
 													"id": "386",
 													"page": 137,
 													"entries": [
-														"If the cargo elevator platform is lowered to this area while creatures are in the 15-foot-by-10-foot space where the platform lands, each of those creatures must succeed on a {@dc 10} Dexterity saving throw or take 11 ({@dice 2d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} until the platform is raised. A creature that succeeds on its saving throw moves to a space of its choice next to the elevator platform without provoking opportunity attacks."
+														"If the cargo elevator platform is lowered to this area while creatures are in the 15-foot-by-10-foot space where the platform lands, each of those creatures must succeed on a {@dc 10} Dexterity saving throw or take 11 ({@damage 2d10}) bludgeoning damage and be knocked {@condition prone} and {@condition restrained} until the platform is raised. A creature that succeeds on its saving throw moves to a space of its choice next to the elevator platform without provoking opportunity attacks."
 													]
 												}
 											]
@@ -25456,7 +25570,7 @@
 												{
 													"type": "list",
 													"items": [
-														"{@creature Jarlaxle Baenre|WDH} (see {@area appendix B|494|x}), in the guise of Zardoz Zord (absent if he's marshalling the Day of Wonders parade; see \"Special Events\").",
+														"{@creature Jarlaxle Baenre|WDH} (see {@area appendix B|494|x}), in the guise of Zardoz Zord (absent if he's marshalling the Day of Wonders parade; see \"{@area Special Events|3c0|x}\").",
 														"Margo Verida, a female Amnian human {@creature bard|VGM} (see {@area appendix B|494|x})",
 														"Khafeyta Murzan, a female Mulhorandi human {@creature swashbuckler|VGM} (see {@area appendix B|494|x})"
 													]
@@ -25700,10 +25814,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 75,
-														"offsetX": 32,
-														"offsetY": -18,
-														"scale": 2
+														"size": 76,
+														"scale": 1.005066,
+														"offsetX": 5,
+														"offsetY": 67
 													},
 													"title": "Scarlet Marpenoth",
 													"mapRegions": [
@@ -26299,9 +26413,18 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50
+														"size": 76,
+														"scale": 1.005698,
+														"offsetX": 51,
+														"offsetY": 1
 													},
-													"title": "Scarlet Marpenoth, Upper Deck (Player Version)"
+													"title": "Scarlet Marpenoth, Upper Deck (Player Version)",
+													"mapParent": {
+														"id": "536",
+														"offsetX": 257,
+														"offsetY": 141,
+														"scaleY": 1.001244
+													}
 												}
 											]
 										},
@@ -26480,7 +26603,7 @@
 													"entries": [
 														"Three rock gnome {@creature engineer|wdh|engineers} named Lorella Middenpump, Tervaround Waggletop, and Anverth Leffery are on duty here, along with two {@creature drow elite warrior||drow elite warriors} named Karabal L'enz and Marro Qaz'arrt. The drow guard the control room and keep the gnomes on task.",
 														"Lorella sits in the pilot's swivel chair, which is bolted to the floor and can be lowered or raised to accommodate a Small or Medium creature. The chair is situated before a panel of dials, levers, and buttons. Tervaround and Anverth stand by the back wall, monitoring gauges and performing system checks. A copper speaking tube enables them to communicate with Breena Baffle stone in the engine room ({@area U2|3a9}).",
-														"The gnomes can pilot the {@i Scarlet Marpenoth} without needing to make a check. Any other creature must succeed on a {@dc 20} Intelligence check to figure out the controls. From the control panel, the pilot can detach the submarine from the {@i Eyecatcher}, as well as control its speed, direction, and depth. The pilot can electrify the outer hull for 1 minute, after which the system requires 1 hour to recharge. Any creature that comes into contact with or starts its turn in contact with the outer hull when it's electrified must make a {@dc 15} Dexterity check, taking 22 ({@dice 4d10}) lightning damage on a failed save, or half as much damage on a successful one. A creature wearing metal armor has disadvantage on this saving throw."
+														"The gnomes can pilot the {@i Scarlet Marpenoth} without needing to make a check. Any other creature must succeed on a {@dc 20} Intelligence check to figure out the controls. From the control panel, the pilot can detach the submarine from the {@i Eyecatcher}, as well as control its speed, direction, and depth. The pilot can electrify the outer hull for 1 minute, after which the system requires 1 hour to recharge. Any creature that comes into contact with or starts its turn in contact with the outer hull when it's electrified must make a {@dc 15} Dexterity check, taking 22 ({@damage 4d10}) lightning damage on a failed save, or half as much damage on a successful one. A creature wearing metal armor has disadvantage on this saving throw."
 													]
 												}
 											]
@@ -26899,9 +27022,9 @@
 													"height": 3338,
 													"imageType": "map",
 													"grid": {
-														"type": "none",
-														"size": 61,
-														"scale": 4
+														"type": "square",
+														"size": 50,
+														"scale": 1.201804
 													},
 													"title": "Kolat Towers",
 													"mapRegions": [
@@ -28120,11 +28243,15 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 51,
-														"offsetX": 28,
-														"offsetY": -13
+														"size": 50,
+														"scale": 1.2018
 													},
-													"title": "Kolat Towers, Level 1 (Player Version)"
+													"title": "Kolat Towers, Level 1 (Player Version)",
+													"mapParent": {
+														"id": "537",
+														"offsetX": 235,
+														"offsetY": 418
+													}
 												}
 											]
 										},
@@ -28193,7 +28320,7 @@
 													"id": "3df",
 													"page": 149,
 													"entries": [
-														"The halfling, {@creature Manafret Cherryport|wdh}, is one of {@creature Manshoon|WDH}'s lieutenants. He loves to cook, and uses his mage hand cantrip to cut vegetables. He assumes the characters are intruders unless convinced otherwise. Any ability check to do so is made with disadvantage, since Manafret knows that {@creature Manshoon|WDH} would have informed him if guests were expected. If the mage suspects the characters are intruders, he surreptitiously pours a vial of assassin's blood ({@dc 10} Constitution save, on a failure 10 ({@dice 3d6}) poison damage and {@condition poisoned} for 24 hours, half damage on a success and not {@condition poisoned}) into the stew before asking them to taste it and give him an honest critique. He then cries out to the guards in {@area K2|3db} and attacks. Combat in this area draws the attention of the Zhents in areas K2 and K7, who investigate.",
+														"The halfling, {@creature Manafret Cherryport|wdh}, is one of {@creature Manshoon|WDH}'s lieutenants. He loves to cook, and uses his mage hand cantrip to cut vegetables. He assumes the characters are intruders unless convinced otherwise. Any ability check to do so is made with disadvantage, since Manafret knows that {@creature Manshoon|WDH} would have informed him if guests were expected. If the mage suspects the characters are intruders, he surreptitiously pours a vial of assassin's blood ({@dc 10} Constitution save, on a failure 10 ({@damage 3d6}) poison damage and {@condition poisoned} for 24 hours, half damage on a success and not {@condition poisoned}) into the stew before asking them to taste it and give him an honest critique. He then cries out to the guards in {@area K2|3db} and attacks. Combat in this area draws the attention of the Zhents in areas K2 and K7, who investigate.",
 														"{@creature Manafret Cherryport|wdh|Manafret} is a lightfoot halfling {@creature mage}, with these changes:",
 														{
 															"type": "list",
@@ -28429,7 +28556,7 @@
 															]
 														},
 														"The threat is empty, but the statue continues to levitate for 1 minute before sinking back down to the ledge. The magic resets after 1 hour. While it is levitating, the statue can be easily pushed or pulled around.",
-														"Casting {@spell dispel magic} on the statue while it's floating causes it to fall, topple off the ledge, and shatter in {@area K5|3e5} below. Anyone in that area when the statue falls must succeed on a {@dc 10} Dexterity saving throw or take 22 ({@dice 4d10}) bludgeoning damage."
+														"Casting {@spell dispel magic} on the statue while it's floating causes it to fall, topple off the ledge, and shatter in {@area K5|3e5} below. Anyone in that area when the statue falls must succeed on a {@dc 10} Dexterity saving throw or take 22 ({@damage 4d10}) bludgeoning damage."
 													]
 												}
 											]
@@ -28581,7 +28708,7 @@
 													"id": "3fe",
 													"page": 153,
 													"entries": [
-														"Pulling a lever is an action that causes both clamps to release the floor, which is then magically driven upward into the ceiling. Creatures standing on the floor are knocked {@condition prone} and must make a {@dc 20} Dexterity saving throw as they slam into the ceiling, taking 22 ({@dice 4d10}) bludgeoning damage on a failed save, or half as much damage on a successful one. The floor then settles a few feet below the ceiling, cutting off access to the stairs down to {@area K15|3fc} but leaving characters free to climb up the collapsed staircase to {@area K17|400}. (The magical floor was designed to prevent a berserk golem from reaching the lower chambers of the towers, and potentially the city beyond, while the Kolat brothers dealt with it.) After 10 minutes, the floor descends to its normal level and the clamps lock it down again."
+														"Pulling a lever is an action that causes both clamps to release the floor, which is then magically driven upward into the ceiling. Creatures standing on the floor are knocked {@condition prone} and must make a {@dc 20} Dexterity saving throw as they slam into the ceiling, taking 22 ({@damage 4d10}) bludgeoning damage on a failed save, or half as much damage on a successful one. The floor then settles a few feet below the ceiling, cutting off access to the stairs down to {@area K15|3fc} but leaving characters free to climb up the collapsed staircase to {@area K17|400}. (The magical floor was designed to prevent a berserk golem from reaching the lower chambers of the towers, and potentially the city beyond, while the Kolat brothers dealt with it.) After 10 minutes, the floor descends to its normal level and the clamps lock it down again."
 													]
 												},
 												{
@@ -28617,7 +28744,7 @@
 													"page": 153,
 													"entries": [
 														"The flesh golem was created by Duhlark Kolat. {@creature Manshoon|WDH} chose to leave it here and instructed his lieutenants not to disturb it. It moves to attack anyone other than Duhlark who approaches within 10 feet of it. A character disguised as Duhlark (using the statue in {@area K10|3f0} as a model) can fool the golem with a successful {@dc 10} Charisma (Deception) check.",
-														"The golem stands on a pressure plate. When it steps off the plate to attack someone out of its reach, the weight on the plate is lifted, causing poison gas to erupt from the holes in the walls. When the trap triggers, each creature in the hall must make a {@dc 12} Constitution saving throw, taking 10 ({@dice 3d6}) poison damage on a failed saving throw, or half as much damage on a successful one. The gas lingers for 1 minute unless dispersed with a {@spell gust of wind} spell or similar magic. While the gas persists, a creature in the hall must repeat the saving throw at the start of each of its turns. The golem is immune to the poison gas."
+														"The golem stands on a pressure plate. When it steps off the plate to attack someone out of its reach, the weight on the plate is lifted, causing poison gas to erupt from the holes in the walls. When the trap triggers, each creature in the hall must make a {@dc 12} Constitution saving throw, taking 10 ({@damage 3d6}) poison damage on a failed saving throw, or half as much damage on a successful one. The gas lingers for 1 minute unless dispersed with a {@spell gust of wind} spell or similar magic. While the gas persists, a creature in the hall must repeat the saving throw at the start of each of its turns. The golem is immune to the poison gas."
 													]
 												},
 												{
@@ -28651,7 +28778,7 @@
 													"id": "404",
 													"page": 156,
 													"entries": [
-														"A {@spell detect magic} spell or similar magic reveals a powerful aura of conjuration magic around the rune. A successful {@dc 15} Intelligence (Arcana) check confirms that this rune sustains the force field around Kolat Towers, and that the rune can be destroyed. It has AC 10, 22 hit points, and immunity to poison and psychic damage. The rune can't be dispelled normally, but each successful dispel magic cast on it ({@dc 19}) deals 16 ({@dice 3d10}) force damage to it.",
+														"A {@spell detect magic} spell or similar magic reveals a powerful aura of conjuration magic around the rune. A successful {@dc 15} Intelligence (Arcana) check confirms that this rune sustains the force field around Kolat Towers, and that the rune can be destroyed. It has AC 10, 22 hit points, and immunity to poison and psychic damage. The rune can't be dispelled normally, but each successful dispel magic cast on it ({@dc 19}) deals 16 ({@damage 3d10}) force damage to it.",
 														"The first time damage is dealt to the rune, a {@creature red slaad} magically springs forth from it and attacks all creatures in the hallway.",
 														"When the rune is destroyed, the force field around Kolat Towers disappears."
 													]
@@ -28799,7 +28926,7 @@
 							"page": 157,
 							"entries": [
 								"{@creature Manshoon|WDH}'s extradimensional sanctum exists in a finite demiplane. Created by the original {@creature Manshoon|WDH}, it is known to the wizard's clones, and it currently serves as the lair of the clone described in this adventure.",
-								"Outside {@creature Manshoon|WDH}'s sanctum, the demiplane is a vast void filled with swirling purple mist. Any creature that enters this mist is teleported to {@area E1|413} and must make a {@dc 18} Constitution saving throw, taking 22 ({@dice 4d10}) force damage on a failed save, or half as much damage on a successful one.",
+								"Outside {@creature Manshoon|WDH}'s sanctum, the demiplane is a vast void filled with swirling purple mist. Any creature that enters this mist is teleported to {@area E1|413} and must make a {@dc 18} Constitution saving throw, taking 22 ({@damage 4d10}) force damage on a failed save, or half as much damage on a successful one.",
 								"There are no cardinal directions in this extradimensional space; compasses spin futilely in the absence of north, south, east, and west.",
 								{
 									"type": "entries",
@@ -28854,10 +28981,10 @@
 													"imageType": "map",
 													"grid": {
 														"type": "square",
-														"size": 87,
-														"offsetX": 19,
-														"offsetY": -17,
-														"scale": 3
+														"size": 62,
+														"scale": 0.992873,
+														"offsetX": 28,
+														"offsetY": 49
 													},
 													"title": "Sanctum",
 													"mapRegions": [
@@ -29879,13 +30006,18 @@
 													"imageType": "mapPlayer",
 													"grid": {
 														"type": "square",
-														"size": 50,
-														"offsetY": 2
+														"size": 59,
+														"scale": 0.99619,
+														"offsetX": 15,
+														"offsetY": 52
 													},
 													"title": "Player Version",
 													"mapParent": {
 														"id": "538",
-														"autoScale": true
+														"offsetX": 200,
+														"offsetY": 119,
+														"scaleX": 1.054398,
+														"scaleY": 1.054318
 													}
 												}
 											]
@@ -29983,7 +30115,7 @@
 													"id": "41a",
 													"page": 158,
 													"entries": [
-														"The masks belong to {@creature Manshoon|WDH} and have been worn by him in the past. A {@spell detect magic} spell or similar magic reveals an aura of evocation magic around each one. Any creature that dons a mask takes 9 ({@dice 2d8}) lightning damage. Once this effect triggers, the mask becomes nonmagical and harmless."
+														"The masks belong to {@creature Manshoon|WDH} and have been worn by him in the past. A {@spell detect magic} spell or similar magic reveals an aura of evocation magic around each one. Any creature that dons a mask takes 9 ({@damage 2d8}) lightning damage. Once this effect triggers, the mask becomes nonmagical and harmless."
 													]
 												}
 											]
@@ -30258,7 +30390,7 @@
 												},
 												"The handsome young figure is {@creature Manshoon|WDH} (see {@area appendix B|494|x}), who is much older than he looks.",
 												"This version of {@creature Manshoon|WDH} isn't spoiling for a fight. He commends the characters for making it this far and shows no concern for the Zhents they defeated to reach him, since he considers all his followers expendable.",
-												"The characters' best chance of survival is to convince {@creature Manshoon|WDH} that they can be cowed or bribed into working for him. Weary of his conflict with the Xanathar Guild, {@creature Manshoon|WDH} suggests that the characters prove their usefulness to him by hunting down and killing {@creature Xanathar|WDH} in its lair (see chapter 5). {@creature Manshoon|WDH} also demands that they keep his presence in Waterdeep a secret for now, saying that he will reward them for their discretion \"when the time comes.\" In exchange, he allows the characters to return to Waterdeep and promises them positions of power in his organization once {@creature Xanathar|WDH}'s death is confirmed. He has no intention of making good on this promise, but refusing to work for him puts the characters in a tight spot, since the evil archwizard can't risk exposure.",
+												"The characters' best chance of survival is to convince {@creature Manshoon|WDH} that they can be cowed or bribed into working for him. Weary of his conflict with the Xanathar Guild, {@creature Manshoon|WDH} suggests that the characters prove their usefulness to him by hunting down and killing {@creature Xanathar|WDH} in its lair (see {@area chapter 5|25c|x}). {@creature Manshoon|WDH} also demands that they keep his presence in Waterdeep a secret for now, saying that he will reward them for their discretion \"when the time comes.\" In exchange, he allows the characters to return to Waterdeep and promises them positions of power in his organization once {@creature Xanathar|WDH}'s death is confirmed. He has no intention of making good on this promise, but refusing to work for him puts the characters in a tight spot, since the evil archwizard can't risk exposure.",
 												"If a fight breaks out, {@creature Manshoon|WDH} grabs his {@item staff of power} (which he hides under the bed) and holds his ground. For more information on how to play {@creature Manshoon|WDH}, see \"Facing {@creature Manshoon|WDH}\" at the beginning of this chapter.",
 												{
 													"type": "entries",
@@ -30389,7 +30521,7 @@
 									"id": "439",
 									"page": 162,
 									"entries": [
-										"The Fellowship of Innkeepers\u2014in conjunction with the Bakers' Guild, the Guild of Butchers, and the Vintners', Distillers', and Brewers' Guild\u2014decides to hold a Deadwinter Day feast for the residents of Trollskull Alley. Broxley Fairkettle (see \"{@area Sample Guild Representatives|0bc|x}\"), asks the characters if they would be willing to host the feast in their tavern. He believes the gesture would be appreciated by their neighbors, in light of the recent deaths in the area (see chapter 3).",
+										"The Fellowship of Innkeepers\u2014in conjunction with the Bakers' Guild, the Guild of Butchers, and the Vintners', Distillers', and Brewers' Guild\u2014decides to hold a Deadwinter Day feast for the residents of Trollskull Alley. Broxley Fairkettle (see \"{@area Sample Guild Representatives|0bc|x}\"), asks the characters if they would be willing to host the feast in their tavern. He believes the gesture would be appreciated by their neighbors, in light of the recent deaths in the area (see {@area chapter 3|0ca|x}).",
 										"If the characters offer up their tavern for the feast, guild representatives arrive to stock and decorate it for the event. During the three days before the holiday, the tavern is bustling with activity and excitement. Hundreds show up on the day of the feast to partake\u2014not only residents of Trollskull Alley, but also folk from neighboring streets. There's plenty of food to go around, but the tavern practically groans under the weight of the crowd, and additional tables are set up outside to handle the overflow. People don't appear to mind, even as heavy snow begins to fall. Members of the City Watch are on hand to make sure everyone behaves.",
 										"Nothing violent happens during the Deadwinter Day feast, but the tavern suffers damage as a result of the crowds. The Carpenters', Roofers', and Plaisterers' Guild offers to make repairs for free, but the characters must close the establishment for a tenday to facilitate the work. The closure has no effect on business in the long term, however, since the feast fosters such goodwill that clients return in force when the tavern reopens.",
 										"The feast is a great opportunity for characters to hobnob with neighbors, guild members, and City Watch constables, as well as to gather information on local happenings.",
@@ -32049,7 +32181,7 @@
 											"id": "4a9",
 											"page": 201,
 											"entries": [
-												"Ziraj wears {@item +2 leather armor} and carries an {@item oversized longbow|wdh}. This unique weapon can be used only by a Medium or larger creature that has a Strength of 18 or higher. The bow shoots oversized arrows that deal piercing damage equal to {@dice 2d6} + the wielder's Strength modifier. Its range is the same as an ordinary {@item longbow|phb}."
+												"Ziraj wears {@item +2 leather armor} and carries an {@item oversized longbow|wdh}. This unique weapon can be used only by a Medium or larger creature that has a Strength of 18 or higher. The bow shoots oversized arrows that deal piercing damage equal to {@damage 2d6} + the wielder's Strength modifier. Its range is the same as an ordinary {@item longbow|phb}."
 											]
 										}
 									]
@@ -32959,7 +33091,14 @@
 												"offsetX": 3,
 												"offsetY": 49
 											},
-											"title": "Trollskull Manor (Player Version)"
+											"title": "Trollskull Manor (Player Version)",
+											"mapParent": {
+												"id": "528",
+												"offsetX": 170,
+												"offsetY": 218,
+												"scaleX": 1.034332,
+												"scaleY": 1.034385
+											}
 										}
 									]
 								}

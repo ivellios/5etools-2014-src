@@ -222,7 +222,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+1 Wand of the War Mage",
@@ -257,7 +258,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+1 Wraps of Unarmed Prowess",
@@ -486,7 +488,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+2 Wand of the War Mage",
@@ -512,7 +515,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+2 Wraps of Unarmed Prowess",
@@ -737,7 +741,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+3 Wand of the War Mage",
@@ -763,7 +768,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "+3 Wraps of Unarmed Prowess",
@@ -1479,7 +1485,8 @@
 			"rarity": "none",
 			"value": 20,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"DRK"
 			]
 		},
 		{
@@ -1492,7 +1499,8 @@
 			"rarity": "none",
 			"value": 4,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"DRK"
 			]
 		},
 		{
@@ -1614,6 +1622,10 @@
 			"name": "Amulet of Appearance",
 			"source": "CoA",
 			"page": 267,
+			"conditionImmune": [
+				"frightened",
+				"poisoned"
+			],
 			"rarity": "rare",
 			"reqAttune": true,
 			"wondrous": true,
@@ -1834,6 +1846,9 @@
 			"name": "Amulet of the Inferno",
 			"source": "CoA",
 			"page": 273,
+			"resist": [
+				"cold"
+			],
 			"rarity": "artifact",
 			"reqAttune": true,
 			"wondrous": true,
@@ -2436,7 +2451,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Ascendant Dragon Vessel",
@@ -2478,7 +2494,7 @@
 							"type": "item",
 							"name": "Chromatic",
 							"entries": [
-								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@dice d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
+								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@damage d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
 							]
 						},
 						{
@@ -3166,6 +3182,9 @@
 			"lootTables": [
 				"Magic Item Table C"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -3256,6 +3275,7 @@
 			"srd": true,
 			"referenceSources": [
 				"CoS",
+				"IDRotF",
 				"QftIS",
 				"SCC-CK",
 				"SKT"
@@ -3590,6 +3610,9 @@
 			"name": "Banner of the Krig Rune",
 			"source": "SKT",
 			"page": 233,
+			"conditionImmune": [
+				"frightened"
+			],
 			"rarity": "rare",
 			"reqAttune": true,
 			"wondrous": true,
@@ -4105,7 +4128,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Bead of Nourishment",
@@ -4384,7 +4408,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Belt of Hill Giant Strength",
@@ -4411,7 +4436,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Belt of Stone Giant Strength",
@@ -4725,6 +4751,10 @@
 			"source": "EGW",
 			"page": 152,
 			"type": "G",
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"rarity": "none",
 			"value": 30000,
 			"entries": [
@@ -4765,6 +4795,10 @@
 			],
 			"baseItem": "greatsword|phb",
 			"type": "M",
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"rarity": "legendary",
 			"reqAttune": "by a creature of non-lawful alignment",
 			"reqAttuneTags": [
@@ -5216,6 +5250,10 @@
 			"page": 310,
 			"type": "RD|DMG",
 			"scfType": "arcane",
+			"resist": [
+				"fire",
+				"lightning"
+			],
 			"rarity": "very rare",
 			"reqAttune": true,
 			"focus": [
@@ -5267,7 +5305,7 @@
 			"rarity": "none",
 			"entries": [
 				"This volatile alchemical powder comes in a small pouch. When ignited by an open flame or a fuse, the powder explodes. Each creature within 5 feet of the exploding pouch must make a {@dc 13} Dexterity saving throw, taking {@damage 3d6} bludgeoning damage on a failed save, or half as much damage on a successful one.",
-				"A character can bind multiple pouches of blasting powder together so they explode at the same time. Each additional pouch increases the damage by {@dice 1d6} (maximum of {@dice 10d6}) and the blast radius by 5 feet (maximum of 20 feet)."
+				"A character can bind multiple pouches of blasting powder together so they explode at the same time. Each additional pouch increases the damage by {@damage 1d6} (maximum of {@damage 10d6}) and the blast radius by 5 feet (maximum of 20 feet)."
 			]
 		},
 		{
@@ -5275,6 +5313,12 @@
 			"source": "EGW",
 			"page": 152,
 			"type": "G",
+			"vulnerable": [
+				"psychic"
+			],
+			"conditionImmune": [
+				"frightened"
+			],
 			"rarity": "none",
 			"value": 20000,
 			"entries": [
@@ -5965,6 +6009,10 @@
 					}
 				}
 			},
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -6095,7 +6143,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Boots of Speed",
@@ -6324,6 +6373,9 @@
 				"TftYP-ToH",
 				"TftYP-TSC",
 				"TftYP-WPM"
+			],
+			"conditionImmune": [
+				"petrified"
 			],
 			"rarity": "very rare",
 			"reqAttune": true,
@@ -7074,6 +7126,9 @@
 			"page": 267,
 			"baseItem": "trident|PHB",
 			"type": "M",
+			"vulnerable": [
+				"radiant"
+			],
 			"rarity": "rare",
 			"reqAttune": true,
 			"curse": true,
@@ -7278,7 +7333,8 @@
 			"entries": [
 				"You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.",
 				"A 3 ft. × 5 ft. carpet can carry up to 200 lb. at a fly speed of 80 feet. A carpet can carry up to twice this weight, but it flies at half speed if it carries more than its normal capacity."
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Carpet of Flying, 4 ft. × 6 ft.",
@@ -7294,7 +7350,8 @@
 			"entries": [
 				"You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.",
 				"A 4 ft. × 6 ft. carpet can carry up to 400 lb. at a fly speed of 60 feet. A carpet can carry up to twice this weight, but it flies at half speed if it carries more than its normal capacity."
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Carpet of Flying, 5 ft. × 7 ft.",
@@ -7307,7 +7364,8 @@
 			"entries": [
 				"You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.",
 				"A 5 ft. × 7 ft. carpet can carry up to 600 lb. at a fly speed of 40 feet. A carpet can carry up to twice this weight, but it flies at half speed if it carries more than its normal capacity."
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Carpet of Flying, 6 ft. × 9 ft.",
@@ -7320,7 +7378,8 @@
 			"entries": [
 				"You can speak the carpet's command word as an action to make the carpet hover and fly. It moves according to your spoken directions, provided that you are within 30 feet of it.",
 				"A 6 ft. × 9 ft. carpet can carry up to 800 lb. at a fly speed of 30 feet. A carpet can carry up to twice this weight, but it flies at half speed if it carries more than its normal capacity."
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Carriage",
@@ -7776,6 +7835,9 @@
 			"lootTables": [
 				"Magic Item Table C"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -7892,7 +7954,8 @@
 			"rarity": "none",
 			"value": 30,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"FOD"
 			]
 		},
 		{
@@ -8100,7 +8163,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Cloak of Billowing",
@@ -8266,7 +8330,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Cloak of the Manta Ray",
@@ -8530,7 +8595,8 @@
 			"rarity": "none",
 			"value": 20,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"DRK"
 			]
 		},
 		{
@@ -9207,7 +9273,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Crystal Ball of Mind Reading",
@@ -10419,7 +10486,11 @@
 			],
 			"seeAlsoDeck": [
 				"deck of illusions"
-			]
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Deck of Many More Things",
@@ -12960,7 +13031,7 @@
 			"bonusAc": "+1",
 			"stealth": true,
 			"entries": [
-				"While wearing this armor, you gain a +1 bonus to AC, and you can understand and speak Abyssal. In addition, the armor's clawed gauntlets turn unarmed strikes with your hands into magic weapons that deal slashing damage, with a +1 bonus to attack and damage rolls and a damage die of {@dice 1d8}.",
+				"While wearing this armor, you gain a +1 bonus to AC, and you can understand and speak Abyssal. In addition, the armor's clawed gauntlets turn unarmed strikes with your hands into magic weapons that deal slashing damage, with a +1 bonus to attack and damage rolls and a damage die of {@damage 1d8}.",
 				{
 					"type": "entries",
 					"name": "Curse",
@@ -14028,6 +14099,9 @@
 			"source": "ERLW",
 			"page": 244,
 			"type": "OTH",
+			"conditionImmune": [
+				"frightened"
+			],
 			"rarity": "none",
 			"entries": [
 				"A psychoactive liquid that smells and tastes like your favorite beverage, essence of dreamlily is a Sarlonan opiate. First imported to help manage pain during the Last War, it's now the most commonly abused substance in Sharn. Though dreamlily isn't illegal if used for medicinal purposes, it's heavily taxed, and thus most dreamlily is smuggled in and sold on the black market. Dreamlily dens can be found across the lower wards. Consuming dreamlily causes disorienting euphoria and brings about remarkable resistance to pain. A creature under the effects of dreamlily is {@condition poisoned} for 1 hour. While {@condition poisoned} in this way, the creature is immune to fear, and the first time it drops to 0 hit points without being killed outright, it drops to 1 hit point instead. A dose of dreamlily costs around 1 gp, or up to ten times that if purchased through legal channels. There are many varieties of the drug, however, and the duration or the price might vary accordingly."
@@ -14372,7 +14446,11 @@
 			],
 			"lootTables": [
 				"Magic Item Table B"
-			]
+			],
+			"miscTags": [
+				"CNS"
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Dust of Sneezing and Choking",
@@ -14395,6 +14473,9 @@
 			],
 			"lootTables": [
 				"Magic Item Table B"
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -14680,6 +14761,9 @@
 			"lootTables": [
 				"Magic Item Table H"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -14905,6 +14989,21 @@
 			"source": "TCE",
 			"page": 127,
 			"type": "SCF",
+			"resist": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
+			],
 			"rarity": "rare",
 			"reqAttune": "by a sorcerer",
 			"reqAttuneTags": [
@@ -15008,7 +15107,10 @@
 						"conjure elemental"
 					]
 				}
-			}
+			},
+			"miscTags": [
+				"CNS"
+			]
 		},
 		{
 			"name": "Elemental Gem, Emerald",
@@ -15034,7 +15136,10 @@
 						"conjure elemental"
 					]
 				}
-			}
+			},
+			"miscTags": [
+				"CNS"
+			]
 		},
 		{
 			"name": "Elemental Gem, Red Corundum",
@@ -15056,7 +15161,10 @@
 						"conjure elemental"
 					]
 				}
-			}
+			},
+			"miscTags": [
+				"CNS"
+			]
 		},
 		{
 			"name": "Elemental Gem, Yellow Diamond",
@@ -15081,7 +15189,10 @@
 						"conjure elemental"
 					]
 				}
-			}
+			},
+			"miscTags": [
+				"CNS"
+			]
 		},
 		{
 			"name": "Elephant",
@@ -15120,7 +15231,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Elven Chain",
@@ -15904,7 +16016,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table C"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Eyes of the Eagle",
@@ -16748,7 +16861,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Figurine of Wondrous Power, Ebony Fly",
@@ -16919,7 +17033,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Figurine of Wondrous Power, Serpentine Owl",
@@ -16980,7 +17095,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Finder's Goggles",
@@ -17073,7 +17189,8 @@
 			"rarity": "none",
 			"value": 1000,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"DRK"
 			]
 		},
 		{
@@ -17833,6 +17950,10 @@
 			"name": "Gauntlets of Rage",
 			"source": "CoA",
 			"page": 268,
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"rarity": "rare",
 			"reqAttune": "by a bard, sorcerer, warlock, or wizard",
 			"reqAttuneTags": [
@@ -17942,6 +18063,9 @@
 			"lootTables": [
 				"Magic Item Table F"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -18012,6 +18136,11 @@
 			"name": "Ghost Step Tattoo",
 			"source": "TCE",
 			"page": 128,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
 			"conditionImmune": [
 				"grappled",
 				"restrained"
@@ -18129,7 +18258,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Glass Bottle",
@@ -18204,7 +18334,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Gloves of Thievery",
@@ -18232,6 +18363,9 @@
 			"name": "Glowrune Pigment",
 			"source": "BGG",
 			"page": 112,
+			"conditionImmune": [
+				"prone"
+			],
 			"rarity": "rare",
 			"wondrous": true,
 			"entries": [
@@ -19778,7 +19912,7 @@
 					"type": "entries",
 					"name": "Increased Potency",
 					"entries": [
-						"While you are attuned to this weapon, its bonus on attack and damage rolls increases to +2, and a hit deals an extra {@damage 2d6} necrotic damage (instead of {@dice 1d6})."
+						"While you are attuned to this weapon, its bonus on attack and damage rolls increases to +2, and a hit deals an extra {@damage 2d6} necrotic damage (instead of {@damage 1d6})."
 					]
 				},
 				{
@@ -21187,7 +21321,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Horn of Valhalla, Iron",
@@ -21235,7 +21370,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Horned Ring",
@@ -21691,7 +21827,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table D"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Horseshoes of Speed",
@@ -21710,7 +21847,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table C"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Hourglass",
@@ -21744,7 +21882,8 @@
 			"rarity": "none",
 			"value": 10,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"FOD"
 			]
 		},
 		{
@@ -22205,6 +22344,13 @@
 			"page": 268,
 			"baseItem": "plate armor|PHB",
 			"type": "HA",
+			"vulnerable": [
+				"force",
+				"lightning",
+				"psychic",
+				"radiant",
+				"thunder"
+			],
 			"rarity": "very rare",
 			"reqAttune": true,
 			"curse": true,
@@ -24228,6 +24374,9 @@
 			"lootTables": [
 				"Magic Item Table B"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -25048,7 +25197,7 @@
 					"type": "entries",
 					"name": "Invoking the Rune",
 					"entries": [
-						"When you make an attack with the whip and hit, you can use your reaction to invoke the whip's rune. Doing so increases the extra fire damage dealt by the whip to {@dice 2d6}.",
+						"When you make an attack with the whip and hit, you can use your reaction to invoke the whip's rune. Doing so increases the extra fire damage dealt by the whip to {@damage 2d6}.",
 						"Once the rune has been invoked, it can't be invoked again until the next dawn."
 					]
 				}
@@ -25619,7 +25768,8 @@
 			"rarity": "none",
 			"value": 2,
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"FOD"
 			]
 		},
 		{
@@ -26315,7 +26465,7 @@
 								{
 									"type": "list",
 									"items": [
-										"The weapon's bonus to attack and damage rolls increases to +2, and the extra fire damage dealt by the weapon when it is ignited increases to {@dice 2d6}.",
+										"The weapon's bonus to attack and damage rolls increases to +2, and the extra fire damage dealt by the weapon when it is ignited increases to {@damage 2d6}.",
 										"The weapon's Summon Devil feature can also be used to summon a {@creature bearded devil}.",
 										"You have resistance to poison damage while holding this weapon."
 									]
@@ -26329,6 +26479,9 @@
 					"hasFluffImages": true
 				}
 			},
+			"resist": [
+				"poison"
+			],
 			"bonusWeapon": "+2",
 			"hasFluffImages": true
 		},
@@ -26338,10 +26491,6 @@
 			"page": 276,
 			"baseItem": "mace|PHB",
 			"type": "M",
-			"resist": [
-				"fire",
-				"poison"
-			],
 			"rarity": "artifact",
 			"reqAttune": true,
 			"sentient": true,
@@ -26421,7 +26570,7 @@
 								{
 									"type": "list",
 									"items": [
-										"The weapon's bonus to attack and damage rolls increases to +3, and the extra fire damage dealt by the weapon when it is ignited increases to {@dice 3d6}. Fire damage dealt by the mace ignores resistance to fire damage.",
+										"The weapon's bonus to attack and damage rolls increases to +3, and the extra fire damage dealt by the weapon when it is ignited increases to {@damage 3d6}. Fire damage dealt by the mace ignores resistance to fire damage.",
 										"The weapon's Summon Devil feature can also be used to summon a {@creature barbed devil}.",
 										"You have resistance to fire damage while you hold this weapon."
 									]
@@ -26435,6 +26584,10 @@
 					"hasFluffImages": true
 				}
 			},
+			"resist": [
+				"fire",
+				"poison"
+			],
 			"bonusWeapon": "+3",
 			"hasFluffImages": true
 		},
@@ -26463,6 +26616,21 @@
 			"source": "WDMM",
 			"page": 103,
 			"type": "OTH",
+			"immune": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
+			],
 			"rarity": "very rare",
 			"reqAttune": "by a humanoid",
 			"reqAttuneTags": [
@@ -26606,6 +26774,9 @@
 				"This tome contains information and incantations necessary to make a particular type of golem. The DM chooses the type or determines it randomly. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a manual of golems and attempts to read it takes {@damage 6d6} psychic damage.",
 				"To create a {@creature clay golem}, you must spend 30 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 65,000 gp to purchase supplies. Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands."
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -26648,7 +26819,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Manual of Iron Golems",
@@ -26666,6 +26838,9 @@
 			"entries": [
 				"This tome contains information and incantations necessary to make a particular type of golem. The DM chooses the type or determines it randomly. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a manual of golems and attempts to read it takes {@damage 6d6} psychic damage.",
 				"To create an {@creature iron golem}, you must spend 120 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 100,000 gp to purchase supplies. Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands."
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -26709,6 +26884,9 @@
 			"entries": [
 				"This tome contains information and incantations necessary to make a particular type of golem. The DM chooses the type or determines it randomly. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a manual of golems and attempts to read it takes {@damage 6d6} psychic damage.",
 				"To create a {@creature stone golem}, you must spend 90 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 80,000 gp to purchase supplies. Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands."
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -27911,7 +28089,6 @@
 			"page": 14,
 			"resist": [
 				"bludgeoning",
-				"force",
 				"piercing",
 				"slashing"
 			],
@@ -28524,6 +28701,9 @@
 			"lootTables": [
 				"Magic Item Table C"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -28916,6 +29096,11 @@
 			"name": "Nimbus Coronet",
 			"source": "BGG",
 			"page": 114,
+			"resist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
 			"rarity": "very rare",
 			"reqAttune": true,
 			"wondrous": true,
@@ -28966,6 +29151,9 @@
 			],
 			"lootTables": [
 				"Magic Item Table D"
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -29020,6 +29208,9 @@
 			"page": 224,
 			"baseItem": "plate armor|phb",
 			"type": "HA",
+			"resist": [
+				"poison"
+			],
 			"rarity": "legendary",
 			"weight": 65,
 			"ac": 18,
@@ -29204,7 +29395,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Oil of Sharpness",
@@ -29231,7 +29423,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Oil of Slipperiness",
@@ -29263,7 +29456,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Oil of Taggit",
@@ -29673,8 +29867,7 @@
 			"baseItem": "greataxe|phb",
 			"type": "M",
 			"conditionImmune": [
-				"frightened",
-				"incapacitated"
+				"frightened"
 			],
 			"rarity": "legendary",
 			"reqAttune": "by a dwarf, fighter, or paladin of good alignment",
@@ -30088,7 +30281,7 @@
 			"dmg1": "2d6",
 			"dmgType": "P",
 			"entries": [
-				"This unique weapon can be used only by a Medium or larger creature that has a Strength of 18 or higher. The bow shoots oversized arrows that deal piercing damage equal to {@dice 2d6} + the wielder's Strength modifier."
+				"This unique weapon can be used only by a Medium or larger creature that has a Strength of 18 or higher. The bow shoots oversized arrows that deal piercing damage equal to {@damage 2d6} + the wielder's Strength modifier."
 			],
 			"ammoType": "arrow|phb"
 		},
@@ -30320,7 +30513,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Pearl of Undead Detection",
@@ -30475,6 +30669,9 @@
 				"JttRC",
 				"PaBTSO"
 			],
+			"conditionImmune": [
+				"disease"
+			],
 			"tier": "minor",
 			"rarity": "uncommon",
 			"wondrous": true,
@@ -30512,7 +30709,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Periapt of Wound Closure",
@@ -30603,7 +30801,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Piercer",
@@ -30786,6 +30985,9 @@
 			"name": "Piwafwi of Fire Resistance",
 			"source": "OotA",
 			"page": 222,
+			"resist": [
+				"fire"
+			],
 			"rarity": "rare",
 			"reqAttune": true,
 			"wondrous": true,
@@ -30943,7 +31145,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table I"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Plate of Knight's Fellowship",
@@ -31038,6 +31241,9 @@
 			"name": "Platinum Scarf",
 			"source": "FTD",
 			"page": 24,
+			"immune": [
+				"radiant"
+			],
 			"rarity": "legendary",
 			"reqAttune": true,
 			"wondrous": true,
@@ -31373,6 +31579,7 @@
 			"page": 188,
 			"srd": true,
 			"referenceSources": [
+				"IDRotF",
 				"LRDT",
 				"OoW",
 				"WDMM"
@@ -31435,7 +31642,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Aqueous Form",
@@ -31505,7 +31713,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Climbing",
@@ -31569,7 +31778,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Cold Resistance",
@@ -31641,7 +31851,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Dragon's Majesty",
@@ -31718,6 +31929,7 @@
 			"page": 188,
 			"srd": true,
 			"referenceSources": [
+				"IDRotF",
 				"JttRC",
 				"KftGV",
 				"PotA",
@@ -31781,13 +31993,17 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Force Resistance",
 			"source": "DMG",
 			"page": 188,
 			"srd": true,
+			"referenceSources": [
+				"IDRotF"
+			],
 			"type": "P",
 			"resist": [
 				"force"
@@ -31831,7 +32047,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Gaseous Form",
@@ -31868,7 +32085,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Giant Size",
@@ -31878,7 +32096,7 @@
 			"rarity": "legendary",
 			"entries": [
 				"When you drink this potion, you become Huge for 24 hours if you are Medium or smaller, otherwise the potion does nothing. For that duration, your Strength becomes 25, if it isn't already higher, and your hit point maximum is doubled (your current hit points are doubled when you drink the potion). In addition, the reach of your melee attacks increases by 5 feet.",
-				"Everything you are carrying and wearing also increases in size for the duration. When rolling damage for weapons enlarged in this manner, roll three times the normal number of dice; for example, an enlarged longsword would deal {@damage 3d8} slashing damage (instead of {@dice 1d8}), or {@damage 3d10} slashing damage (instead of {@dice 1d10}) when used with two hands.",
+				"Everything you are carrying and wearing also increases in size for the duration. When rolling damage for weapons enlarged in this manner, roll three times the normal number of dice; for example, an enlarged longsword would deal {@damage 3d8} slashing damage (instead of {@damage 1d8}), or {@damage 3d10} slashing damage (instead of {@damage 1d10}) when used with two hands.",
 				"When the effect ends, any hit points you have above your hit point maximum become temporary hit points. This potion is a pale white liquid made from the tongue of a giant clam, with a pungent aroma akin to that of rotting algae. It tastes sweet, however, when consumed."
 			],
 			"miscTags": [
@@ -31969,7 +32187,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Healing",
@@ -32093,7 +32312,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Hill Giant Strength",
@@ -32127,7 +32347,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Invisibility",
@@ -32211,7 +32432,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Lightning Resistance",
@@ -32262,7 +32484,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Maximum Power",
@@ -32361,7 +32584,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Necrotic Resistance",
@@ -32423,7 +32647,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Poison Resistance",
@@ -32564,7 +32789,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Stone Giant Strength",
@@ -32592,7 +32818,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Storm Giant Strength",
@@ -32657,7 +32884,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Supreme Healing",
@@ -32688,7 +32916,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Thunder Resistance",
@@ -33650,6 +33879,9 @@
 					]
 				}
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -33669,6 +33901,9 @@
 						"You can use an action to touch the token to a body of water at least 60 feet in diameter. The token disappears, and a 50-foot-long, 20-foot-wide boat shaped like a swan takes its place. The boat is self-propelled and moves across water at a speed of 6 miles per hour. You can use an action while on the boat to command it to move or to turn up to 90 degrees. The boat can carry up to thirty-two Medium or smaller creatures. A Large creature counts as four Medium creatures, while a Huge creature counts as nine. The boat remains for 24 hours and then disappears. You can dismiss the boat as an action."
 					]
 				}
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -33714,6 +33949,9 @@
 						"As a bonus action on your turn, you can direct the whip to fly up to 20 feet and repeat the attack against a creature within 10 feet of it. The whip disappears after 1 hour, when you use an action to dismiss it, or when you are {@condition incapacitated} or die."
 					]
 				}
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -34060,7 +34298,7 @@
 					"type": "entries",
 					"name": "Execution",
 					"entries": [
-						"If a creature with less than its full hit points is hit by this pike, the Ranseur of Torture deals {@dice 1d10} additional piercing damage. If a creature is killed by the pike, their soul is sent to Phlegethos and can be restored only through casting a {@spell Wish} spell on the victim."
+						"If a creature with less than its full hit points is hit by this pike, the Ranseur of Torture deals {@damage 1d10} additional piercing damage. If a creature is killed by the pike, their soul is sent to Phlegethos and can be restored only through casting a {@spell Wish} spell on the victim."
 					]
 				},
 				{
@@ -34111,7 +34349,8 @@
 				"Rations consist of dry foods suitable for extended travel, including jerky, dried fruit, hardtack, and nuts."
 			],
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"FOD"
 			]
 		},
 		{
@@ -34873,7 +35112,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Ring of Lightning Resistance",
@@ -35312,7 +35552,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table B"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Ring of Telekinesis",
@@ -35755,7 +35996,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Robe of Serpents",
@@ -36088,7 +36330,8 @@
 			},
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Rod of Hellish Flames",
@@ -36306,7 +36549,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Rod of Seven Parts",
@@ -36537,7 +36781,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table B"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Rope of Entanglement",
@@ -37145,7 +37390,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table B"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Saddlebags",
@@ -37657,7 +37903,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Scissors of Shadow Snipping",
@@ -37743,6 +37990,10 @@
 			"page": 275,
 			"baseItem": "whip|PHB",
 			"type": "M",
+			"resist": [
+				"necrotic",
+				"radiant"
+			],
 			"rarity": "artifact",
 			"reqAttune": true,
 			"weight": 3,
@@ -38274,7 +38525,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table F"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Serpent Scale Armor",
@@ -38963,6 +39215,9 @@
 			"source": "BGDIA",
 			"page": 225,
 			"type": "S",
+			"resist": [
+				"fire"
+			],
 			"rarity": "legendary",
 			"reqAttune": true,
 			"sentient": true,
@@ -39887,6 +40142,9 @@
 						]
 					]
 				}
+			],
+			"miscTags": [
+				"CNS"
 			]
 		},
 		{
@@ -40056,7 +40314,7 @@
 			"wondrous": true,
 			"entries": [
 				"Smokepowder is a magical explosive chiefly used to propel a bullet out of the barrel of a firearm. It is stored in airtight wooden kegs or tiny, waterproof leather packets. A packet contains enough smokepowder for five shots, and a keg holds enough smokepowder for five hundred shots.",
-				"If smokepowder is set on fire, dropped, or otherwise handled roughly, it explodes and deals fire damage to each creature or object within 20 feet of it: {@dice 1d6} for a packet, {@dice 9d6} for a keg. A successful {@dc 12} Dexterity saving throw halves the damage.",
+				"If smokepowder is set on fire, dropped, or otherwise handled roughly, it explodes and deals fire damage to each creature or object within 20 feet of it: {@damage 1d6} for a packet, {@damage 9d6} for a keg. A successful {@dc 12} Dexterity saving throw halves the damage.",
 				"Casting {@spell dispel magic} on smokepowder renders it permanently inert."
 			]
 		},
@@ -41327,9 +41585,6 @@
 			],
 			"lootTables": [
 				"Magic Item Table I"
-			],
-			"miscTags": [
-				"CNS"
 			]
 		},
 		{
@@ -41462,7 +41717,7 @@
 							"type": "item",
 							"name": "Doom Foretold",
 							"entries": [
-								"As an action, you can expend 2 charges to target a creature within 30 feet of yourself and invoke that creature's doom. While the target is on the same plane of existence as you, you can sense the direction to its location, and you know the direction of its movement if it's in motion. Additionally, once per turn when you deal damage to the doomed creature, you can roll {@dice 1d6} and add the number rolled to the damage roll. These benefits persist for 1 hour or until you target another creature with this effect."
+								"As an action, you can expend 2 charges to target a creature within 30 feet of yourself and invoke that creature's doom. While the target is on the same plane of existence as you, you can sense the direction to its location, and you know the direction of its movement if it's in motion. Additionally, once per turn when you deal damage to the doomed creature, you can roll {@damage 1d6} and add the number rolled to the damage roll. These benefits persist for 1 hour or until you target another creature with this effect."
 							]
 						},
 						{
@@ -42258,7 +42513,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table H"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Staff of Swarming Insects",
@@ -43075,7 +43331,7 @@
 							"type": "item",
 							"name": "Chromatic",
 							"entries": [
-								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@dice d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
+								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@damage d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
 							]
 						},
 						{
@@ -43520,7 +43776,7 @@
 									"type": "list",
 									"items": [
 										"Your Strength score becomes 23 if it isn't already 23 or higher.",
-										"Your Storm Avatar's lightning strike deals {@damage 4d6} lightning damage (instead of {@dice 3d6}).",
+										"Your Storm Avatar's lightning strike deals {@damage 4d6} lightning damage (instead of {@damage 3d6}).",
 										"While transformed into a Storm Avatar, you gain a flying speed of 30 feet and can hover."
 									]
 								}
@@ -43538,6 +43794,10 @@
 			"name": "Stormgirdle (Dormant)",
 			"source": "EGW",
 			"page": 273,
+			"immune": [
+				"lightning",
+				"thunder"
+			],
 			"resist": [
 				"lightning",
 				"thunder"
@@ -43592,7 +43852,7 @@
 									"type": "list",
 									"items": [
 										"Your Strength score becomes 25 if it isn't already 25 or higher.",
-										"Your Storm Avatar's lightning strike deals {@damage 5d6} lightning damage (instead of {@dice 3d6}).",
+										"Your Storm Avatar's lightning strike deals {@damage 5d6} lightning damage (instead of {@damage 3d6}).",
 										"You can cast the {@spell control weather} spell from the girdle. This property can't be used again until the next dawn."
 									]
 								}
@@ -44861,6 +45121,13 @@
 			"name": "Teeth of Dahlver-Nar",
 			"source": "TCE",
 			"page": 135,
+			"immune": [
+				"fire",
+				"lightning"
+			],
+			"vulnerable": [
+				"thunder"
+			],
 			"rarity": "artifact",
 			"reqAttune": true,
 			"wondrous": true,
@@ -45078,7 +45345,8 @@
 				"Tej is an amber-colored, fermented drink made from honey. It's more common and popular in Chult than beer or ale. A mug of tej costs 4 cp in Port Nyanzaru or 6 cp in Fort Beluarian. A 1-gallon cask costs 2 sp in the city or 3 sp at the fort."
 			],
 			"miscTags": [
-				"CNS"
+				"CNS",
+				"DRK"
 			]
 		},
 		{
@@ -45360,6 +45628,21 @@
 			"name": "The Infernal Machine of Lum the Mad",
 			"source": "IMR",
 			"page": 96,
+			"immune": [
+				"poison"
+			],
+			"resist": [
+				"fire",
+				"necrotic"
+			],
+			"vulnerable": [
+				"radiant"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened",
+				"poisoned"
+			],
 			"rarity": "artifact",
 			"reqAttune": true,
 			"wondrous": true,
@@ -48788,7 +49071,7 @@
 									"type": "list",
 									"items": [
 										"You gain a climbing speed equal to your walking speed.",
-										"Your teeth become razor-sharp natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal piercing damage equal to {@dice 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike. You can make this attack as a bonus action. When you bite a creature and deal damage to it, the creature must succeed on a {@dc 17} Constitution saving throw or be {@condition poisoned} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the condition on itself on a success.",
+										"Your teeth become razor-sharp natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal piercing damage equal to {@damage 1d6} + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike. You can make this attack as a bonus action. When you bite a creature and deal damage to it, the creature must succeed on a {@dc 17} Constitution saving throw or be {@condition poisoned} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the condition on itself on a success.",
 										"When you cast the {@spell polymorph} spell using the Verminshroud, you can transform into a {@creature giant scorpion}."
 									]
 								}
@@ -49058,7 +49341,7 @@
 							"type": "item",
 							"name": "Chromatic",
 							"entries": [
-								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@dice d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
+								"Whenever you use a spell slot to cast a spell that deals acid, cold, fire, lightning, or poison damage, roll a {@damage d6}, and you gain a bonus equal to the number rolled to one of the spell's damage rolls."
 							]
 						},
 						{
@@ -51156,6 +51439,15 @@
 			"page": 27,
 			"baseItem": "mace|phb",
 			"typeAlt": "M",
+			"vulnerable": [
+				"lightning"
+			],
+			"conditionImmune": [
+				"blinded",
+				"deafened",
+				"petrified",
+				"stunned"
+			],
 			"rarity": "legendary",
 			"reqAttune": "by a mister light or his handpicked successor",
 			"sentient": true,
@@ -51554,6 +51846,13 @@
 			"name": "Wyrmreaver Gauntlets",
 			"source": "BGG",
 			"page": 117,
+			"resist": [
+				"acid",
+				"cold",
+				"fire",
+				"lightning",
+				"poison"
+			],
 			"rarity": "very rare",
 			"reqAttune": true,
 			"wondrous": true,
@@ -51938,7 +52237,8 @@
 				"Psychic Absorbing Tattoo|TCE",
 				"Radiant Absorbing Tattoo|TCE",
 				"Thunder Absorbing Tattoo|TCE"
-			]
+			],
+			"itemsHidden": true
 		},
 		{
 			"name": "Arcane Focus",
@@ -52044,6 +52344,7 @@
 				"Armor of Radiant Resistance",
 				"Armor of Thunder Resistance"
 			],
+			"itemsHidden": true,
 			"hasFluffImages": true
 		},
 		{
@@ -52071,7 +52372,8 @@
 			],
 			"lootTables": [
 				"Magic Item Table G"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Artisan's Tools",
@@ -52256,7 +52558,8 @@
 				"Green Chromatic Rose|WBtW",
 				"Red Chromatic Rose|WBtW",
 				"White Chromatic Rose|WBtW"
-			]
+			],
+			"itemsHidden": true
 		},
 		{
 			"name": "Crystal Ball (Legendary Version)",
@@ -52471,6 +52774,9 @@
 			"lootTables": [
 				"Magic Item Table B"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -52573,6 +52879,7 @@
 				"Eye of Vecna|DMG",
 				"Hand of Vecna|DMG"
 			],
+			"itemsHidden": true,
 			"attachedSpells": {
 				"charges": {
 					"1": [
@@ -52912,7 +53219,8 @@
 				"Imbued Wood (Risian Pine)|ERLW",
 				"Imbued Wood (Shavarran Birch)|ERLW",
 				"Imbued Wood (Xorian Wenge)|ERLW"
-			]
+			],
+			"itemsHidden": true
 		},
 		{
 			"name": "Infiltrator's Key",
@@ -53214,6 +53522,9 @@
 			"lootTables": [
 				"Magic Item Table H"
 			],
+			"miscTags": [
+				"CNS"
+			],
 			"hasFluffImages": true
 		},
 		{
@@ -53351,7 +53662,8 @@
 				"Orb of Shielding (Risian Shale)|ERLW",
 				"Orb of Shielding (Shavarran Chert)|ERLW",
 				"Orb of Shielding (Xorian Marble)|ERLW"
-			]
+			],
+			"itemsHidden": true
 		},
 		{
 			"name": "Potion of Giant Strength",
@@ -53372,7 +53684,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potion of Healing (*)",
@@ -53450,7 +53763,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Potions of Healing",
@@ -53466,7 +53780,8 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Prehistoric Figurine of Wondrous Power",
@@ -53548,8 +53863,12 @@
 				"Quaal's Feather Token, Tree",
 				"Quaal's Feather Token, Whip"
 			],
+			"itemsHidden": true,
 			"lootTables": [
 				"Magic Item Table C"
+			],
+			"miscTags": [
+				"CNS"
 			],
 			"hasFluffImages": true
 		},
@@ -53567,7 +53886,8 @@
 				"Ring of Earth Elemental Command",
 				"Ring of Fire Elemental Command",
 				"Ring of Water Elemental Command"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Ring of Resistance",
@@ -53660,6 +53980,7 @@
 				"Ring of Radiant Resistance",
 				"Ring of Thunder Resistance"
 			],
+			"itemsHidden": true,
 			"lootTables": [
 				"Magic Item Table G"
 			],
@@ -53683,7 +54004,8 @@
 				"+1 Rod of the Pact Keeper",
 				"+2 Rod of the Pact Keeper",
 				"+3 Rod of the Pact Keeper"
-			]
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Ruin's Wake",
@@ -53785,6 +54107,7 @@
 				"Sage's Signet (Songbird)|BMT",
 				"Sage's Signet (Wolf)|BMT"
 			],
+			"itemsHidden": true,
 			"attachedSpells": {
 				"daily": {
 					"1e": [
@@ -53917,6 +54240,7 @@
 				"Shard Solitaire (Rainbow Pearl)|KftGV",
 				"Shard Solitaire (Ruby)|KftGV"
 			],
+			"itemsHidden": true,
 			"attachedSpells": {
 				"charges": {
 					"1": [
@@ -54261,6 +54585,7 @@
 				"True-Ice Shards (Rapier)|CoA",
 				"True-Ice Shards (Dagger)|CoA"
 			],
+			"itemsHidden": true,
 			"attachedSpells": {
 				"will": [
 					"detect thoughts",

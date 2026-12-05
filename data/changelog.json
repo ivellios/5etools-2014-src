@@ -3271,5 +3271,45 @@
 		"ver": "1.221.2",
 		"date": "2026-10-24",
 		"txt": "- Added flyout hover window to Omnisearch results when navigating by keyboard, on sufficiently wide screens\n- Added \"Targets Willing Creatures\" and \"Targets Allies\" filters to Spells page\n- Fixed Optional Features page \"Prerequisite\" failing to apply spells filter, and improved rendering of spell choice filter items\n- (Brew) Added keyboard shortcut for Renderer Demo \"Format\" button\n- (Brew) Added \"JSON (All)\" button to Homebrew Builder, which downloads a JSON containing all entity types for the currently-active source (rather than the old \"JSON [(Mode)]\" button, which downloads for currently-selected source _and active mode_ only)\n- (Brew) Fixed crash when attempting to render legendary group embeds\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.3",
+		"date": "2026-11-02",
+		"txt": "- Added more DMG item images _[back-ported from 5.5e where a 5e image did not already exist]_\n- Added \"Download as Markdown\" to all list page Printer Views\n- Moved DM Screen Initiative Tracker \"Import Settings\" into subsection of main \"Settings\"\n- Fixed Omnisearch backing (notably used in the DM Screen) over-zealously stripping diacritics, which resulted in un-loadable entries appearing in search results\n- Fixed page scrolling to top when viewing new statblock on mobile\n- Fixed crash when loading item group fluff in hover windows\n- Fixed Markdown rendering of creature ability scores; flowchart blocks\n- (Brew) Added \"Loaded\" column; filter to Get Homebrew modal. Note that the \"View JSON\" link is now part of the expandable preview.\n- (Brew) Improved generated JSON `@tag` accuracy, and slightly increased coverage (most notably for items)\n- (Brew) Fixed Spells page Printer View sorting in the presence of homebrew\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.4",
+		"date": "2026-11-04",
+		"txt": "- Added \"ALT to intersect\" to \"Select...\" menu options in Source Filters\n- (Brew) Added support for tool proficiency feature prerequisites\n- (Brew) Improved coverage and accuracy of various Text Converters (including, but not limited to: complex ability score prerequisites; tool proficiency prerequisites; race prerequisites; race tool proficiency)\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.5",
+		"date": "2026-11-06",
+		"txt": "- Added \"Hero Class\" (default ignore) and \"Reskin\" (default off) filters to the Classes page\n- Added \"Universes Beyond\" category to Source filters\n- (Fixed Docker image build timing hack (thanks @ alterNERDtive))\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.6",
+		"date": "2026-11-08",
+		"txt": "- Fixed creature spell-level scaling failing to update roller display text in some cases\n- Fixed Classes page failing to set filters to allow subclass when navigating to a filtered-out subclass in more cases\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.7",
+		"date": "2026-11-17",
+		"txt": "- Added \"Copy as Markdown\" button to list page kebab menu\n- Added \"Copy Source Data\"/\"Download Source Data\" buttons to list page kebab menu\n- Added \"Food\"/\"Drink\" Miscellaneous filters to Items page\n- (Brew) Added rudimentary homebrew file validation/display to Renderer Demo\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.8",
+		"date": "2026-11-19",
+		"txt": "- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.9",
+		"date": "2026-11-23",
+		"txt": "- Fixed Adventure/Book pages navigating to wrong search result in full-text mode\n- (Brew) Added support for non-standard creature lair types\n- (Fixed typos/added tags)"
+	},
+	{
+		"ver": "1.221.10",
+		"date": "2026-12-01",
+		"txt": "- Improved performance of initial list-page renders (most notably on the Bestiary and Spells pages)\n- Fixed use of \"password\" fields, to avoid confusing password management extensions\n- Fixed various mobile-specific page-sizing issues _[hopefully]_\n- (Brew) Expanded Creature Text Converter tagging coverage\n- (Fixed typos/added tags)"
 	}
 ]

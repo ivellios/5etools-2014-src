@@ -2,7 +2,7 @@
 
 // in deployment, `IS_DEPLOYED = "<version number>";` should be set below.
 globalThis.IS_DEPLOYED = undefined;
-globalThis.VERSION_NUMBER = /* 5ETOOLS_VERSION__OPEN */"1.221.2"/* 5ETOOLS_VERSION__CLOSE */;
+globalThis.VERSION_NUMBER = /* 5ETOOLS_VERSION__OPEN */"1.221.10"/* 5ETOOLS_VERSION__CLOSE */;
 globalThis.DEPLOYED_IMG_ROOT = undefined;
 // for the roll20 script to set
 globalThis.IS_VTT = false;
@@ -83,164 +83,249 @@ globalThis.VeCt = class {
 };
 
 // STRING ==============================================================================================================
-String.prototype.uppercaseFirst = String.prototype.uppercaseFirst || function () {
-	const str = this.toString();
-	if (str.length === 0) return str;
-	if (str.length === 1) return str.charAt(0).toUpperCase();
-	return str.charAt(0).toUpperCase() + str.slice(1);
-};
+String.prototype.uppercaseFirst || Object.defineProperty(String.prototype, "uppercaseFirst", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		const str = this.toString();
+		if (str.length === 0) return str;
+		if (str.length === 1) return str.charAt(0).toUpperCase();
+		return str.charAt(0).toUpperCase() + str.slice(1);
+	},
+});
 
-String.prototype.lowercaseFirst = String.prototype.lowercaseFirst || function () {
-	const str = this.toString();
-	if (str.length === 0) return str;
-	if (str.length === 1) return str.charAt(0).toLowerCase();
-	return str.charAt(0).toLowerCase() + str.slice(1);
-};
+String.prototype.lowercaseFirst || Object.defineProperty(String.prototype, "lowercaseFirst", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		const str = this.toString();
+		if (str.length === 0) return str;
+		if (str.length === 1) return str.charAt(0).toLowerCase();
+		return str.charAt(0).toLowerCase() + str.slice(1);
+	},
+});
 
-String.prototype.toTitleCase = String.prototype.toTitleCase || function () {
-	return StrUtil.toTitleCase(this);
-};
+String.prototype.toTitleCase || Object.defineProperty(String.prototype, "toTitleCase", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return StrUtil.toTitleCase(this);
+	},
+});
 
-String.prototype.toSentenceCase = String.prototype.toSentenceCase || function () {
-	const out = [];
-	const re = /([^.!?]+)([.!?]\s*|$)/gi;
-	let m;
-	do {
-		m = re.exec(this);
-		if (m) {
-			out.push(m[0].toLowerCase().uppercaseFirst());
-		}
-	} while (m);
-	return out.join("");
-};
+String.prototype.toSentenceCase || Object.defineProperty(String.prototype, "toSentenceCase", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		const out = [];
+		const re = /([^.!?]+)([.!?]\s*|$)/gi;
+		let m;
+		do {
+			m = re.exec(this);
+			if (m) {
+				out.push(m[0].toLowerCase().uppercaseFirst());
+			}
+		} while (m);
+		return out.join("");
+	},
+});
 
-String.prototype.toSpellCase = String.prototype.toSpellCase || function () {
-	return this.toLowerCase().replace(/(^|of )(bigby|otiluke|mordenkainen|evard|hadar|agathys|abi-dalzim|aganazzar|drawmij|leomund|maximilian|melf|nystul|otto|rary|snilloc|tasha|tenser|jim)('s|$| )/g, (...m) => `${m[1]}${m[2].toTitleCase()}${m[3]}`);
-};
+String.prototype.toSpellCase || Object.defineProperty(String.prototype, "toSpellCase", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.toLowerCase().replace(/(^|of )(bigby|otiluke|mordenkainen|evard|hadar|agathys|abi-dalzim|aganazzar|drawmij|leomund|maximilian|melf|nystul|otto|rary|snilloc|tasha|tenser|jim)('s|$| )/g, (...m) => `${m[1]}${m[2].toTitleCase()}${m[3]}`);
+	},
+});
 
-String.prototype.toCamelCase = String.prototype.toCamelCase || function () {
-	return this.split(" ").map((word, index) => {
-		if (index === 0) return word.toLowerCase();
-		return `${word.charAt(0).toUpperCase()}${word.slice(1).toLowerCase()}`;
-	}).join("");
-};
+String.prototype.toCamelCase || Object.defineProperty(String.prototype, "toCamelCase", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.split(" ").map((word, index) => {
+			if (index === 0) return word.toLowerCase();
+			return `${word.charAt(0).toUpperCase()}${word.slice(1).toLowerCase()}`;
+		}).join("");
+	},
+});
 
-String.prototype.toSingle = String.prototype.toSingle || function () {
-	return StrUtil.toSingle(this);
-};
+String.prototype.toSingle || Object.defineProperty(String.prototype, "toSingle", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return StrUtil.toSingle(this);
+	},
+});
 
-String.prototype.toPlural = String.prototype.toPlural || function () {
-	return StrUtil.toPlural(this);
-};
+String.prototype.toPlural || Object.defineProperty(String.prototype, "toPlural", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return StrUtil.toPlural(this);
+	},
+});
 
-String.prototype.escapeQuotes = String.prototype.escapeQuotes || function () {
-	return this.replace(/&/g, `&amp;`).replace(/'/g, `&apos;`).replace(/"/g, `&quot;`).replace(/</g, `&lt;`).replace(/>/g, `&gt;`);
-};
+String.prototype.escapeQuotes || Object.defineProperty(String.prototype, "escapeQuotes", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.replace(/&/g, `&amp;`).replace(/'/g, `&apos;`).replace(/"/g, `&quot;`).replace(/</g, `&lt;`).replace(/>/g, `&gt;`);
+	},
+});
 
-String.prototype.qq = String.prototype.qq || function () {
-	return this.escapeQuotes();
-};
+String.prototype.qq || Object.defineProperty(String.prototype, "qq", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.escapeQuotes();
+	},
+});
 
-String.prototype.unescapeQuotes = String.prototype.unescapeQuotes || function () {
-	return this.replace(/&apos;/g, `'`).replace(/&quot;/g, `"`).replace(/&lt;/g, `<`).replace(/&gt;/g, `>`).replace(/&amp;/g, `&`);
-};
+String.prototype.unescapeQuotes || Object.defineProperty(String.prototype, "unescapeQuotes", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.replace(/&apos;/g, `'`).replace(/&quot;/g, `"`).replace(/&lt;/g, `<`).replace(/&gt;/g, `>`).replace(/&amp;/g, `&`);
+	},
+});
 
-String.prototype.uq = String.prototype.uq || function () {
-	return this.unescapeQuotes();
-};
+String.prototype.uq || Object.defineProperty(String.prototype, "uq", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.unescapeQuotes();
+	},
+});
 
-String.prototype.encodeApos = String.prototype.encodeApos || function () {
-	return this.replace(/'/g, `%27`);
-};
+String.prototype.encodeApos || Object.defineProperty(String.prototype, "encodeApos", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this.replace(/'/g, `%27`);
+	},
+});
 
 /**
  * Calculates the Damerau-Levenshtein distance between two strings.
  * https://gist.github.com/IceCreamYou/8396172
  */
-String.prototype.distance = String.prototype.distance || function (target) {
-	let source = this; let i; let j;
-	if (!source) return target ? target.length : 0;
-	else if (!target) return source.length;
+String.prototype.distance || Object.defineProperty(String.prototype, "distance", {
+	enumerable: false,
+	writable: true,
+	value: function (target) {
+		let source = this; let i; let j;
+		if (!source) return target ? target.length : 0;
+		else if (!target) return source.length;
 
-	const m = source.length; const n = target.length; const INF = m + n; const score = new Array(m + 2); const sd = {};
-	for (i = 0; i < m + 2; i++) score[i] = new Array(n + 2);
-	score[0][0] = INF;
-	for (i = 0; i <= m; i++) {
-		score[i + 1][1] = i;
-		score[i + 1][0] = INF;
-		sd[source[i]] = 0;
-	}
-	for (j = 0; j <= n; j++) {
-		score[1][j + 1] = j;
-		score[0][j + 1] = INF;
-		sd[target[j]] = 0;
-	}
-
-	for (i = 1; i <= m; i++) {
-		let DB = 0;
-		for (j = 1; j <= n; j++) {
-			const i1 = sd[target[j - 1]]; const j1 = DB;
-			if (source[i - 1] === target[j - 1]) {
-				score[i + 1][j + 1] = score[i][j];
-				DB = j;
-			} else {
-				score[i + 1][j + 1] = Math.min(score[i][j], Math.min(score[i + 1][j], score[i][j + 1])) + 1;
-			}
-			score[i + 1][j + 1] = Math.min(score[i + 1][j + 1], score[i1] ? score[i1][j1] + (i - i1 - 1) + 1 + (j - j1 - 1) : Infinity);
+		const m = source.length; const n = target.length; const INF = m + n; const score = new Array(m + 2); const sd = {};
+		for (i = 0; i < m + 2; i++) score[i] = new Array(n + 2);
+		score[0][0] = INF;
+		for (i = 0; i <= m; i++) {
+			score[i + 1][1] = i;
+			score[i + 1][0] = INF;
+			sd[source[i]] = 0;
 		}
-		sd[source[i - 1]] = i;
-	}
-	return score[m + 1][n + 1];
-};
+		for (j = 0; j <= n; j++) {
+			score[1][j + 1] = j;
+			score[0][j + 1] = INF;
+			sd[target[j]] = 0;
+		}
 
-String.prototype.isNumeric = String.prototype.isNumeric || function () {
-	return !isNaN(parseFloat(this)) && isFinite(this);
-};
+		for (i = 1; i <= m; i++) {
+			let DB = 0;
+			for (j = 1; j <= n; j++) {
+				const i1 = sd[target[j - 1]]; const j1 = DB;
+				if (source[i - 1] === target[j - 1]) {
+					score[i + 1][j + 1] = score[i][j];
+					DB = j;
+				} else {
+					score[i + 1][j + 1] = Math.min(score[i][j], Math.min(score[i + 1][j], score[i][j + 1])) + 1;
+				}
+				score[i + 1][j + 1] = Math.min(score[i + 1][j + 1], score[i1] ? score[i1][j1] + (i - i1 - 1) + 1 + (j - j1 - 1) : Infinity);
+			}
+			sd[source[i - 1]] = i;
+		}
+		return score[m + 1][n + 1];
+	},
+});
 
-String.prototype.last = String.prototype.last || function () {
-	return this[this.length - 1];
-};
+String.prototype.isNumeric || Object.defineProperty(String.prototype, "isNumeric", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return !isNaN(parseFloat(this)) && isFinite(this);
+	},
+});
 
-String.prototype.escapeRegexp = String.prototype.escapeRegexp || function () {
-	return this.replace(/[-/\\^$*+?.()|[\]{}]/g, "\\$&");
-};
+String.prototype.matchAllSafe || Object.defineProperty(String.prototype, "matchAllSafe", {
+	enumerable: false,
+	writable: true,
+	value: function (re) {
+		if (re.global) return [...this.matchAll(re)];
+		return [this.match(re)].filter(Boolean);
+	},
+});
 
-String.prototype.toUrlified = String.prototype.toUrlified || function () {
-	return encodeURIComponent(this.toLowerCase()).toLowerCase();
-};
+String.prototype.toUrlified || Object.defineProperty(String.prototype, "toUrlified", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return encodeURIComponent(this.toLowerCase()).toLowerCase();
+	},
+});
 
-String.prototype.toChunks = String.prototype.toChunks || function (size) {
-	// https://stackoverflow.com/a/29202760/5987433
-	const numChunks = Math.ceil(this.length / size);
-	const chunks = new Array(numChunks);
-	for (let i = 0, o = 0; i < numChunks; ++i, o += size) chunks[i] = this.substr(o, size);
-	return chunks;
-};
+String.prototype.toChunks || Object.defineProperty(String.prototype, "toChunks", {
+	enumerable: false,
+	writable: true,
+	value: function (size) {
+		// https://stackoverflow.com/a/29202760/5987433
+		const numChunks = Math.ceil(this.length / size);
+		const chunks = new Array(numChunks);
+		for (let i = 0, o = 0; i < numChunks; ++i, o += size) chunks[i] = this.substr(o, size);
+		return chunks;
+	},
+});
 
-String.prototype.toAscii = String.prototype.toAscii || function () {
-	return this
-		.normalize("NFD") // replace diacritics with their individual graphemes
-		.replace(/[\u0300-\u036f]/g, "") // remove accent graphemes
-		.replace(/Æ/g, "AE").replace(/æ/g, "ae");
-};
+String.prototype.toAscii || Object.defineProperty(String.prototype, "toAscii", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return this
+			.normalize("NFD") // replace diacritics with their individual graphemes
+			.replace(/[\u0300-\u036f]/g, "") // remove accent graphemes
+			.replace(/Æ/g, "AE").replace(/æ/g, "ae");
+	},
+});
 
-String.prototype.trimChar = String.prototype.trimChar || function (ch) {
-	let start = 0; let end = this.length;
-	while (start < end && this[start] === ch) ++start;
-	while (end > start && this[end - 1] === ch) --end;
-	return (start > 0 || end < this.length) ? this.substring(start, end) : this;
-};
+String.prototype.trimChar || Object.defineProperty(String.prototype, "trimChar", {
+	enumerable: false,
+	writable: true,
+	value: function (ch) {
+		let start = 0; let end = this.length;
+		while (start < end && this[start] === ch) ++start;
+		while (end > start && this[end - 1] === ch) --end;
+		return (start > 0 || end < this.length) ? this.substring(start, end) : this;
+	},
+});
 
-String.prototype.trimAnyChar = String.prototype.trimAnyChar || function (chars) {
-	let start = 0; let end = this.length;
-	while (start < end && chars.indexOf(this[start]) >= 0) ++start;
-	while (end > start && chars.indexOf(this[end - 1]) >= 0) --end;
-	return (start > 0 || end < this.length) ? this.substring(start, end) : this;
-};
+String.prototype.trimAnyChar || Object.defineProperty(String.prototype, "trimAnyChar", {
+	enumerable: false,
+	writable: true,
+	value: function (chars) {
+		let start = 0; let end = this.length;
+		while (start < end && chars.indexOf(this[start]) >= 0) ++start;
+		while (end > start && chars.indexOf(this[end - 1]) >= 0) --end;
+		return (start > 0 || end < this.length) ? this.substring(start, end) : this;
+	},
+});
 
-String.prototype.countSubstring = String.prototype.countSubstring || function (term) {
-	return (this.match(new RegExp(term.escapeRegexp(), "g")) || []).length;
-};
+String.prototype.countSubstring || Object.defineProperty(String.prototype, "countSubstring", {
+	enumerable: false,
+	writable: true,
+	value: function (term) {
+		return (this.match(new RegExp(RegExp.escape(term), "g")) || []).length;
+	},
+});
 
 Array.prototype.joinConjunct || Object.defineProperty(Array.prototype, "joinConjunct", {
 	enumerable: false,
@@ -455,9 +540,13 @@ globalThis.StrUtil = class {
 	}
 };
 
-Number.prototype.toLocaleStringVe = Number.prototype.toLocaleStringVe || function () {
-	return NumberUtil._NUMBER_FORMATTER.format(this);
-};
+Number.prototype.toLocaleStringVe || Object.defineProperty(Number.prototype, "toLocaleStringVe", {
+	enumerable: false,
+	writable: true,
+	value: function () {
+		return NumberUtil._NUMBER_FORMATTER.format(this);
+	},
+});
 
 globalThis.NumberUtil = class {
 	static _NUMBER_FORMATTER = new Intl.NumberFormat(undefined, {maximumFractionDigits: 5});
@@ -469,6 +558,11 @@ globalThis.NumberUtil = class {
 		if (!num) return num;
 
 		return Number(num.toFixed(toFixed));
+	}
+
+	static getRoundedToNearestHalf (num) {
+		if (num == null || isNaN(num)) return num;
+		return Math.round(num * 2) / 2;
 	}
 };
 
@@ -614,6 +708,11 @@ globalThis.SourceUtil = class {
 			|| SourceUtil.isPrereleaseSource(source);
 	}
 
+	static isUniversesBeyondSource (source) {
+		if (source == null) return false;
+		return Parser.SOURCES_UNIVERSES_BEYOND.has(source);
+	}
+
 	static isPartneredSourceWotc (source) {
 		if (source == null) return false;
 		if (Parser.SOURCES_PARTNERED_WOTC.has(source)) return true;
@@ -653,12 +752,14 @@ globalThis.SourceUtil = class {
 
 	static FILTER_GROUP_STANDARD = 0;
 	static FILTER_GROUP_PARTNERED = 1;
-	static FILTER_GROUP_NON_STANDARD = 2;
-	static FILTER_GROUP_PRERELEASE = 3;
-	static FILTER_GROUP_HOMEBREW = 4;
+	static FILTER_GROUP_UNIVERSES_BEYOND = 2;
+	static FILTER_GROUP_NON_STANDARD = 3;
+	static FILTER_GROUP_PRERELEASE = 4;
+	static FILTER_GROUP_HOMEBREW = 5;
 
 	static getFilterGroup (source) {
 		if (source instanceof FilterItem) source = source.item;
+		if (SourceUtil.isUniversesBeyondSource(source)) return SourceUtil.FILTER_GROUP_UNIVERSES_BEYOND;
 		if (SourceUtil.isPartneredSourceWotc(source)) return SourceUtil.FILTER_GROUP_PARTNERED;
 		if (typeof PrereleaseUtil !== "undefined" && PrereleaseUtil.hasSourceJson(source)) return SourceUtil.FILTER_GROUP_PRERELEASE;
 		if (typeof BrewUtil2 !== "undefined" && BrewUtil2.hasSourceJson(source)) return SourceUtil.FILTER_GROUP_HOMEBREW;
@@ -668,6 +769,7 @@ globalThis.SourceUtil = class {
 
 	static getFilterGroupName (group) {
 		switch (group) {
+			case SourceUtil.FILTER_GROUP_UNIVERSES_BEYOND: return "Universes Beyond";
 			case SourceUtil.FILTER_GROUP_NON_STANDARD: return "Other";
 			case SourceUtil.FILTER_GROUP_PRERELEASE: return "Prerelease";
 			case SourceUtil.FILTER_GROUP_HOMEBREW: return "Homebrew";
@@ -890,7 +992,7 @@ class TemplateUtil {
 				const parts2 = [...passed[0]];
 				const args2 = passed.slice(1);
 				parts2[0] = `<div>${parts2[0]}`;
-				parts2.last(`${parts2.at(-1)}</div>`);
+				parts2.setLast(`${parts2.at(-1)}</div>`);
 
 				const eleTmp = veT(parts2, ...args2);
 				Array.from(eleTmp.childNodes).forEach(node => parts.appendChild(node));
@@ -1501,7 +1603,7 @@ class ElementUtil {
 		static _disableSpellcheck () {
 			// avoid setting input type to "search" as it visually offsets the contents of the input
 			return this
-				.vee.attr("autocomplete", "new-password")
+				.vee.attr("autocomplete", "off")
 				.vee.attr("autocapitalize", "off")
 				.vee.attr("spellcheck", "false")
 				.vee.attr("inputmode", "text")
@@ -3486,7 +3588,27 @@ globalThis.ContextUtil = class {
 
 // LIST AND SEARCH =====================================================================================================
 globalThis.SearchUtil = class {
-	static removeStemmer (elasticSearch) {
+	static _initSearchIndex_getFnFold () {
+		const fnExisting = elasticlunr.Pipeline.getRegisteredFunction("vetoolsFoldAscii");
+		if (fnExisting) return fnExisting;
+
+		const fnFold = token => token.toAscii();
+		elasticlunr.Pipeline.registerFunction(fnFold, "vetoolsFoldAscii");
+		return fnFold;
+	}
+
+	static initSearchIndex (elasticSearch, {isRemoveStemmer = true} = {}) {
+		const fnFold = this._initSearchIndex_getFnFold();
+
+		// (enhanced) `elasticlunr` pipeline; this is applied to both indexing and search:
+		//   - folding (e.g. `the firé` -> `the fire`)
+		//   - trimming (e.g. `the fire.` -> `the fire`)
+		//   - stop-word filtering (e.g. `the fire` -> `fire`)
+		//   - (stemming (e.g. `running` -> `run`))
+		if (!elasticSearch.pipeline.get().includes(fnFold)) elasticSearch.pipeline.before(elasticlunr.trimmer, fnFold);
+
+		if (!isRemoveStemmer) return;
+
 		const stemmer = elasticlunr.Pipeline.getRegisteredFunction("stemmer");
 		elasticSearch.pipeline.remove(stemmer);
 	}
@@ -3716,7 +3838,7 @@ globalThis.UrlUtil = class {
 		const [id] = parts;
 
 		const {propHead} = UrlUtil.getPagePropsCorpus(page);
-		const contents = await DataUtil.loadJSON(`${Renderer.get().baseUrl}data/${propHead}s.json`);
+		const contents = await DataUtil[propHead].loadJSON();
 		const ent = contents[propHead].find(corpus => corpus.id.toLowerCase() === id);
 		if (ent) return {name: ent.name, source: ent.source, id: ent.id};
 
@@ -4311,16 +4433,21 @@ globalThis.SortUtil = class {
 
 	static ascSortProp (prop, a, b) { return SortUtil.ascSort(a[prop], b[prop]); }
 
+	static _COLLATOR_UPPER_FIRST = new Intl.Collator("en", {caseFirst: "upper"});
+
 	static ascSortLower (a, b) {
 		if (typeof FilterItem !== "undefined") {
 			if (a instanceof FilterItem) a = a.item;
 			if (b instanceof FilterItem) b = b.item;
 		}
 
-		a = a ? a.toLowerCase() : a;
-		b = b ? b.toLowerCase() : b;
+		const lowerA = a ? a.toLowerCase() : a;
+		const lowerB = b ? b.toLowerCase() : b;
 
-		return SortUtil._ascSort(a, b);
+		if (lowerA !== lowerB || a === b) return SortUtil._ascSort(lowerA, lowerB);
+
+		return SortUtil._COLLATOR_UPPER_FIRST.compare(a, b)
+			|| SortUtil._ascSort(a, b);
 	}
 
 	static _COLLATOR_NORMALIZED = new Intl.Collator(
@@ -4572,11 +4699,11 @@ globalThis.SortUtil = class {
 	}
 
 	static ascSortClass (a, b) {
-		return SortUtil.ascSortDateString(Parser.sourceJsonToDate(b.source), Parser.sourceJsonToDate(a.source)) || SortUtil.ascSortLower(a.name, b.name) || SortUtil.ascSortLower(a.source, b.source);
+		return SortUtil.ascSortDateString(Parser.sourceJsonToDate(b.source || ""), Parser.sourceJsonToDate(a.source || "")) || SortUtil.ascSortLower(a.name, b.name) || SortUtil.ascSortLower(a.source, b.source);
 	}
 
 	static ascSortSubclass (a, b) {
-		return SortUtil.ascSortDateString(Parser.sourceJsonToDate(b.source), Parser.sourceJsonToDate(a.source)) || SortUtil.ascSortLower(a.name, b.name);
+		return SortUtil.ascSortDateString(Parser.sourceJsonToDate(b.source || ""), Parser.sourceJsonToDate(a.source || "")) || SortUtil.ascSortLower(a.name, b.name);
 	}
 
 	static ascSortDeity (a, b) {
@@ -4644,6 +4771,14 @@ class _DataUtilPropConfigSingleSource extends _DataUtilPropConfig {
 	static async loadJSON () { return this.loadRawJSON(); }
 	static async loadRawJSON () { return DataUtil.loadJSON(this.getDataUrl()); }
 	static async loadUnmergedJSON () { return DataUtil.loadRawJSON(this.getDataUrl()); }
+}
+
+class _DataUtilPropConfigCorpus extends _DataUtilPropConfigSingleSource {
+	static _PROP = null;
+
+	static getCorpusDataUrl (id) { return `${Renderer.get().baseUrl}data/${this._PROP}/${this._PROP}-${UrlUtil.encodeForHash(id)}.json`; }
+
+	static async getCorpusData (id) { return DataUtil.loadJSON(this.getCorpusDataUrl(id)); }
 }
 
 class _DataUtilPropConfigMultiSource extends _DataUtilPropConfig {
@@ -6974,6 +7109,12 @@ globalThis.DataUtil = class {
 					itemGroup: MiscUtil.copyFast(dataItems.itemGroup),
 					magicvariant: MiscUtil.copyFast(dataVariants.magicvariant),
 					baseitem: MiscUtil.copyFast(dataItemsBase.baseitem),
+					itemType: MiscUtil.copyFast(dataItemsBase.itemType),
+					itemProperty: MiscUtil.copyFast(dataItemsBase.itemProperty),
+					itemMastery: MiscUtil.copyFast(dataItemsBase.itemMastery),
+					itemEntry: MiscUtil.copyFast(dataItemsBase.itemEntry),
+					itemTypeAdditionalEntries: MiscUtil.copyFast(dataItemsBase.itemTypeAdditionalEntries),
+					linkedLootTables: MiscUtil.copyFast(dataVariants.linkedLootTables),
 				};
 			})();
 			await DataUtil.item._pLoadingRawJson;
@@ -7254,10 +7395,12 @@ globalThis.DataUtil = class {
 				raceName: race.name,
 				raceSource: race.source,
 				_raceSubraceName: race._subraceName,
-				_raceBaseName: race._baseName,
-				_raceBaseSource: race._baseSource,
+				_raceBaseName: race._baseName || race._versionBase_name,
+				_raceBaseSource: race._baseSource || race._versionBase_source,
 				srd: !!(race.srd || race._baseSrd),
+				srd52: !!race.srd52,
 				basicRules: !!race.basicRules,
+				basicRules2024: !!race.basicRules2024,
 				page: entry.page ?? race.page,
 				...MiscUtil.copyFast(entry),
 				__prop: "raceFeature",
@@ -7851,7 +7994,41 @@ globalThis.DataUtil = class {
 		static _FILENAME = "actions.json";
 	};
 
+	static namez = class extends _DataUtilPropConfigSingleSource {
+		static _PAGE = UrlUtil.PG_NAMES;
+		static _FILENAME = "names.json";
+	};
+
+	static encounter = class extends _DataUtilPropConfigSingleSource {
+		static _PAGE = UrlUtil.PG_ENCOUNTERGEN;
+		static _FILENAME = "encounters.json";
+	};
+
+	static loot = class extends _DataUtilPropConfigSingleSource {
+		static _FILENAME = "loot.json";
+	};
+
+	static adventure = class extends _DataUtilPropConfigCorpus {
+		static _PAGE = UrlUtil.PG_ADVENTURE;
+		static _FILENAME = "adventures.json";
+		static _PROP = "adventure";
+	};
+
+	static book = class extends _DataUtilPropConfigCorpus {
+		static _PAGE = UrlUtil.PG_BOOK;
+		static _FILENAME = "books.json";
+		static _PROP = "book";
+	};
+
+	static reference = class {
+		static async pLoadReference (id) {
+			return DataUtil.loadJSON(`${Renderer.get().baseUrl}data/generated/${UrlUtil.encodeForHash(id)}.json`);
+		}
+	};
+
 	static quickreference = {
+		async loadJSON () { return DataUtil.reference.pLoadReference("bookref-quick"); },
+
 		/**
 		 * @param uid
 		 * @param [opts]
@@ -8700,12 +8877,12 @@ globalThis.Trie = class {
 	}
 };
 
-Array.prototype.last || Object.defineProperty(Array.prototype, "last", {
+Array.prototype.setLast || Object.defineProperty(Array.prototype, "setLast", {
 	enumerable: false,
 	writable: true,
-	value: function (arg) {
-		if (arg !== undefined) this[this.length - 1] = arg;
-		else return this[this.length - 1];
+	value: function (item) {
+		if (!this.length) return;
+		this[this.length - 1] = item;
 	},
 });
 
@@ -8758,12 +8935,6 @@ Array.prototype.segregate || Object.defineProperty(Array.prototype, "segregate",
 	value: function (fnIsValid) {
 		return this.reduce(([pass, fail], elem) => fnIsValid(elem) ? [[...pass, elem], fail] : [pass, [...fail, elem]], [[], []]);
 	},
-});
-
-Array.prototype.partition || Object.defineProperty(Array.prototype, "partition", {
-	enumerable: false,
-	writable: true,
-	value: Array.prototype.segregate,
 });
 
 Array.prototype.getNext || Object.defineProperty(Array.prototype, "getNext", {
@@ -9056,7 +9227,7 @@ class BookModeViewBase {
 	}
 
 	_getBtnWindowClose () {
-		return veT`<button class="ve-btn ve-btn-xs ve-btn-danger ve-br-0 ve-bt-0 ve-btl-0 ve-btr-0 ve-bbr-0 ve-bbl-0 ve-h-20p" title="Close"><span class="glyphicon glyphicon-remove"></span></button>`
+		return veT`<button class="ve-btn ve-btn-xs ve-btn-danger ve-b-0 ve-bc-0 ve-h-20p" title="Close"><span class="glyphicon glyphicon-remove"></span></button>`
 			.vee.onn("click", () => this.setStateClosed());
 	}
 
@@ -9083,7 +9254,7 @@ class BookModeViewBase {
 			StorageUtil.syncSetForPage(BookModeViewBase._BOOK_VIEW_COLUMNS_K, val);
 		};
 
-		const selColumns = veT`<select class="ve-form-control ve-input-sm">
+		const selColumns = veT`<select class="ve-form-control ve-input-xs">
 			<option value="2">Two (book style)</option>
 			<option value="1">One</option>
 			<option value="3">Three</option>
@@ -9096,7 +9267,7 @@ class BookModeViewBase {
 		onChangeSelColumns();
 
 		const wrpPrint = veT`<div class="ve-w-100 ve-flex">
-			<div class="ve-flex-vh-center"><div class="ve-mr-2 ve-no-wrap ve-help-subtle" title="Applied when printing the page.">Print columns:</div>${selColumns}</div>
+			<label class="ve-flex-vh-center"><span class="ve-mr-2 ve-no-wrap ve-help-subtle" title="Applied when printing the page.">Print Columns:</span>${selColumns}</label>
 		</div>`.vee.appendTo(wrp);
 
 		return {wrp, wrpPrint};
@@ -9255,6 +9426,8 @@ globalThis.ExcludeUtil = class {
 	static getList () {
 		return MiscUtil.copyFast(ExcludeUtil._excludes || []);
 	}
+
+	static isAnyExcludes () { return !!ExcludeUtil._excludes?.length; }
 
 	static async pSetList (toSet) {
 		ExcludeUtil._excludes = toSet;

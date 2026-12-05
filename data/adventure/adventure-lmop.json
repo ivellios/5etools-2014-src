@@ -136,7 +136,7 @@
 									"id": "005",
 									"page": 3,
 									"entries": [
-										"Whenever the text refers to a magic item, its name is presented in italic type. For a description of the item and its magical properties, see appendix A.",
+										"Whenever the text refers to a magic item, its name is presented in italic type. For a description of the item and its magical properties, see {@area appendix A|199|x}.",
 										"Similarly, whenever the adventure text presents a creature's name in bold type, that's a visual cue directing you to the creature's game statistics in appendix B."
 									]
 								},
@@ -341,7 +341,7 @@
 										"You've been on the Triboar Trail for about half a day. As you come around a bend, you spot two dead horses sprawled about fifty feet ahead of you, blocking the path. Each has several black-feathered {@item arrow|PHB|arrows} sticking out of it. The woods press close to the trail here, with a steep embankment and dense thickets on either side."
 									]
 								},
-								"If you are using the \"Meet Me in Phandalin\" adventure hook, then any character who approaches to make a closer investigation can identify the horses as belonging to {@creature Gundren Rockseeker|LMoP} and {@creature Sildar Hallwinter|LMoP}. They've been dead about a day, and it's clear that {@item arrow|PHB|arrows} killed the horses. When the characters inspect the scene closer, read the following:",
+								"If you are using the \"{@area Meet Me in Phandalin|00a|x}\" adventure hook, then any character who approaches to make a closer investigation can identify the horses as belonging to {@creature Gundren Rockseeker|LMoP} and {@creature Sildar Hallwinter|LMoP}. They've been dead about a day, and it's clear that {@item arrow|PHB|arrows} killed the horses. When the characters inspect the scene closer, read the following:",
 								{
 									"type": "insetReadaloud",
 									"id": "010",
@@ -363,7 +363,7 @@
 								},
 								"{@b Developments}",
 								"In the unlikely event that the goblins defeat the adventurers, they leave them {@condition unconscious}, loot them and the wagon, then head back to the Cragmaw hideout. The characters can continue on to Phandalin, buy new gear at Barthen's Provisions, return to the ambush site, and find the goblins' trail.",
-								"The characters might capture one or more goblins by knocking them {@condition unconscious} instead of killing them. A character can use any melee weapon to knock a goblin {@condition unconscious}, succeeding if the attack deals enough damage to drop the goblin to 0 hit points. Once it regains consciousness after a few minutes, a captured goblin can be convinced to share what it knows (see the \"What the Goblins Know\" sidebar on page 8). A goblin can also be persuaded to lead the party to the Cragmaw hideout while avoiding traps along the way (see the \"Goblin Trail\" section).",
+								"The characters might capture one or more goblins by knocking them {@condition unconscious} instead of killing them. A character can use any melee weapon to knock a goblin {@condition unconscious}, succeeding if the attack deals enough damage to drop the goblin to 0 hit points. Once it regains consciousness after a few minutes, a captured goblin can be convinced to share what it knows (see the \"{@area What the Goblins Know|1a2|x}\" sidebar on page 8). A goblin can also be persuaded to lead the party to the Cragmaw hideout while avoiding traps along the way (see the \"{@area Goblin Trail|011|x}\" section).",
 								"The characters might not find the goblin trail, or they could decide to continue to Phandalin. In that case, skip ahead to part 2, \"Phandalin.\" Elmar Barthen (the owner of Barthen's Provisions) seeks out the characters and informs them that {@creature Gundren Rockseeker|LMoP} never arrived. He recounts the goblin troubles and suggests that the characters return to the ambush site to investigate further (after they rest). Barthen also tells the party that Linene Graywind of the Lionshield Coster (see page 16) can provide more information on the goblin attacks.",
 								"{@b Rests}",
 								"The party might need to rest after the goblin ambush, depending on how the battle plays out. See the rulebook for more information on short rests and long rests.",
@@ -1123,7 +1123,7 @@
 											]
 										},
 										"Any character who can see the bridge in {@area 5|029} might also notice the goblin guarding the bridge. Doing so requires a Wisdom ({@skill Perception}) check contested by the goblin's Dexterity ({@skill Stealth}) check result.",
-										"The goblin notices the characters if they carry any light or don't use stealth as they approach the bridge. The goblin does not attack. Instead, it attempts to sneak away to the east to inform its companions in {@area 7|034} to release a flood (see the \"Flood!\" section of {@area 5|029}). The goblin moves undetected if its Dexterity ({@skill Stealth}) check exceeds the passive Wisdom ({@skill Perception}) score of any character who might notice its movements.",
+										"The goblin notices the characters if they carry any light or don't use stealth as they approach the bridge. The goblin does not attack. Instead, it attempts to sneak away to the east to inform its companions in {@area 7|034} to release a flood (see the \"{@area Flood!|02d|x}\" section of {@area 5|029}). The goblin moves undetected if its Dexterity ({@skill Stealth}) check exceeds the passive Wisdom ({@skill Perception}) score of any character who might notice its movements.",
 										{
 											"type": "entries",
 											"name": "Western Passage",
@@ -1159,7 +1159,7 @@
 											]
 										},
 										"One {@creature goblin} stands watch on the bridge. It is hiding, and characters can spot it by succeeding on a Wisdom ({@skill Perception}) check contested by the goblin's Dexterity ({@skill Stealth}) check. This guard is lazy and inattentive. If no characters are using light sources, each character can attempt a Dexterity ({@skill Stealth}) check against the goblin's passive Wisdom ({@skill Perception}) score to creep by without being noticed.",
-										"If the goblin spots the adventurers, it signals the goblins in {@area 7|034} to release a flood (see the \"Flood!\" section), then throws {@item javelin|PHB|javelins} down at the characters.",
+										"If the goblin spots the adventurers, it signals the goblins in {@area 7|034} to release a flood (see the \"{@area Flood!|02d|x}\" section), then throws {@item javelin|PHB|javelins} down at the characters.",
 										{
 											"type": "entries",
 											"name": "Bridge",
@@ -1223,7 +1223,7 @@
 													"items": [
 														"The three Rockseeker brothers ({@creature Gundren Rockseeker|LMoP|Gundren}, Tharden, and {@creature Nundro Rockseeker|LMoP|Nundro}) recently located an entrance to the long-lost Wave Echo Cave, site of the mines of the Phandelver's Pact. (Share the information in the first two paragraphs of the \"Background\" section to the players at this time.)",
 														"Klarg, the bugbear who leads this goblin band, had orders to waylay Gundren. Sildar heard from the goblins that the Black Spider sent word that the dwarf was to be brought to him. Sildar doesn't know who or what the Black Spider is.",
-														"Gundren had a map showing the secret location of Wave Echo Cave, but the goblins took it when they captured him. Sildar believes that Klarg sent the map and the dwarf to the chief of the Cragmaws at a place called Cragmaw Castle. Sildar doesn't know where that might be, but he suggests someone in Phandalin might know. (It doesn't occur to Sildar immediately, but a captured goblin might also be persuaded to divulge the castle's location. See the \"What the Goblins Know\" sidebar on page 8.)",
+														"Gundren had a map showing the secret location of Wave Echo Cave, but the goblins took it when they captured him. Sildar believes that Klarg sent the map and the dwarf to the chief of the Cragmaws at a place called Cragmaw Castle. Sildar doesn't know where that might be, but he suggests someone in Phandalin might know. (It doesn't occur to Sildar immediately, but a captured goblin might also be persuaded to divulge the castle's location. See the \"{@area What the Goblins Know|1a2|x}\" sidebar on page 8.)",
 														"Sildar's contact in Phandalin is a human wizard named Iarno Albrek. The wizard traveled to the town two months ago to establish order there. After the Lords' Alliance received no word from Iarno, Sildar decided to investigate."
 													]
 												},
@@ -1237,7 +1237,7 @@
 											"page": 11,
 											"entries": [
 												"If he is rescued and healed, {@creature Sildar Hallwinter|LMoP} remains with the party but is anxious to reach Phandalin as quickly as possible. He doesn't have any weapons or armor, but he can take a {@item shortsword|PHB} from a defeated goblin or use a weapon loaned to him by a character.",
-												"If Sildar joins the party, see the \"NPC Party Members\" sidebar for tips on how to run him."
+												"If Sildar joins the party, see the \"{@area NPC Party Members|1ce|x}\" sidebar for tips on how to run him."
 											]
 										},
 										{
@@ -1246,8 +1246,15 @@
 											"id": "033",
 											"page": 11,
 											"entries": [
-												"Yeemik carries a pouch containing three gold teeth (1 gp each) and 15 sp. Sildar's gear, along with {@creature Gundren Rockseeker|LMoP}, was taken to Cragmaw Castle.",
-												"{@b NPC Party Members}",
+												"Yeemik carries a pouch containing three gold teeth (1 gp each) and 15 sp. Sildar's gear, along with {@creature Gundren Rockseeker|LMoP}, was taken to Cragmaw Castle."
+											]
+										},
+										{
+											"type": "inset",
+											"name": "NPC Party Members",
+											"id": "1ce",
+											"page": 11,
+											"entries": [
 												"An NPC might join the party, if only for a short time. Here are some tips to help you run an NPC party member:",
 												{
 													"type": "list",
@@ -1362,7 +1369,7 @@
 									"page": 12,
 									"entries": [
 										"The next stage of the adventure takes place in Phandalin. The adventurers should have plenty of reasons to visit the town:",
-										"If the characters began with the \"Meet Me in Phandalin\" adventure hook, they can be paid by Barthen's Provisions for delivering the wagonload of supplies. If the characters rescued {@creature Sildar Hallwinter|LMoP} the wounded warrior would appreciate an escort to Phandalin (and will pay 50 gp for the service). Details contained within the characters' backgrounds might prompt them to seek out specific NPCs in the town.",
+										"If the characters began with the \"{@area Meet Me in Phandalin|00a|x}\" adventure hook, they can be paid by Barthen's Provisions for delivering the wagonload of supplies. If the characters rescued {@creature Sildar Hallwinter|LMoP} the wounded warrior would appreciate an escort to Phandalin (and will pay 50 gp for the service). Details contained within the characters' backgrounds might prompt them to seek out specific NPCs in the town.",
 										"It's also possible that players might decide to do something different, such as striking out in search of Cragmaw Castle (in part 3 of the adventure). If that's the case, skip ahead to that section."
 									]
 								},
@@ -1408,14 +1415,14 @@
 								"\"My friends,\" he says, \"let us secure lodgings. I'm told the local inn is very quaint.\""
 							]
 						},
-						"Sildar's plan is to get some rest at the Stonehill Inn, then search Phandalin for signs of the missing wizard, Iarno Albrek. When his investigation hits a dead end, he sets up a meeting with Townmaster Harbin Wester (see the \"Townmaster's Hall\" section).",
-						"During this part of the adventure, the characters can visit the various locations in Phandalin and talk to the NPCs there. (See the \"Town Description\" section for details.) The town is small enough that it takes only a few minutes to stroll from one end to the other. However, the characters arrive late in the day and can't get to more than one or two locations before it's time to seek lodgings for the night.",
+						"Sildar's plan is to get some rest at the Stonehill Inn, then search Phandalin for signs of the missing wizard, Iarno Albrek. When his investigation hits a dead end, he sets up a meeting with Townmaster Harbin Wester (see the \"{@area Townmaster's Hall|066|x}\" section).",
+						"During this part of the adventure, the characters can visit the various locations in Phandalin and talk to the NPCs there. (See the \"{@area Town Description|049|x}\" section for details.) The town is small enough that it takes only a few minutes to stroll from one end to the other. However, the characters arrive late in the day and can't get to more than one or two locations before it's time to seek lodgings for the night.",
 						"Some locales the characters should visit include the following:",
 						{
 							"type": "list",
 							"columns": 3,
 							"items": [
-								"{@b Barthen's Provisions.} If the characters have the wagonload of supplies from the \"Meet Me in Phandalin\" adventure hook, they are meant to deliver it to this shop.",
+								"{@b Barthen's Provisions.} If the characters have the wagonload of supplies from the \"{@area Meet Me in Phandalin|00a|x}\" adventure hook, they are meant to deliver it to this shop.",
 								"{@b Lionshield Coster.} If the characters retrieved the stolen goods from the Cragmaw hideout, they might want to return them to the rightful owner.",
 								"{@b Stonehill Inn.} If the characters have {@creature Sildar Hallwinter|LMoP} with them, the knight suggests heading for this inn to find lodgings. If the characters are otherwise looking for a place to eat and sleep, they discover that the Stonehill appears to be the best available option."
 							]
@@ -1478,7 +1485,7 @@
 										],
 										[
 											"Elmar Barthen",
-											"Owns a trading post - owes money to the party if you are using the \"Meet Me in Phandalin\" adventure hook."
+											"Owns a trading post - owes money to the party if you are using the \"{@area Meet Me in Phandalin|00a|x}\" adventure hook."
 										],
 										[
 											"Daran Edermath",
@@ -1988,7 +1995,7 @@
 									"id": "054",
 									"page": 16,
 									"entries": [
-										"If the characters began play with the \"Meet Me in Phandalin\" adventure hook, their orders are to deliver the wagon of supplies to Barthen's. Barthen pays the agreed amount (10 gp to each character) and takes possession of the wagon and its supplies. If the characters tell him of {@creature Gundren Rockseeker|LMoP}'s capture, Barthen is saddened by the news and encourages the party to find and rescue the dwarf. He considers Gundren a friend and was excited by talk of discovering the lost mine of the Phandelver's Pact in the nearby hills. If the party hasn't already learned details of the mine from {@creature Sildar Hallwinter|LMoP}, a character who succeeds on a {@dc 15} Intelligence ({@skill History}) check can relate the information from the first two paragraphs of the \"Background\" section at the start of the adventure."
+										"If the characters began play with the \"{@area Meet Me in Phandalin|00a|x}\" adventure hook, their orders are to deliver the wagon of supplies to Barthen's. Barthen pays the agreed amount (10 gp to each character) and takes possession of the wagon and its supplies. If the characters tell him of {@creature Gundren Rockseeker|LMoP}'s capture, Barthen is saddened by the news and encourages the party to find and rescue the dwarf. He considers Gundren a friend and was excited by talk of discovering the lost mine of the Phandelver's Pact in the nearby hills. If the party hasn't already learned details of the mine from {@creature Sildar Hallwinter|LMoP}, a character who succeeds on a {@dc 15} Intelligence ({@skill History}) check can relate the information from the first two paragraphs of the \"Background\" section at the start of the adventure."
 									]
 								},
 								"Barthen also mentions that two more Rockseeker brothers, Nundro and Tharden, are camped somewhere outside town. Barthen hasn't seen them in a tenday and expects the brothers to return \"any day now\" to resupply. What Barthen doesn't know is that Tharden is dead and Nundro is a prisoner in the mine. See part 4, the \"Wave Echo Cave\" section, for more information.",
@@ -2011,14 +2018,14 @@
 							"entries": [
 								"Daran Edermath is a retired adventurer who lives in a tidy little cottage beside an apple orchard. A fit, silver-haired half-elf well over a hundred years old, Daran is a fighter who served as a marshal and herald for many years in the lands of the Dragon Coast, far to the southeast. Upon retiring, he returned to the Neverwinter region, his original home.",
 								"Daran is a member of the Order of the Gauntlet, a devout and vigilant group that seeks to protect others from the depredations of evildoers. The order is always vigilant, ready to smite evil, enforce justice, and enact retribution against any who try to subjugate or harm others. Though he is no longer active in the order, he keeps an eye on happenings around Phandalin. He is happy to trade news with fellow adventurers, especially those who appear to hold to these virtues.",
-								"Daran is concerned about the Redbrands, and he would like to see a group of adventurers teach the ruffians a lesson. He tells the characters that it's time someone took a stand against the Redbrands' leader, Glasstaff. Daran knows the Redbrands hang around the Sleeping Giant tap house, but he can also tell the characters that the main Redbrand safe house lies under Tresendar Manor, the ruin at the east edge of town. (See the \"Tresendar Manor\" section for more information.)",
+								"Daran is concerned about the Redbrands, and he would like to see a group of adventurers teach the ruffians a lesson. He tells the characters that it's time someone took a stand against the Redbrands' leader, Glasstaff. Daran knows the Redbrands hang around the Sleeping Giant tap house, but he can also tell the characters that the main Redbrand safe house lies under Tresendar Manor, the ruin at the east edge of town. (See the \"{@area Tresendar Manor|06c|x}\" section for more information.)",
 								{
 									"type": "entries",
 									"name": "Quest: Old Owl Trouble",
 									"id": "057",
 									"page": 16,
 									"entries": [
-										"Daran has heard stories from prospectors in the hills northeast of Phandalin that someone is digging around in the ruins known as Old Owl Well. More disturbingly, several prospectors have reported being chased from the area by undead. He asks the characters to visit the ruins, a couple days' march northeast of Phandalin, and find out who's there and what they're up to. Daran knows that the ruins are an old watchtower of an ancient magical empire known as Netheril, and he worries that dangerous magic might be dormant there. If the party pursues this quest, see \"Old Owl Well\" (page 29)."
+										"Daran has heard stories from prospectors in the hills northeast of Phandalin that someone is digging around in the ruins known as Old Owl Well. More disturbingly, several prospectors have reported being chased from the area by undead. He asks the characters to visit the ruins, a couple days' march northeast of Phandalin, and find out who's there and what they're up to. Daran knows that the ruins are an old watchtower of an ancient magical empire known as Netheril, and he worries that dangerous magic might be dormant there. If the party pursues this quest, see \"{@area Old Owl Well|0c9|x}\" (page 29)."
 									]
 								},
 								{
@@ -2110,7 +2117,7 @@
 									"id": "061",
 									"page": 18,
 									"entries": [
-										"Qelline is a longtime friend of a druid named Reidoth. If she figures out that the characters are looking for specific sites in the area, such as Cragmaw Castle or Wave Echo Cave, she suggests that they visit Reidoth and ask for his help, \"since there's not an inch of the land he doesn't know.\" She tells the characters that Reidoth recently set out for the ruins of a town called Thundertree, just west of the Neverwinter Wood. The ruins are about fifty miles northwest of Phandalin, and she provides directions so the characters can easily find the place. If the party pursues this quest, see \"Ruins of Thundertree\" (page 30)."
+										"Qelline is a longtime friend of a druid named Reidoth. If she figures out that the characters are looking for specific sites in the area, such as Cragmaw Castle or Wave Echo Cave, she suggests that they visit Reidoth and ask for his help, \"since there's not an inch of the land he doesn't know.\" She tells the characters that Reidoth recently set out for the ruins of a town called Thundertree, just west of the Neverwinter Wood. The ruins are about fifty miles northwest of Phandalin, and she provides directions so the characters can easily find the place. If the party pursues this quest, see \"{@area Ruins of Thundertree|0ce|x}\" (page 30)."
 									]
 								}
 							]
@@ -2130,7 +2137,7 @@
 									"page": 18,
 									"entries": [
 										"Recently, Garaele's superiors asked her to undertake a delicate mission. They wanted her to persuade a banshee named Agatha to answer a question about a spellbook. Garaele sought out Agatha in her lair, but the creature did not appear for her.",
-										"Garaele desires an intermediary to bring Agatha a suitable gift, a jeweled silver comb, and persuade the creature to tell what she knows about the location of a spellbook belonging to a legendary mage named Bowgentle. Sister Garaele believes that a character who flatters Agatha's vanity might be able to trade the comb for an answer. She offers the quest to the characters and offers them three {@item potion of healing||potions of healing} as payment for their efforts. If the party pursues this quest, see \"Conyberry and Agatha's Lair\" (page 28)."
+										"Garaele desires an intermediary to bring Agatha a suitable gift, a jeweled silver comb, and persuade the creature to tell what she knows about the location of a spellbook belonging to a legendary mage named Bowgentle. Sister Garaele believes that a character who flatters Agatha's vanity might be able to trade the comb for an answer. She offers the quest to the characters and offers them three {@item potion of healing||potions of healing} as payment for their efforts. If the party pursues this quest, see \"{@area Conyberry and Agatha's Lair|0c1|x}\" (page 28)."
 									]
 								},
 								{
@@ -2174,7 +2181,7 @@
 									"id": "068",
 									"page": 18,
 									"entries": [
-										"Harbin is looking for someone to head east on the Triboar Trail, where travelers have reported trouble with a band of orcs near Wyvern Tor. He offers 100 gp to any group that can take care of the problem. If the party pursues this quest, see \"Wyvern Tor\" (page 35)."
+										"Harbin is looking for someone to head east on the Triboar Trail, where travelers have reported trouble with a band of orcs near Wyvern Tor. He offers 100 gp to any group that can take care of the problem. If the party pursues this quest, see \"{@area Wyvern Tor|106|x}\" (page 35)."
 									]
 								},
 								{
@@ -2184,7 +2191,7 @@
 									"page": 18,
 									"entries": [
 										"After resting at the Stonehill Inn, {@creature Sildar Hallwinter|LMoP} establishes himself at the townmaster's hall. As an agent of the Lords' Alliance, his goal is to bring law and order to Phandalin. As such, he wants to find the lost mine of Wave Echo Cave and help the Rockseeker brothers put it back into production, believing that bringing prosperity to the region will help civilize the town.",
-										"Sildar also encourages the characters to keep up the pressure on the Cragmaw goblins. He offers the party a 500 gp reward if they can locate Cragmaw Castle and defeat or drive off the tribe's chieftain. Sildar suggests the party might find the castle by searching the lands around the Triboar Trail for more raiding parties (see \"Wilderness Encounters\" in the \"Triboar Trail\" section of part 3)."
+										"Sildar also encourages the characters to keep up the pressure on the Cragmaw goblins. He offers the party a 500 gp reward if they can locate Cragmaw Castle and defeat or drive off the tribe's chieftain. Sildar suggests the party might find the castle by searching the lands around the Triboar Trail for more raiding parties (see \"{@area Wilderness Encounters|0ba|x}\" in the \"Triboar Trail\" section of part 3)."
 									]
 								},
 								{
@@ -2804,7 +2811,7 @@
 									"id": "07e",
 									"page": 20,
 									"entries": [
-										"A secret door is located in the southwest corner of the room. See the \"General Features\" section for more information on secret doors."
+										"A secret door is located in the southwest corner of the room. See the \"{@area General Features|076|x}\" section for more information on secret doors."
 									]
 								},
 								{
@@ -2950,7 +2957,7 @@
 										"A heap of discarded clothing is piled carelessly against the far wall."
 									]
 								},
-								"Two {@creature Redbrand ruffian|LMoP|Redbrand Ruffians} in scarlet cloaks stand guard here, though they spend most of their time taunting the hapless prisoners (see the \"Captives\" section). If they hear fighting in {@area 5|08d}, they take up position against the wall near the door, then try to surprise intruders. The captives are too intimidated to shout warnings or call for help.",
+								"Two {@creature Redbrand ruffian|LMoP|Redbrand Ruffians} in scarlet cloaks stand guard here, though they spend most of their time taunting the hapless prisoners (see the \"{@area Captives|090|x}\" section). If they hear fighting in {@area 5|08d}, they take up position against the wall near the door, then try to surprise intruders. The captives are too intimidated to shout warnings or call for help.",
 								"The heap of clothing belongs to the various captives who have been housed here over the last two months\u2014at least a dozen people to judge by the size of the pile.",
 								{
 									"type": "entries",
@@ -2997,7 +3004,7 @@
 							"id": "093",
 							"page": 22,
 							"entries": [
-								"The door to this room is locked from the outside. Across from the locked door is a secret door that leads to {@area 7|095}. For more information on locked doors and secret doors, see the \"General Features\" section (page 20).",
+								"The door to this room is locked from the outside. Across from the locked door is a secret door that leads to {@area 7|095}. For more information on locked doors and secret doors, see the \"{@area General Features|076|x}\" section (page 20).",
 								{
 									"type": "insetReadaloud",
 									"id": "094",
@@ -3024,7 +3031,7 @@
 										"The cavern continues for some distance to the south. You can make out several passages that open up off the larger cavern, and what looks like a deep pit or crevasse in the floor."
 									]
 								},
-								"This room contains two secret doors, one leading to {@area 6|093} and the other to {@area 12|0ad}. See the \"General Features\" section (link below) for more information on secret doors.",
+								"This room contains two secret doors, one leading to {@area 6|093} and the other to {@area 12|0ad}. See the \"{@area General Features|076|x}\" section (link below) for more information on secret doors.",
 								{
 									"type": "entries",
 									"name": "Treasure",
@@ -3122,7 +3129,7 @@
 										"If he regains consciousness during combat, Droop hides and avoids the fight. He is such a coward that if he is ordered to fight, he does so with disadvantage (as explained in the rulebook).",
 										"Droop knows the general layout of the Redbrand hideout, as well as the location of its secret doors and traps. He doesn't think to offer up the information, but if prompted, he reveals as much as he can remember in an attempt to be useful to the party. Some of the details might be confusing or mixed up. He is a goblin, after all.",
 										"If the bugbears are dispatched, Droop tries to ingratiate himself with the party. He doesn't remember the route to Cragmaw Castle, but he knows it's up north, in the forest. He also knows that Cragmaw goblins patrol around Phandalin, and he suggests the characters might be able to capture a patrol to learn more about the castle.",
-										"Characters might be inclined to keep Droop around for a while. See the \"NPC Party Members\" sidebar (page 11) for advice on how to run Droop as a member of the party."
+										"Characters might be inclined to keep Droop around for a while. See the \"{@area NPC Party Members|1ce|x}\" sidebar (page 11) for advice on how to run Droop as a member of the party."
 									]
 								},
 								{
@@ -3261,7 +3268,7 @@
 										"Sitting at the desk is a short, dark-bearded human male in robes, studying a tome. He wears a princely mantle of ermine. A beautiful glass staff leans against his chair, within easy reach."
 									]
 								},
-								"If the rat in {@area 11|0a8} warns him that trouble is approaching, Iarno the {@creature evil mage|LMoP} grabs his {@item staff of defense|LMoP} and the scrolls in his chest (see the \"Treasure\" section), and flees through the secret door in the northeast corner of the room. In his haste, Iarno leaves behind a letter from the Black Spider (see the \"Developments\" section) and neglects to make sure the secret door is closed all the way. Characters gain advantage on ability checks made to find the slightly ajar secret door (see \"Advantage and Disadvantage\" in the rulebook). For more information on secret doors, see the \"General Features\" section (page 20).",
+								"If the rat in {@area 11|0a8} warns him that trouble is approaching, Iarno the {@creature evil mage|LMoP} grabs his {@item staff of defense|LMoP} and the scrolls in his chest (see the \"Treasure\" section), and flees through the secret door in the northeast corner of the room. In his haste, Iarno leaves behind a letter from the Black Spider (see the \"Developments\" section) and neglects to make sure the secret door is closed all the way. Characters gain advantage on ability checks made to find the slightly ajar secret door (see \"Advantage and Disadvantage\" in the rulebook). For more information on secret doors, see the \"{@area General Features|076|x}\" section (page 20).",
 								"If he manages to escape, Iarno flees to {@area 1|07b} (through areas {@area 7|095|x} and {@area 8|098|x}) and grabs the satchel hidden in the cistern there. If the nothic is still alive in {@area 8|098}, Iarno instructs it to waylay any pursuers. If the characters catch up to him, Iarno quaffs the {@item potion of invisibility} in the satchel and flees the hideout. At your discretion, he could reappear later in the adventure.",
 								{
 									"type": "entries",
@@ -4267,7 +4274,7 @@
 										"A weathered signboard by the door of this large building shows the faded image of a workhorse holding a flagon of ale. The building is sagging and dilapidated, but it is more intact than the ruins across the road."
 									]
 								},
-								"Four {@creature ash zombie|LMoP|ash zombies} (see the \"Ash Zombies\" sidebar) lurk in the shadows in this building, slumped against the walls or under the bar. When living creatures enter, the zombies groan and stir, slowly climbing to their feet (spending half their speed to do so\u2014see the \"Being Prone\" section in the rulebook). They pursue any characters they see, attacking until destroyed.",
+								"Four {@creature ash zombie|LMoP|ash zombies} (see the \"{@area Ash Zombies|0dd|x}\" sidebar) lurk in the shadows in this building, slumped against the walls or under the bar. When living creatures enter, the zombies groan and stir, slowly climbing to their feet (spending half their speed to do so\u2014see the \"Being Prone\" section in the rulebook). They pursue any characters they see, attacking until destroyed.",
 								"The eastern half of the building is the old common room, while the western portion held the kitchens and the brewer's vats. Huge wooden tuns stand to the west, and a faint smell of yeast still permeates the air. The ale is long gone.",
 								{
 									"type": "entries",
@@ -4478,7 +4485,7 @@
 										"A wide chimney and rotted piles of firewood jumbled outside the walls of this sagging building suggest that it was a smithy in its day."
 									]
 								},
-								"Two {@creature ash zombie|LMoP|ash zombies} (see the \"Ash Zombies\" sidebar) are slumped on the floor. When the characters enter, the monsters climb to their feet (spending half their speed to do so\u2014see the \"Being Prone\" section in chapter 2 of the rulebook). Then they attack. When the zombies have caught sight of the characters, they pursue them no matter where they go.",
+								"Two {@creature ash zombie|LMoP|ash zombies} (see the \"{@area Ash Zombies|0dd|x}\" sidebar) are slumped on the floor. When the characters enter, the monsters climb to their feet (spending half their speed to do so\u2014see the \"Being Prone\" section in chapter 2 of the rulebook). Then they attack. When the zombies have caught sight of the characters, they pursue them no matter where they go.",
 								"A variety of old tools\u2014tongs, bellows, hammers, and a pair of iron anvils\u2014are scattered around the interior of this building.",
 								{
 									"type": "entries",
@@ -4557,7 +4564,7 @@
 										"The barracks appears to have weathered the years better than most buildings in town. Its rooftop features a simple battlement, and arrow-slit windows confirm that it was built to serve as a small keep in times of emergency."
 									]
 								},
-								"Five {@creature ash zombie|LMoP|ash zombies} (see the \"Ash Zombies\" sidebar) lurk within this building. Former members of the garrison, they still wear the remnants of rusted mail and soldiers' surcoats. These scraps of armor do not improve their Armor Class, however. The zombies animate and attack if any living creature disturbs their rest.",
+								"Five {@creature ash zombie|LMoP|ash zombies} (see the \"{@area Ash Zombies|0dd|x}\" sidebar) lurk within this building. Former members of the garrison, they still wear the remnants of rusted mail and soldiers' surcoats. These scraps of armor do not improve their Armor Class, however. The zombies animate and attack if any living creature disturbs their rest.",
 								"The interior of the building still contains furnishings, and the main room has a ladder leading through a trapdoor to the roof. The chamber to the north contains two double bunks, while the chamber to the south has three double bunks, providing quarters for ten soldiers altogether. To the northwest of the main area of the barracks was a kitchen and pantry, now containing piles of well-rotted sacks and barrels that once held salted meat. All the foodstuffs have long since been devoured by vermin.",
 								{
 									"type": "entries",
@@ -7626,7 +7633,7 @@
 									]
 								},
 								"{@creature Nezznar the Black Spider|LMoP} is joined by four {@creature giant spider||giant spiders} that defend their master to the death. If they are expecting trouble, the spiders hide behind pillars, and Nezznar casts {@spell invisibility} on himself and stands near the table. Make a Dexterity ({@skill Stealth}) check for the spiders. When intruders appear, the spiders try to entangle them in webs before closing to melee range. Nezznar joins the fray on the round after the spiders attack.",
-								"If the {@creature doppelganger} from {@area 18|186} retreated to this area, it assumes the guise of {@creature Nundro Rockseeker|LMoP} so that Nezznar can use the \"dwarf\" as leverage to force the party's surrender (although the drow won't actually harm the doppelganger). See the \"Roleplaying Nezznar\" section for more information on the drow villain.",
+								"If the {@creature doppelganger} from {@area 18|186} retreated to this area, it assumes the guise of {@creature Nundro Rockseeker|LMoP} so that Nezznar can use the \"dwarf\" as leverage to force the party's surrender (although the drow won't actually harm the doppelganger). See the \"{@area Roleplaying Nezznar|190|x}\" section for more information on the drow villain.",
 								{
 									"type": "entries",
 									"name": "Statue",
@@ -7709,7 +7716,7 @@
 									"id": "196",
 									"page": 50,
 									"entries": [
-										"Nundro is grateful if the adventurers rescue him, and he offers to tag along for the duration of their stay in Wave Echo Cave. Nundro doesn't know any more about the layout than the characters, so he hasn't much to offer in the way of useful information. See the \"NPC Party Members\" sidebar (page 11) for tips on running Nundro.",
+										"Nundro is grateful if the adventurers rescue him, and he offers to tag along for the duration of their stay in Wave Echo Cave. Nundro doesn't know any more about the layout than the characters, so he hasn't much to offer in the way of useful information. See the \"{@area NPC Party Members|1ce|x}\" sidebar (page 11) for tips on running Nundro.",
 										"If the characters deal with Nezznar and his minions, this area serves as a safe and comfortable place to rest before continuing their explorations of the mine."
 									]
 								},

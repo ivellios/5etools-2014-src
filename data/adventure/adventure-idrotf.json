@@ -822,7 +822,7 @@
 												],
 												[
 													"{@background Outlander}",
-													"You're a child of the icy wilderness, born and raised in one of the Reghed tribes. Imagine, after following herds of migrating {@creature reindeer|IDRotF} your whole life, getting a taste of what life in Ten-Towns has to offer."
+													"You're a child of the icy wilderness, born and raised in one of the Reghed tribes. Imagine, after following herds of migrating reindeer your whole life, getting a taste of what life in Ten-Towns has to offer."
 												],
 												[
 													"{@background Sage}",
@@ -1169,7 +1169,7 @@
 									"type": "list",
 									"items": [
 										"Before starting the adventure, read the rest of this section and the \"{@area Ten-Towns Overview|047|x}\" that follows it. A description of each town appears later in this chapter, but you don't need to commit all ten settlements to memory before running this part of the adventure.",
-										"Determine the town in which the adventure begins (see \"Starting Town\" below) and read the description of that town.",
+										"Determine the town in which the adventure begins (see \"{@area Starting Town|042|x}\" below) and read the description of that town.",
 										"Once the players have their characters, backgrounds, and secrets sorted out, kick off the adventure by reading the boxed text in the \"{@area Cold Open|059|x}\" section.",
 										"Give the players a starting quest (either \"{@area Cold-Hearted Killer|05f|x}\" or \"{@area Nature Spirits|068|x}\"), or use the quest that's tied to the adventure's starting town (as shown in the Starting Town table).",
 										"Whenever the characters arrive at another town for the first time, review the nutshell description of that town and give the characters the quest tied to that settlement (as shown in the Starting Town table)."
@@ -1337,7 +1337,7 @@
 												"They advance to 3rd level after completing three quests in this chapter and advance to 4th level after completing five quests in this chapter."
 											]
 										},
-										"Once the characters reach 4th level, they no long gain levels by completing the quests in this chapter. Even so, completing more than the required number of quests can improve their standing in Ten-Towns (see \"Reputation in Ten-Towns\" below), and they still collect the other rewards for completing those quests.",
+										"Once the characters reach 4th level, they no longer gain levels by completing the quests in this chapter. Even so, completing more than the required number of quests can improve their standing in Ten-Towns (see \"{@area Reputation in Ten-Towns|046|x}\" below), and they still collect the other rewards for completing those quests.",
 										{
 											"type": "entries",
 											"name": "Reputation in Ten-Towns",
@@ -1577,7 +1577,7 @@
 									"id": "057",
 									"page": 21,
 									"entries": [
-										"The desperate people of Ten-Towns, hoping to appease Auril so that summer can return to Icewind Dale, make sacrifices to the Frostmaiden on nights of the new moon. This is a new practice that started a little over a year ago, when it became clear that Auril was angry and summer would not be returning anytime soon. The town speakers (see the \"Council of Speakers\" sidebar) have unanimously agreed to honor these practices, which they consider necessary evils, but would end them in a heartbeat if Auril were to be appeased or dealt with in some other way.",
+										"The desperate people of Ten-Towns, hoping to appease Auril so that summer can return to Icewind Dale, make sacrifices to the Frostmaiden on nights of the new moon. This is a new practice that started a little over a year ago, when it became clear that Auril was angry and summer would not be returning anytime soon. The town speakers (see the \"{@area Council of Speakers|058|x}\" sidebar) have unanimously agreed to honor these practices, which they consider necessary evils, but would end them in a heartbeat if Auril were to be appeased or dealt with in some other way.",
 										"The nature of the sacrifices varies from town to town, but usually takes one of three forms:",
 										{
 											"type": "list",
@@ -2237,8 +2237,8 @@
 									"id": "085",
 									"page": 29,
 									"entries": [
-										"The characters have the use of Grynsk's two rowboats (see the \"Rowboat Statistics\" sidebar). The damaged one has 36 hit points instead of 50. Three sets of {@item fishing tackle|PHB} are stashed in the center of each boat.",
-										"The lake is covered in ice floes, which make travel dangerous. As the characters row out from Bremen, their boats must steer around {@dice 1d4 + 1} ice floes. Any character who tries to steer a boat around an ice floe must succeed on a {@dc 14} Wisdom check, adding their proficiency bonus to the roll if they're proficient with water vehicles. On a failed check, the boat hits the ice floe and takes {@dice 1d6} bludgeoning damage.",
+										"The characters have the use of Grynsk's two rowboats (see the \"{@area Rowboat Statistics|086|x}\" sidebar). The damaged one has 36 hit points instead of 50. Three sets of {@item fishing tackle|PHB} are stashed in the center of each boat.",
+										"The lake is covered in ice floes, which make travel dangerous. As the characters row out from Bremen, their boats must steer around {@dice 1d4 + 1} ice floes. Any character who tries to steer a boat around an ice floe must succeed on a {@dc 14} Wisdom check, adding their proficiency bonus to the roll if they're proficient with water vehicles. On a failed check, the boat hits the ice floe and takes {@damage 1d6} bludgeoning damage.",
 										{
 											"type": "inset",
 											"name": "Rowboat Statistics",
@@ -2360,11 +2360,11 @@
 												],
 												[
 													"2",
-													"The plesiosaurus rams a boat from beneath. (If the characters have more than one boat, randomly determine which one the monster rams.) The boat takes {@dice 3d6 + 4} bludgeoning damage, and any character standing in the boat must succeed on a {@dc 12} Dexterity saving throw or fall {@condition prone}. A character who fails this check by 5 or more is knocked overboard and falls into the frigid water."
+													"The plesiosaurus rams a boat from beneath. (If the characters have more than one boat, randomly determine which one the monster rams.) The boat takes {@damage 3d6 + 4} bludgeoning damage, and any character standing in the boat must succeed on a {@dc 12} Dexterity saving throw or fall {@condition prone}. A character who fails this check by 5 or more is knocked overboard and falls into the frigid water."
 												],
 												[
 													"3",
-													"The plesiosaurus surfaces 10 feet away from a boat and takes a bite out of it, using its 10-foot reach. (If the characters have multiple boats, randomly determine which boat the monster bites.) The boat takes {@dice 3d6 + 4} piercing damage."
+													"The plesiosaurus surfaces 10 feet away from a boat and takes a bite out of it, using its 10-foot reach. (If the characters have multiple boats, randomly determine which boat the monster bites.) The boat takes {@damage 3d6 + 4} piercing damage."
 												],
 												[
 													"4",
@@ -2841,7 +2841,7 @@
 											]
 										},
 										"The three dwarves work in a mine located in the valley at the base of Kelvin's Cairn. This mine is owned and operated by Clan Battlehammer, and it provides most of the iron for the smithies in Ten-Towns.",
-										"The dwarves wear {@item Clothing, cold weather|IDRotF|cold weather clothing}. Only their eyes are visible. Treat them as {@creature Commoner||commoners} who speak Common and Dwarvish; being dwarves, they have {@sense darkvision} out to a range of 60 feet and resistance to poison damage. They carry ice picks ({@dice 1d4} piercing damage) instead of clubs. Each dwarf is briefly described below:",
+										"The dwarves wear {@item Clothing, cold weather|IDRotF|cold weather clothing}. Only their eyes are visible. Treat them as {@creature Commoner||commoners} who speak Common and Dwarvish; being dwarves, they have {@sense darkvision} out to a range of 60 feet and resistance to poison damage. They carry ice picks ({@damage 1d4} piercing damage) instead of clubs. Each dwarf is briefly described below:",
 										{
 											"type": "list",
 											"items": [
@@ -3333,7 +3333,7 @@
 									"page": 38,
 									"entries": [
 										"The Knights of the Black Sword are a secret society of cultists devoted to Levistus, the archdevil who rules Stygia, the sixth layer of the Nine Hells, from the confines of an ice prison from which he cannot escape.",
-										"Most of the cultists are Icewind Dale natives who would have perished in the wilderness had Levistus not intervened on their behalf. The cultists' stories are all the same: the archdevil reached out to them in their minds as they were freezing to death, offering a second chance at life in exchange for their absolute devotion. After they agreed to follow Levistus, a pale glow caught their eye in the snow nearby, leading to the discovery of a sword-shaped amulet of chardalyn. Each of these amulets has an inner radiance that provides warmth and aid, protecting its wearer against the cold while guiding them safely back to civilization. Once its wearer reaches Ten-Towns, the talisman loses its inner radiance, yet the cultists keep their amulets as signs of their devotion to the archduke of Stygia (see the \"Chardalyn Amulets\" sidebar).",
+										"Most of the cultists are Icewind Dale natives who would have perished in the wilderness had Levistus not intervened on their behalf. The cultists' stories are all the same: the archdevil reached out to them in their minds as they were freezing to death, offering a second chance at life in exchange for their absolute devotion. After they agreed to follow Levistus, a pale glow caught their eye in the snow nearby, leading to the discovery of a sword-shaped amulet of chardalyn. Each of these amulets has an inner radiance that provides warmth and aid, protecting its wearer against the cold while guiding them safely back to civilization. Once its wearer reaches Ten-Towns, the talisman loses its inner radiance, yet the cultists keep their amulets as signs of their devotion to the archduke of Stygia (see the \"{@area Chardalyn Amulets|0c2|x}\" sidebar).",
 										"The Knights of the Black Sword have members scattered throughout Ten-Towns. They welcome new members and answer to Levistus, who speaks to them infrequently using a powerful form of cross-planar telepathy. Levistus has recently called upon them to help another of their master's disciples\u2014an albino tiefling wizard named {@creature Avarice|IDRotF}\u2014achieve her goals. Even though they find her demanding and difficult to live with, they dare not defy her.",
 										"Levistus has warned the Knights of the Black Sword that duergar are plotting the destruction of Ten-Towns. He believes the duergar are acting on behalf of Asmodeus, the Lord of the Hells and his infernal jailer, but has not shared this information with the cult. The cult's oldest living member, Hethyl (a peg-legged shield dwarf who has lost her right foot to frostbite), hates duergar as most dwarves do. She has convinced the other cult members to forge alliances with anyone willing to oppose the duergar, including stray bands of adventurers.",
 										"The Caer serves as the cult's headquarters. The cult's presence is the worst-kept secret in Caer-Dineval, though few locals ever speak of it.",
@@ -5544,7 +5544,7 @@
 											"id": "0d9",
 											"page": 42,
 											"entries": [
-												"This room is for servants to rest, bathe, and clean their uniforms, and the furnishings reflect as much. After taking over the castle, the cultists imprisoned most of the speaker's servants (in {@area area C24|0f6|x}) because they couldn't be trusted, retaining only the cook (see area C11). Mere, the cult's tiefling servant (see {@area area C7|0d3|x}), sleeps here as well.",
+												"This room is for servants to rest, bathe, and clean their uniforms, and the furnishings reflect as much. After taking over the castle, the cultists imprisoned most of the speaker's servants (in {@area area C24|0f6|x}) because they couldn't be trusted, retaining only the cook (see {@area area C11|0db|x}). Mere, the cult's tiefling servant (see {@area area C7|0d3|x}), sleeps here as well.",
 												{
 													"type": "entries",
 													"name": "Supplies",
@@ -5681,7 +5681,7 @@
 														"A wooden ladder clings to the west wall, held in place with iron brackets. The ladder descends twelve feet to a hall made of mortared stone lit and heated by four sputtering torches. Extending from the east end of the hall is a water-filled cistern. A small {@item rowboat|DMG} is tied off near the water's edge."
 													]
 												},
-												"A 5-foot-wide, 8-foot-high passage in the north wall leads to area C17. For more information about the cistern and the {@item rowboat|DMG}, see area C18."
+												"A 5-foot-wide, 8-foot-high passage in the north wall leads to area C17. For more information about the cistern and the {@item rowboat|DMG}, see {@area area C18|0e9|x}."
 											]
 										},
 										{
@@ -6129,7 +6129,7 @@
 									"entries": [
 										"{@i Tavern}",
 										"This tavern owes its popularity to the free half-pints of ale that the proprietor, Eglendar \"Glen\" Korr (neutral good half-elf {@creature commoner}), keeps on the table by the front door. He presses one into the hand of every person who stops by (the hook), which compels most of them to stay to order seconds and thirds (the line). The \"sinker\" part of the tavern's name refers both to the last drink call of the night and\u2014when locals challenge visitors to a drinking contest\u2014to the last drink that sends a losing contestant under the table.",
-										"Glen gets his ale from the dwarves who live in the valley at the foot of Kelvin's Cairn, and he pays Jarthra the dwarf (see \"Frozenfar Expeditions\" below) to fetch it for him."
+										"Glen gets his ale from the dwarves who live in the valley at the foot of Kelvin's Cairn, and he pays Jarthra the dwarf (see \"{@area Frozenfar Expeditions|105|x}\" below) to fetch it for him."
 									]
 								},
 								{
@@ -6279,7 +6279,7 @@
 											]
 										},
 										"Two duergar watch for approaching intruders. One is stationed in the bunker ({@area area O1|114|x}), the other in the overlook ({@area area O3|11a|x}). These duergar are tired and bored, but they notice characters who are so incautious as to carry light sources or otherwise announce their presence.",
-										"If the overlook duergar sees what she perceives to be a threat, she sounds the alarm as she runs down to the main entrance ({@area area O2|117|x}) to pull up the drawbridge, taking 2 rounds to do so. The duergar in the bunker is armed with a {@item Heavy Crossbow|PHB|heavy crossbow} ({@dice 1d10} piercing damage) and takes pot shots at visible threats.",
+										"If the overlook duergar sees what she perceives to be a threat, she sounds the alarm as she runs down to the main entrance ({@area area O2|117|x}) to pull up the drawbridge, taking 2 rounds to do so. The duergar in the bunker is armed with a {@item Heavy Crossbow|PHB|heavy crossbow} ({@damage 1d10} piercing damage) and takes pot shots at visible threats.",
 										"Characters who succeed on a {@dc 10} Dexterity ({@skill Stealth}) check can approach the stronghold undetected by hugging the north cliff and moving behind the bunker and below the openings of the overlook. Once they reach the mouth of the frozen river, they can crawl through the culvert (which leads under area O2) or quietly approach the main entrance without being detected.",
 										{
 											"type": "inset",
@@ -6864,14 +6864,14 @@
 														"A long room, divided in the middle by two open doorways, stands empty. In the far southwest corner, an iron lever sticks out of the wall."
 													]
 												},
-												"Nildar (see area O6) investigates any loud noises in this area. Once summoned, he stands next to the lever and waits for one or more intruders to move into the chokepoint, whereupon he moves the lever to trigger a trap.",
+												"Nildar (see {@area area O6|123|x}) investigates any loud noises in this area. Once summoned, he stands next to the lever and waits for one or more intruders to move into the chokepoint, whereupon he moves the lever to trigger a trap.",
 												{
 													"type": "entries",
 													"name": "Trap",
 													"id": "122",
 													"page": 50,
 													"entries": [
-														"When the lever is pulled, iron spikes spring out from the floor and ceiling to form barriers across each doorway. A creature in either opening must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@dice 2d6}) piercing damage from the spikes and be {@condition restrained} until the spikes are retracted or the barrier is destroyed. The spikes can be retracted only by pulling the lever a second time.",
+														"When the lever is pulled, iron spikes spring out from the floor and ceiling to form barriers across each doorway. A creature in either opening must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@damage 2d6}) piercing damage from the spikes and be {@condition restrained} until the spikes are retracted or the barrier is destroyed. The spikes can be retracted only by pulling the lever a second time.",
 														"This trap is designed to isolate a single enemy in the western part of the room, blocking it from its allies with the spikes. Creatures can see through the gaps between the spikes, but the gaps aren't big enough for a character to slip through. The barriers of spikes grant {@quickref Cover||3||three-quarters cover} to creatures behind them. Each barrier has AC 15, 18 hit points, and immunity to poison and psychic damage."
 													]
 												}
@@ -6995,7 +6995,7 @@
 													"id": "12e",
 													"page": 52,
 													"entries": [
-														"The crates and most of the sacks contain basic supplies, including blankets, {@item Rations (1 day)|PHB|rations}, {@item Hempen Rope (50 feet)|PHB|hempen rope}, and other equipment. One small sack holds the stolen valuables from Caer-Konig: twenty-five pearls carved into decorative beads (5 gp each). Another sack contains three {@item Dagger|PHB|daggers}, a set of {@item woodcarver's tools|PHB}, a set of {@item navigator's tools|PHB}, {@item fishing tackle|PHB}, and a {@item potion of healing} hidden in a leather {@item pouch|PHB} along with 73 sp."
+														"The crates and most of the sacks contain basic supplies, including blankets, {@item Rations (1 day)|PHB|rations}, {@item Hempen Rope (50 feet)|PHB|hempen rope}, and other equipment. One small {@item sack|PHB} holds the stolen valuables from Caer-Konig: twenty-five pearls carved into decorative beads (5 gp each). Another {@item sack|PHB} contains three {@item Dagger|PHB|daggers}, a set of {@item woodcarver's tools|PHB}, a set of {@item navigator's tools|PHB}, {@item fishing tackle|PHB}, and a {@item potion of healing} hidden in a leather {@item pouch|PHB} along with 73 sp."
 													]
 												}
 											]
@@ -8066,7 +8066,7 @@
 													"type": "insetReadaloud",
 													"id": "145",
 													"entries": [
-														"A sour stench of decay fills your nostrils. Lying on the ice-packed ground is the frozen corpse of a whale, crudely butchered. Beside it is a blade in the shape of a paring knife the size of a {@item longsword|PHB}."
+														"A sour stench of decay fills your nostrils. Lying on the ice-packed ground is the frozen corpse of a whale, crudely butchered. Beside it is a blade in the shape of a paring knife the size of a longsword."
 													]
 												},
 												"Garagai used this room to carve up whales and harvest their oil.",
@@ -8603,7 +8603,7 @@
 													"page": 60,
 													"entries": [
 														"One of the Wet Trout's regular patrons is Scython, a neutral good tiefling {@creature bandit captain} who owns a small house a few blocks away. Scython is also the owner and operator of Easthaven's ferry. A talkative, happy-go-lucky fellow, he knows rumors that might interest the characters. Roll three times on the Ten-Towns Rumors table (see \"{@area Ten-Towns Rumors|044|x}\") to determine what Scython knows.",
-														"Although he's well informed, Scython doesn't know about the duergar stowing away aboard his ship (see \"Easthaven Ferry\" above)."
+														"Although he's well informed, Scython doesn't know about the duergar stowing away aboard his ship (see \"{@area Easthaven Ferry|162|x}\" above)."
 													]
 												}
 											]
@@ -8642,7 +8642,7 @@
 													"items": [
 														"The castle in Caer-Dineval has become a base for a devil-worshiping cult.",
 														"Gray-skinned dwarves have been stalking the streets of Easthaven, Caer-Dineval, and Caer-Konig while {@condition invisible}. Their intentions aren't good. They hide aboard the town ferry (see \"{@area Easthaven Ferry|162|x}\" above) and in the ruins of Dinev's Rest (see \"{@area Dinev's Rest|0bb|x}\").",
-														"A magic cauldron is hidden in some frozen, lakeside caves. The cauldron is guarded by an evil hag named Maud Chiselbone and can conjure enough stew to feed a starving town indefinitely (see \"Toil and Trouble\" below)."
+														"A magic cauldron is hidden in some frozen, lakeside caves. The cauldron is guarded by an evil hag named Maud Chiselbone and can conjure enough stew to feed a starving town indefinitely (see \"{@area Toil and Trouble|16c|x}\" below)."
 													]
 												},
 												"The White Lady doesn't remember the details of her own death or the fate of her lost love. Once her spirit departs, the frost on the windows dissipates.",
@@ -8668,7 +8668,7 @@
 							"id": "16c",
 							"page": 62,
 							"entries": [
-								"The quest in Easthaven begins at the same time as the burning of the Red Wizard, Dzaan, who is described in the \"Arcane Brotherhood\" section of {@area appendix C|6fe|x}. Whether the characters are starting the adventure in Easthaven or have just arrived, they are present during Dzaan's fiery execution. They're too late to save Dzaan, but they might encounter a magical copy of him again in chapter 2 (see \"{@area Lost Spire of Netheril|3a8|x}\").",
+								"The quest in Easthaven begins at the same time as the burning of the Red Wizard, Dzaan, who is described in the \"{@area Arcane Brotherhood|6fe|x}\" section of {@area appendix C|6fe|x}. Whether the characters are starting the adventure in Easthaven or have just arrived, they are present during Dzaan's fiery execution. They're too late to save Dzaan, but they might encounter a magical copy of him again in chapter 2 (see \"{@area Lost Spire of Netheril|3a8|x}\").",
 								"The captain of Easthaven's militia, Imdra Arlaggath, takes notice of the characters during the burning and offers them a quest. Some fishers have gone missing on Lac Dinneshere, and she wants the characters to take a boat and search for them. She knows where the fishers like to fish and urges the characters to search that part of the lake first. If they heed Imdra's advice, they find the fishers' boats pulled up on the ice within short walking distance from a frozen cave previously hidden under snow and ice. This cave, the characters soon discover, is the lair of a hag named Maud Chiselbone.",
 								"Characters who explore the cave complex find the bodies of the fishers, as well as Maud's {@item cauldron of plenty|IDRotF} (see {@area appendix D|786|x}). The cauldron is a stunning discovery and a welcome one for the people of Ten-Towns, if the characters choose to part with it. If news of the cauldron spreads, the characters will quickly find themselves the center of attention as various towns strive to obtain it. With no end to winter in sight, the cauldron might be the last thing standing between one town's survival and another's extinction.",
 								{
@@ -11856,7 +11856,7 @@
 											"id": "17d",
 											"page": 65,
 											"entries": [
-												"A natural stone bridge spans the frozen river 20 feet below. The top of the bridge is covered with a slippery, icy glaze. Crossing the bridge safely requires a successful {@dc 10} Dexterity ({@skill Acrobatics}) check. A creature that fails the check falls off the bridge and lands {@condition prone} on the frozen river below, taking 7 ({@dice 2d6}) bludgeoning damage from the fall."
+												"A natural stone bridge spans the frozen river 20 feet below. The top of the bridge is covered with a slippery, icy glaze. Crossing the bridge safely requires a successful {@dc 10} Dexterity ({@skill Acrobatics}) check. A creature that fails the check falls off the bridge and lands {@condition prone} on the frozen river below, taking 7 ({@damage 2d6}) bludgeoning damage from the fall."
 											]
 										},
 										{
@@ -11942,7 +11942,7 @@
 													"page": 67,
 													"entries": [
 														"The piping-hot stew created by the {@item cauldron of plenty|IDRotF} is too bland for Maud's tastes, so she has added skinned meat and fresh human organs to the latest batch. Characters who examine the stew see lumps of flesh and organs floating in the spicy broth. Characters will need to dump the stew before trying to move the cauldron. Even empty, the cauldron requires some effort to transport, given its awkward size.",
-														"If the cauldron is hauled back to Ten-Towns and its magical properties become known, the characters won't have trouble finding an interested buyer for it (see \"Concluding the Quest\" and \"Town Hall Capers\" below).",
+														"If the cauldron is hauled back to Ten-Towns and its magical properties become known, the characters won't have trouble finding an interested buyer for it (see \"{@area Concluding the Quest|185|x}\" and \"{@area Town Hall Capers|188|x}\" below).",
 														"The chest that Maud pulls from the depths of Lac Dinneshere contains 600 gp. Buried under the gold coins are four {@creature Crawling Claw||crawling claws} that leap out and attack if the gold is removed, dumped, or otherwise disturbed."
 													]
 												}
@@ -11972,7 +11972,7 @@
 											"id": "187",
 											"page": 67,
 											"entries": [
-												"Characters who try to sell the {@item cauldron of plenty|IDRotF} in Easthaven get more than they bargained for (see \"Town Hall Capers\" below)."
+												"Characters who try to sell the {@item cauldron of plenty|IDRotF} in Easthaven get more than they bargained for (see \"{@area Town Hall Capers|188|x}\" below)."
 											]
 										}
 									]
@@ -15564,8 +15564,8 @@
 													]
 												},
 												"If the characters make a lot of noise, the {@creature ogre} comes running from {@area area V5|1c9|x} and the {@creature verbeeg marauder|IDRotF} (see {@area appendix C|6fc|x}) approaches from {@area area V9|1d4|x}, both arriving at the same time. They try to kill intruders on sight. If more than two intruders are visible, the verbeeg whistles for the {@creature Cave Bear|MM|cave bear}, which arrives 3 rounds later from {@area area V7|1cf|x}.",
-												"If it's close enough to the bonfire, the verbeeg can use his action to try to shove a creature into the flames (see \"{@book Shoving a Creature|PHB|9|Shoving a Creature}\" in the combat chapter of the {@book Player's Handbook|PHB}). Any creature that enters the bonfire for the first time on a turn or starts its turn there takes 10 ({@dice 3d6}) fire damage. It also catches fire as it leaves the bonfire's space, taking 3 ({@dice 1d6}) fire damage at the starts of each of its turns until an action is used to put out the flames engulfing it.",
-												"Characters in a position to harm the verbeeg's goats and sheep (see \"Animals\" below) can use an action to threaten one or more of these animals and, with a successful {@dc 10} Charisma ({@skill Intimidation}) check, cause the verbeeg to cease hostilities and call off the ogre and the {@creature Cave Bear|MM|cave bear}. Under such pressure, the verbeeg is willing to let intruders leave the lair without further incident, provided the animals in the pen are not harmed or taken.",
+												"If it's close enough to the bonfire, the verbeeg can use his action to try to shove a creature into the flames (see \"{@book Shoving a Creature|PHB|9|Shoving a Creature}\" in the combat chapter of the {@book Player's Handbook|PHB}). Any creature that enters the bonfire for the first time on a turn or starts its turn there takes 10 ({@damage 3d6}) fire damage. It also catches fire as it leaves the bonfire's space, taking 3 ({@damage 1d6}) fire damage at the starts of each of its turns until an action is used to put out the flames engulfing it.",
+												"Characters in a position to harm the verbeeg's goats and sheep (see \"{@area Animals|1c5|x}\" below) can use an action to threaten one or more of these animals and, with a successful {@dc 10} Charisma ({@skill Intimidation}) check, cause the verbeeg to cease hostilities and call off the ogre and the {@creature Cave Bear|MM|cave bear}. Under such pressure, the verbeeg is willing to let intruders leave the lair without further incident, provided the animals in the pen are not harmed or taken.",
 												"One crate is packed with straw, which the verbeeg feeds to the goats and sheep. The other contains ten large torches, which the verbeeg made out of wood and pitch. The barrels are half-filled with salt and pepper, which the verbeeg uses to season his meat.",
 												{
 													"type": "entries",
@@ -15815,7 +15815,7 @@
 														"A middle-aged woman approaches you and removes her thick wool scarf so that she can speak clearly. \"My name is Olivessa, and I make the casks for the mead. Some friends of mine don't want Shandar Froth to become our next town speaker. They say he's untrustworthy. I don't know him that well, but I've been urged to run against him. I have no interest in the speakership, but you seem to be a good leader, and this town could use one. What do you say?\""
 													]
 												},
-												"Olivessa is ready and willing to throw her support behind any character who runs in the election for the speakership, and since she's a leading candidate herself, her support carries weight. Her opponent, Shandar Froth (neutral shield dwarf {@creature commoner}), doesn't like this turn of events. After accusing the characters of having no stake in Good Mead's future, he leaves town for a day to get help (see \"Zhentarim Intervention\" below).",
+												"Olivessa is ready and willing to throw her support behind any character who runs in the election for the speakership, and since she's a leading candidate herself, her support carries weight. Her opponent, Shandar Froth (neutral shield dwarf {@creature commoner}), doesn't like this turn of events. After accusing the characters of having no stake in Good Mead's future, he leaves town for a day to get help (see \"{@area Zhentarim Intervention|1df|x}\" below).",
 												"A character who spends at least 1 hour making inquiries throughout town can learn the following information about the two leading candidates for the speakership:",
 												{
 													"type": "list",
@@ -17383,7 +17383,7 @@
 													]
 												},
 												"Each statue is life-sized, depicting an elf standing rigidly atop a 7-foot-high cylindrical base of wind-worn granite. (A seventh statue stands alone atop the northern tip of area E4, facing south. Three more statues, unseen from this vantage point, are located under the hill in {@area area E6|205|x}.) A {@spell detect magic} spell or similar magic reveals an aura of abjuration magic around each statue.",
-												"If all ten statues are toppled, the magical effect that directs the intruders away from the tomb ends (see \"Finding the Elven Tomb\" above). Toppling a statue requires a combined Strength of 25."
+												"If all ten statues are toppled, the magical effect that directs the intruders away from the tomb ends (see \"{@area Finding the Elven Tomb|1f6|x}\" above). Toppling a statue requires a combined Strength of 25."
 											]
 										},
 										{
@@ -17416,7 +17416,7 @@
 													]
 												},
 												"The brazier is adhered to the marble floor and can't be budged.",
-												"When a pinecone, a twig, a feather, and a severed humanoid hand are placed in the brazier and set on fire (see area E4), a silver flame quickly consumes the brazier's contents and continues to burn for a tenday. This fire generates heat and light equivalent to that of a campfire and can't be extinguished."
+												"When a pinecone, a twig, a feather, and a severed humanoid hand are placed in the brazier and set on fire (see {@area area E4|1ff|x}), a silver flame quickly consumes the brazier's contents and continues to burn for a tenday. This fire generates heat and light equivalent to that of a campfire and can't be extinguished."
 											]
 										},
 										{
@@ -17435,7 +17435,7 @@
 												"The sarcophagus can't be opened until a twig, a pinecone, a feather, and a severed humanoid hand are placed in the brazier in the gazebo (area E3) and set ablaze. The lid of the sarcophagus can be opened as long as that fire burns; otherwise, no spell and no amount of force can open it. Characters who don't have a pinecone, a twig, or a feather can find these items in the nearby woods. The severed hand is a trickier get but needn't come from a living humanoid (a dead crawling claw would do).",
 												"Once the brazier is functioning, the heavy lid can be lifted or pushed aside. It weighs 500 pounds.",
 												"The sarcophagus holds Sahnar, a moon elf {@creature mummy} that animates as soon as the lid no longer prevents it from sitting up. This mummy is chaotic good and acclimated to cold weather. It follows the commands of its liberators until it is reduced to 0 hit points, whereupon it crumbles to dust.",
-												"If the mummy receives conflicting orders, it follows whichever command it deems the most sensible, although its Intelligence score of 6 means that it can make bad choices. Sahnar speaks Common and Elvish. The mummy knows how the moon dial functions (see area E5) but knows nothing about the tomb's current inhabitants, Ten-Towns, or the present state of affairs in Icewind Dale, since it has been sealed up for hundreds of years. If the characters return to Ten-Towns with Sahnar in tow, they will need to disguise the elf mummy to keep it from frightening the townsfolk.",
+												"If the mummy receives conflicting orders, it follows whichever command it deems the most sensible, although its Intelligence score of 6 means that it can make bad choices. Sahnar speaks Common and Elvish. The mummy knows how the moon dial functions (see {@area area E5|201|x}) but knows nothing about the tomb's current inhabitants, Ten-Towns, or the present state of affairs in Icewind Dale, since it has been sealed up for hundreds of years. If the characters return to Ten-Towns with Sahnar in tow, they will need to disguise the elf mummy to keep it from frightening the townsfolk.",
 												"The magic and materials used to preserve the mummy have the effect of making it smell like pumpkin spice."
 											]
 										},
@@ -19059,7 +19059,7 @@
 													"page": 90,
 													"entries": [
 														"This cave has a 20-foot-high, concave roof. Most of the floor has fallen away, forming a chasm 80 feet deep. All that's left of the floor is a rocky ledge connected to area F2 by a natural stone bridge that's safe to cross. A 1-foot-thick sheet of ice spans the southern part of the chasm. Characters can walk across this ice to avoid area F2 and go directly to area F3.",
-														"A character can also try to collapse the ice sheet by dealing damage to it. The ice sheet has AC 13, 30 hit points, and immunity to cold, psychic, and poison damage; if reduced to 0 hit points, the ice sheet fractures and falls into the chasm. Any creature standing on the ice sheet when it begins to collapse must make a {@dc 16} Dexterity saving throw. On a failed check, the creature falls into the chasm, taking 28 ({@dice 8d6}) bludgeoning damage and landing {@condition prone}. On a success, the creature lunges and leaps to land on one side of the chasm or the other (its choice) and doesn't fall."
+														"A character can also try to collapse the ice sheet by dealing damage to it. The ice sheet has AC 13, 30 hit points, and immunity to cold, psychic, and poison damage; if reduced to 0 hit points, the ice sheet fractures and falls into the chasm. Any creature standing on the ice sheet when it begins to collapse must make a {@dc 16} Dexterity saving throw. On a failed check, the creature falls into the chasm, taking 28 ({@damage 8d6}) bludgeoning damage and landing {@condition prone}. On a success, the creature lunges and leaps to land on one side of the chasm or the other (its choice) and doesn't fall."
 													]
 												},
 												{
@@ -19080,7 +19080,7 @@
 														"The floor of this cave is 5 feet higher than in area F2, and it has an uneven ceiling that ranges in height from 10 to 20 feet. The floor drops off sharply to the south, forming a 10-foot-high ledge that overlooks the entrance to a tunnel. In the passageway is a short flight of steps that ascend to the south.",
 														"This cave contains a strange sight: a female adult {@creature yeti} watching her child, a {@creature yeti tyke|IDRotF} (see {@area appendix C|6fc|x}), as it plays with a lightfoot halfling dressed in {@item Clothing, cold weather|IDRotF|cold weather clothing} and curled up in the fetal position. The halfling is Perilou Fishfinger (neutral good lightfoot halfling {@creature acolyte} of Yondalla). The yeti tyke is knocking her around like a ball, and it's clear from her cries that Perilou is still alive. She has three levels of {@condition exhaustion} but is otherwise unharmed.",
 														"The appearance of intruders terrifies the yeti tyke, which crawls up onto its mother's back to get away from them. The mother lets out a roar, hoping to scare off the intruders without a fight. She won't endanger herself or her child by attacking the characters if they also refrain from combat and get it across to her that they've come to rescue the halfling.",
-														"Perilou thanks her rescuers but is sad to have witnessed the death of her goliath friend, Mokingo. She doesn't know what became of her other companion, Astrix (see \"Ruined Camp\" below), and would love to answer that question before returning to Ten-Towns. Perilou stays with the characters until they return to Ten-Towns, then parts ways with them after deciding that her adventuring days are over.",
+														"Perilou thanks her rescuers but is sad to have witnessed the death of her goliath friend, Mokingo. She doesn't know what became of her other companion, Astrix (see \"{@area Ruined Camp|239|x}\" below), and would love to answer that question before returning to Ten-Towns. Perilou stays with the characters until they return to Ten-Towns, then parts ways with them after deciding that her adventuring days are over.",
 														"Against one wall, hidden under the shattered remains of a {@item dogsled|IDRotF}, is a {@item mess kit|PHB}, an {@item explorer's pack|PHB}, and enough blood-spattered heavy clothing to make two {@item Clothing, cold weather|IDRotF|cold weather outfits}."
 													]
 												},
@@ -22698,7 +22698,7 @@
 													]
 												},
 												"Two of these three {@creature Icewind Kobold|IDRotF|Icewind kobolds} (see {@area appendix C|755|x}) are nervous bodyguards named Vott and Zurk. The one wearing the fake wings and doing the talking is Trex, the leader of the group. If one or both of the kobolds from {@area area M9|26c|x} fled from there, they lurk deeper inside the tunnel behind Trex and his bodyguards.",
-												"Trex is possessed by a {@creature ghost}, though the characters won't know this until the ghost shows itself (see \"Janth's Ghost\" below). Speaking in fluent Common, Trex explains that he and his fellow kobolds sought refuge in the mine after being chased out of the foothills of Kelvin's Cairn by a yeti. The miners got scared and ran off before Trex could explain that the kobolds meant no harm. As long as Trex is possessed by the ghost, he has an impressive vocabulary and speaks only Common.",
+												"Trex is possessed by a {@creature ghost}, though the characters won't know this until the ghost shows itself (see \"{@area Janth's Ghost|274|x}\" below). Speaking in fluent Common, Trex explains that he and his fellow kobolds sought refuge in the mine after being chased out of the foothills of Kelvin's Cairn by a yeti. The miners got scared and ran off before Trex could explain that the kobolds meant no harm. As long as Trex is possessed by the ghost, he has an impressive vocabulary and speaks only Common.",
 												"If the characters engage Trex in conversation, he makes a proposition:",
 												{
 													"type": "insetReadaloud",
@@ -22808,7 +22808,7 @@
 					"entries": [
 						"Katabatic winds sweep down from the Reghed Glacier, ceaselessly battering anything that dares to grow or breathe in Icewind Dale. Without fail, these winds find their way through every chink and crack, every opening in the warmest furs, every tent flap, every roof and board of the strongest homes, draining away any hint of warmth.",
 						"The sun, held down below the horizon by the Frostmaiden's magic, offers no respite from winter's fury. The days are twilit, the nights dark. As Auril casts her nightly spell, a curtain of light weaves across the starry sky to keep the dawn at bay\u2014an aurora that portends an everlasting winter. Storms bring driving hail and sleet that leaves everything coated in a sheath of ice. Snow piles in deep drifts and blocks all trails leading south to warmer lands. The ice cliffs of the Reghed Glacier rise in the east like prison walls, while the snow-capped peaks of the Spine of the World loom to the south. North and west, the Sea of Moving Ice churns icebergs and floes in a deadly tumult, like winter grinding its teeth in anticipation of its next freezing assault.",
-						"Trapped in winter's cold embrace, nomadic humans follow herds of {@creature reindeer|IDRotF} through their migrations, while others dare the treacherous waters of the Sea of Moving Ice in search of fish, seals, walruses, and whales to sustain them. Dwarves dig into the earth to seek shelter and mine for iron. Meanwhile, folk descended from foolhardy and treasure-mad immigrants eke out meager lives in Ten-Towns, which can barely hold back the wind, let alone marauding orcs, giants, and fierce tundra yeti.",
+						"Trapped in winter's cold embrace, nomadic humans follow herds of reindeer through their migrations, while others dare the treacherous waters of the Sea of Moving Ice in search of fish, seals, walruses, and whales to sustain them. Dwarves dig into the earth to seek shelter and mine for iron. Meanwhile, folk descended from foolhardy and treasure-mad immigrants eke out meager lives in Ten-Towns, which can barely hold back the wind, let alone marauding orcs, giants, and fierce tundra yeti.",
 						"Despite the unnatural cold and other dangers, people still brave the journey to reach this harsh winterscape, searching for opportunity and adventure.",
 						{
 							"type": "image",
@@ -22843,7 +22843,7 @@
 												"The characters gain a level if they accomplish an extraordinary feat, such as ending the feud between the goliath clans of Skytower Shelter and Wyrmdoom Crag, or surviving a close encounter with {@creature Arveiaturace|IDRotF} the White Wyrm."
 											]
 										},
-										"Once the characters reach 7th level, they should no long gain levels by exploring locations or surviving random encounters in this chapter. Instead, direct them to the locations described in chapters 5 through 7."
+										"Once the characters reach 7th level, they should no longer gain levels by exploring locations or surviving random encounters in this chapter. Instead, direct them to the locations described in chapters 5 through 7."
 									]
 								},
 								{
@@ -23541,7 +23541,7 @@
 													"page": 109,
 													"entries": [
 														"The frost giant has come down from the Spine of the World mountains to hunt for wild game on the tundra or on the shores of the Sea of Moving Ice. If the characters hide in the snow and keep their distance, the giant and its mount continue unimpeded, and the encounter ends without bloodshed.",
-														"Characters who confront the giant and the mammoth are in for the fight of their lives, for the evil giant is happy to claim their heads as trophies as well as their treasures. In addition to its {@item greataxe|PHB}, the giant carries a large {@item net|PHB} that it uses to catch walruses and seals, as well as an enormous {@item lance|PHB} made from a sharpened mast that it uses to spear creatures while it is mounted. This {@item lance|PHB} deals 25 ({@dice 3d12 + 6}) piercing damage in the giant's hands.",
+														"Characters who confront the giant and the mammoth are in for the fight of their lives, for the evil giant is happy to claim their heads as trophies as well as their treasures. In addition to its {@item greataxe|PHB}, the giant carries a large {@item net|PHB} that it uses to catch walruses and seals, as well as an enormous {@item lance|PHB} made from a sharpened mast that it uses to spear creatures while it is mounted. This {@item lance|PHB} deals 25 ({@damage 3d12 + 6}) piercing damage in the giant's hands.",
 														"A character who speaks Giant can use an action to try to change the frost giant's attitude from hostile to indifferent, either by offering it treasure worth at least 1,000 gp or by convincing it that the party is on a quest that would benefit frost giants in some way. For example, the frost giant considers {@creature Arveiaturace|IDRotF} (see \"{@area Arveiaturace|290|x}\") a natural enemy and might spare adventurers who claim to be hunting the great white dragon. The giant might also allow characters to pass unmolested if they claim to be on a quest for the spirits of Jarlmoot (see \"{@area Jarlmoot|373|x}\"). Changing the giant's attitude in this way requires a successful {@dc 17} Charisma ({@skill Deception} or {@skill Persuasion}) check in addition to a sufficient bribe or a convincing story. If the check fails, subsequent checks made by the characters to change its attitude have disadvantage."
 													]
 												}
@@ -23659,7 +23659,7 @@
 													"entries": [
 														"At the start of the encounter, the herd is indifferent toward the characters and poses no threat to them. If the characters threaten the herd, a single bull might attack them while the rest of the herd flees.",
 														"Ten-Towners and Reghed nomads oppose the mass slaughter of beast herds, since healthy herds are critical to the survival of other species. If the characters are of a mind to slaughter beasts indiscriminately, NPCs traveling with them might remind them of this fact.",
-														"Wherever large herds are encountered, characters can expect to find humans as well. Hunters in canoes pursue herds of killer whales, seals, and walruses on the Sea of Moving Ice, while trappers, furriers, and Reghed nomads follow herds on land. After the characters encounter a herd, you can stage a subsequent encounter with a group of these humans (see \"Humans\" in the next section).",
+														"Wherever large herds are encountered, characters can expect to find humans as well. Hunters in canoes pursue herds of killer whales, seals, and walruses on the Sea of Moving Ice, while trappers, furriers, and Reghed nomads follow herds on land. After the characters encounter a herd, you can stage a subsequent encounter with a group of these humans (see \"{@area Humans|2ab|x}\" in the next section).",
 														{
 															"type": "table",
 															"caption": "Sea of Moving Ice Herds",
@@ -23834,7 +23834,7 @@
 													"id": "2b2",
 													"page": 111,
 													"entries": [
-														"Each kobold carries a {@item pouch|PHB} containing 5 sp and 5 cp. The kobolds hope these coins will be enough to appease the dragon they seek to serve or to pay for food and shelter in Ten-Towns. At your discretion, one of the kobolds might also be holding a {@item potion of healing} or some other common magic item."
+														"Each kobold carries a {@item pouch|PHB} containing 5 sp and 5 cp. The kobolds hope these coins will be enough to appease the dragon they seek to serve or to pay for food and shelter in Ten-Towns. At your discretion, one of the kobolds might also be holding a {@item potion of healing} or some other {@filter common magic item|items|rarity=common}."
 													]
 												}
 											]
@@ -24815,7 +24815,7 @@
 													"id": "2cb",
 													"page": 116,
 													"entries": [
-														"From the Border Ethereal, the restless spirit of Macreadus can observe happenings in and around the cabin, but it can't manifest physically on the Material Plane. Characters can see the restless spirit of Macreadus and interact with it only if they cross over to the Border Ethereal, which is what happens to someone who dies in the cabin (see \"Dying in the Black Cabin\" below).",
+														"From the Border Ethereal, the restless spirit of Macreadus can observe happenings in and around the cabin, but it can't manifest physically on the Material Plane. Characters can see the restless spirit of Macreadus and interact with it only if they cross over to the Border Ethereal, which is what happens to someone who dies in the cabin (see \"{@area Dying in the Black Cabin|2cc|x}\" below).",
 														"In the Border Ethereal, the spirit of Macreadus manifests as a giant, floating, spectral head with fire burning in its eyes. Arrogant in life, Macreadus remains so in death. He's snappy and egotistical, blaming everything but himself for his failure. He welcomes the company of others, but anyone who questions his motives or mocks his invention quickly loses his favor. He spent months locked away in the cabin, building the {@i Summer Star} so he could end the Everlasting Rime, becoming more and more desperate to see it through. He had hoped to make a name for himself and win Lathander's praise\u2014is that so wrong?",
 														"If the characters try to finish his work, Macreadus helps as much as his bodiless form allows. To lay his spirit to rest, the characters must fix his creation's design flaw and then activate it, all within the confines of the Black Cabin, where Macreadus can observe the results. Once he sees the device working as intended, his spirit departs to the afterlife."
 													]
@@ -25125,7 +25125,7 @@
 													"page": 117,
 													"entries": [
 														"Both entrances to the cabin are off this rickety, snow-covered walkway, the steps and boards of which crackle and creak underfoot.",
-														"There's a 4-foot-wide gap in the walkway that characters can easily leap across without making an ability check. But the walkway west of the gap (outside the door to {@area area B4|2d4|x}) collapses if more than 150 pounds of weight are placed on any 5-foot section of it. Any creature on the section of walkway when it collapses must make a {@dc 10} Dexterity saving throw. On a successful save, the creature drops 20 feet straight down into the snow, taking 1 bludgeoning damage from the cushioned fall and landing {@condition prone}. On a failed save, the creature slides down the collapsing walkway to the west and plunges into the gorge, taking 49 ({@dice 14d6}) bludgeoning damage from the hard fall and landing {@condition prone}."
+														"There's a 4-foot-wide gap in the walkway that characters can easily leap across without making an ability check. But the walkway west of the gap (outside the door to {@area area B4|2d4|x}) collapses if more than 150 pounds of weight are placed on any 5-foot section of it. Any creature on the section of walkway when it collapses must make a {@dc 10} Dexterity saving throw. On a successful save, the creature drops 20 feet straight down into the snow, taking 1 bludgeoning damage from the cushioned fall and landing {@condition prone}. On a failed save, the creature slides down the collapsing walkway to the west and plunges into the gorge, taking 49 ({@damage 14d6}) bludgeoning damage from the hard fall and landing {@condition prone}."
 													]
 												},
 												{
@@ -25194,7 +25194,7 @@
 															"page": 118,
 															"entries": [
 																"This magic item looks like a 6-inch-diameter gyroscope featuring two scorched rings inlaid with runes and a dense chunk of coal at its core. The Summer Star has lost its luster but not its magic. A {@spell detect magic} spell or similar magic reveals a weak, residual aura of transmutation magic surrounding it.",
-																"The first time a creature picks up the {@i Summer Star}, its core glows with a golden radiance as bright as a candle flame. Unless the creature drops the device immediately, the light suddenly blossoms, becoming a 10-foot-radius sphere of incinerating golden radiance centered on the device. Each creature in the sphere must make a {@dc 17} Constitution saving throw, taking 90 ({@dice 10d10 + 35}) radiant damage on a failed save, or half as much damage on a successful one. If this effect reduces a creature to 0 hit points and there is damage remaining, the creature is turned to ashes if the remaining damage equals or exceeds its hit point maximum. Once the explosion is triggered, the {@i Summer Star} becomes inoperable and safe to handle.",
+																"The first time a creature picks up the {@i Summer Star}, its core glows with a golden radiance as bright as a candle flame. Unless the creature drops the device immediately, the light suddenly blossoms, becoming a 10-foot-radius sphere of incinerating golden radiance centered on the device. Each creature in the sphere must make a {@dc 17} Constitution saving throw, taking 90 ({@damage 10d10 + 35}) radiant damage on a failed save, or half as much damage on a successful one. If this effect reduces a creature to 0 hit points and there is damage remaining, the creature is turned to ashes if the remaining damage equals or exceeds its hit point maximum. Once the explosion is triggered, the {@i Summer Star} becomes inoperable and safe to handle.",
 																"A character killed by the {@i Summer Star} becomes an ethereal spirit bound to the Black Cabin (see \"{@area Dying in the Black Cabin|2cc|x}\"). Don't fret if this happens to one or more characters; as spirits, they can figure out a way back to the realm of the living.",
 																"Once the {@i Summer Star} discharges its residual magic, the characters\u2014both the material and the ethereal ones\u2014can safely analyze and fix the device so that it functions as Macreadus intended. The steps to be followed are summarized below:"
 															]
@@ -25258,7 +25258,7 @@
 															"id": "2df",
 															"page": 119,
 															"entries": [
-																"The section of floor shown on map 2.3 has weakened over time and gives way if 150 pounds or more of weight crosses it. Any creature standing on the floor when it collapses must make a {@dc 15} Dexterity saving throw. On a failed save, the creature falls to the bottom of the gorge directly below this section of the cabin, taking 49 ({@dice 14d6}) bludgeoning damage and landing {@condition prone}. On a successful save, the creature grabs hold of the edge of the remaining floor and is hanging from it. The creature can use an action to try to pull itself up, doing so with a successful {@dc 10} Strength ({@skill Athletics}) check, while another creature within reach can use the {@action Help} action to assist. A hanging creature can repeat the check until it succeeds, but if a check fails by 5 or more, the creature lets go and falls."
+																"The section of floor shown on map 2.3 has weakened over time and gives way if 150 pounds or more of weight crosses it. Any creature standing on the floor when it collapses must make a {@dc 15} Dexterity saving throw. On a failed save, the creature falls to the bottom of the gorge directly below this section of the cabin, taking 49 ({@damage 14d6}) bludgeoning damage and landing {@condition prone}. On a successful save, the creature grabs hold of the edge of the remaining floor and is hanging from it. The creature can use an action to try to pull itself up, doing so with a successful {@dc 10} Strength ({@skill Athletics}) check, while another creature within reach can use the {@action Help} action to assist. A hanging creature can repeat the check until it succeeds, but if a check fails by 5 or more, the creature lets go and falls."
 															]
 														}
 													]
@@ -26951,7 +26951,7 @@
 															]
 														},
 														"The gnolls gather here to eat when there's food to be had.",
-														"Most of the bones have been broken to enable the gnolls to get to the marrow inside them. Past feasts include elk, {@creature reindeer|IDRotF}, moose, foxes, wolves, and humanoids. Some of the bones belong to gnolls who fell prey to cannibalism.",
+														"Most of the bones have been broken to enable the gnolls to get to the marrow inside them. Past feasts include elk, reindeer, moose, foxes, wolves, and humanoids. Some of the bones belong to gnolls who fell prey to cannibalism.",
 														"The four {@creature Gnoll||gnolls} in area Z3 move here to investigate any loud noises. They don't attack intruders right away, however, except in self-defense (see \"{@area Tale of Gnoll Betrayal|2ee|x}\").",
 														{
 															"type": "entries",
@@ -29202,7 +29202,7 @@
 																"Hundreds of icicles cling to the twelve-foot-high ceiling of this frost-rimed chamber, which is bathed in flickering blue light. The light's source is a blue flame crackling in a stone brazier that stands against the far wall. The white smoke that rises above it coalesces every few seconds into the form of a woman, but the image is fleeting."
 															]
 														},
-														"A {@spell detect magic} spell reveals a powerful aura of abjuration magic around the 3-foot-high stone brazier, which rises naturally from the floor and is therefore not a discrete object. It can't be moved or damaged, and its magical flame can't be smothered or put out with water. Any creature that comes into direct contact with the fire for the first time on a turn takes 10 ({@dice 3d6}) cold damage.",
+														"A {@spell detect magic} spell reveals a powerful aura of abjuration magic around the 3-foot-high stone brazier, which rises naturally from the floor and is therefore not a discrete object. It can't be moved or damaged, and its magical flame can't be smothered or put out with water. Any creature that comes into direct contact with the fire for the first time on a turn takes 10 ({@damage 3d6}) cold damage.",
 														"Casting {@spell dispel magic} on the fire snuffs it out for 1 hour, after which the fire reignites on its own. Using a {@spell stone shape} spell to alter the brazier's shape puts out the fire for good.",
 														"As long as the brazier's cold fire burns, chardalyn berserkers inside the cave (areas {@area Q3|30e|x} through {@area Q8|319|x}, and the tunnels and chutes that attach to them) can't drop below 1 hit point. No other creatures gain this benefit. Characters who fight the berserkers inside their lair see them shake off damage that would normally kill them.",
 														"The berserkers are aware of the fire's benefit, as evidenced by the rictus grins that cross their faces when intruders realize the berserkers are seemingly unkillable. The berserkers don't automatically sense when the fire has been put out, however."
@@ -31719,7 +31719,7 @@
 															"id": "356",
 															"entries": [
 																"Attached to the walls in this chamber are three sets of chains and {@item manacles|PHB} designed to hold large creatures. A staircase rises to the next deck amid crates, barrels, and broken bits of equipment.",
-																"Moving among the detritus are four creatures. Three of them are small, repulsive, purple things that float above the ground and pull themselves across the floor using oversized face-tentacles. The fourth is a lumbering monstrosity made of stitched-together parts from goblins, dwarves, and {@creature reindeer|IDRotF}."
+																"Moving among the detritus are four creatures. Three of them are small, repulsive, purple things that float above the ground and pull themselves across the floor using oversized face-tentacles. The fourth is a lumbering monstrosity made of stitched-together parts from goblins, dwarves, and reindeer."
 															]
 														},
 														"The three {@creature Gnome Squidling|IDRotF|gnome squidlings} (Rin, Rix, and Zglarrd) are supposed to be cleaning up the cargo hold but are just pushing junk around and annoying Dredavex's {@creature flesh golem}.",
@@ -31776,7 +31776,7 @@
 															"id": "35c",
 															"page": 134,
 															"entries": [
-																"This marvel of gnomish over-engineering is still operational. Dials, knobs, and levers festoon the gunner's station, which comes with firing instructions written in Qualith (a braille-like script that illithids read with their tentacles). A character who hasn't read the instructions or had them translated must succeed on a {@dc 15} Intelligence ({@skill Arcana}) check to fire the weapon. If the check fails by 5 or more, the device misfires, dealing 9 ({@dice 2d8}) slashing damage to one randomly determined creature within 10 feet of the ballista."
+																"This marvel of gnomish over-engineering is still operational. Dials, knobs, and levers festoon the gunner's station, which comes with firing instructions written in {@language Qualith|VGM} (a braille-like script that illithids read with their tentacles). A character who hasn't read the instructions or had them translated must succeed on a {@dc 15} Intelligence ({@skill Arcana}) check to fire the weapon. If the check fails by 5 or more, the device misfires, dealing 9 ({@damage 2d8}) slashing damage to one randomly determined creature within 10 feet of the ballista."
 															]
 														}
 													]
@@ -31880,7 +31880,7 @@
 															"id": "368",
 															"page": 136,
 															"entries": [
-																"If Vorryn touches one of the helm's blue orbs while Dredavex touches the other, they can jointly activate the nautiloid's self-destruct system. The gnome ceremorphs take this desperate action only if there's a good chance the ship's technology will fall into the wrong hands or if they're forced to abandon ship. Once the self-destruct's countdown timer has begun, it can't be stopped. A voice in Deep Speech counts down the seconds from 60. When the timer reaches 0, the ship disintegrates in an explosion bright enough to see from Ten-Towns. Any creature inside the ship or within 60 feet of it when this occurs takes 70 ({@dice 20d6}) force damage."
+																"If Vorryn touches one of the helm's blue orbs while Dredavex touches the other, they can jointly activate the nautiloid's self-destruct system. The gnome ceremorphs take this desperate action only if there's a good chance the ship's technology will fall into the wrong hands or if they're forced to abandon ship. Once the self-destruct's countdown timer has begun, it can't be stopped. A voice in Deep Speech counts down the seconds from 60. When the timer reaches 0, the ship disintegrates in an explosion bright enough to see from Ten-Towns. Any creature inside the ship or within 60 feet of it when this occurs takes 70 ({@damage 20d6}) force damage."
 															]
 														},
 														{
@@ -31944,7 +31944,7 @@
 																"Five strange, glowing gizmos are attached to the chitinous walls seven feet above the floor. These devices look like the tips of metal wands held in pincer-claws."
 															]
 														},
-														"The five gizmos on the walls fire beams of radiant energy whenever a non-illithid is in the room. At the start of each turn, each gizmo targets a random creature in the room (including mind flayers). The target must succeed on a {@dc 16} Dexterity saving throw or be struck by the gizmo's beam, taking 4 ({@dice 1d8}) radiant damage. Each gizmo is a Tiny object with AC 16, 3 hit points, and immunity to poison and psychic damage. A character can use an action to try to tear a gizmo from the wall, doing so with a successful {@dc 10} Strength check. Reducing a gizmo to 0 hit points or tearing it from the wall destroys it.",
+														"The five gizmos on the walls fire beams of radiant energy whenever a non-illithid is in the room. At the start of each turn, each gizmo targets a random creature in the room (including mind flayers). The target must succeed on a {@dc 16} Dexterity saving throw or be struck by the gizmo's beam, taking 4 ({@damage 1d8}) radiant damage. Each gizmo is a Tiny object with AC 16, 3 hit points, and immunity to poison and psychic damage. A character can use an action to try to tear a gizmo from the wall, doing so with a successful {@dc 10} Strength check. Reducing a gizmo to 0 hit points or tearing it from the wall destroys it.",
 														{
 															"type": "entries",
 															"name": "Crystal Sphere",
@@ -31960,7 +31960,7 @@
 															"id": "36f",
 															"page": 137,
 															"entries": [
-																"Amid the clutter on the table are two magic items (see \"Treasure\" below), which a character can find only by rooting through the junk. Any creature that does so has a {@chance 50} chance of knocking two things together and triggering an electrical discharge. When such a discharge occurs, every creature within 5 feet of the table must make a {@dc 17} Dexterity saving throw. On a failed save, the creature takes 4 ({@dice 1d8}) lightning damage."
+																"Amid the clutter on the table are two magic items (see \"Treasure\" below), which a character can find only by rooting through the junk. Any creature that does so has a {@chance 50} chance of knocking two things together and triggering an electrical discharge. When such a discharge occurs, every creature within 5 feet of the table must make a {@dc 17} Dexterity saving throw. On a failed save, the creature takes 4 ({@damage 1d8}) lightning damage."
 															]
 														},
 														{
@@ -32556,7 +32556,7 @@
 													]
 												},
 												"The frost giant, {@creature Gromin'gorn|IDRotF}, is hostile and has noble blood in her icy veins. She has come to Jarlmoot to be tested by the spirits of her ancestors. Only by passing this test can she hope to lead her tribe. If one of the characters is openly carrying the {@item horn of blasting} from {@area area J4|37f|x}, Gromin'gorn tries to claim it for herself, believing this is the test her ancestors have set before her.",
-												"Instead of a {@item greataxe|PHB}, Gromin'gorn wields a 10-foot-long chain with an anvil bolted to the end of it. In her hands, it deals 25 ({@dice 3d12 + 6}) bludgeoning damage on a hit. She can make two attacks with it as an action."
+												"Instead of a {@item greataxe|PHB}, Gromin'gorn wields a 10-foot-long chain with an anvil bolted to the end of it. In her hands, it deals 25 ({@damage 3d12 + 6}) bludgeoning damage on a hit. She can make two attacks with it as an action."
 											]
 										}
 									]
@@ -33536,7 +33536,7 @@
 															]
 														},
 														"Six {@creature Goblin||goblins} shiver and stamp their feet atop the ramparts, trying to keep warm. They are a chatty bunch, making jokes at one another's expense. Each rampart has a wooden ladder leading up to it.",
-														"A character who wants to approach the gate undetected must succeed on a {@dc 9} Dexterity ({@skill Stealth}) check. If multiple party members are attempting the same thing, have them make a group check instead. A character next to the gate can use an action to reach through it and try to pick the frozen padlock using {@item thieves' tools|PHB}, doing so with a successful {@dc 20} Dexterity check. The courtyard warden (see area K3) carries the key to the lock.",
+														"A character who wants to approach the gate undetected must succeed on a {@dc 9} Dexterity ({@skill Stealth}) check. If multiple party members are attempting the same thing, have them make a group check instead. A character next to the gate can use an action to reach through it and try to pick the frozen padlock using {@item thieves' tools|PHB}, doing so with a successful {@dc 20} Dexterity check. The courtyard warden (see {@area area K3|392|x}) carries the key to the lock.",
 														"A Small character can try to squeeze under the gate or between its wooden bars, doing so with a successful {@dc 20} Dexterity ({@skill Acrobatics}) check."
 													]
 												},
@@ -33642,7 +33642,7 @@
 															]
 														},
 														"Whenever Chief Yarb-Gnock wants to make an example of a goblin, the poor wretch is dragged screaming to this walkway. The goblin can either hurl itself off the cliff to its death or die by the swords of its kin. The skulls belong to goblins who never made it to the end of the walkway. Ravens have picked the skulls clean.",
-														"The walkway was shoddily constructed and shows signs of having been repaired many times after being damaged by wind. If more than 200 pounds is placed on the outermost half of it, the whole thing snaps off and tumbles down the mountainside. Any creature on the walkway when it breaks off must make a {@dc 16} Dexterity saving throw. On a successful save, the creature leaps off and falls {@condition prone} on the ground near the slope. On a failed save, the creature falls 150 feet onto icy rocks with goblin bones scattered among them, taking 52 ({@dice 15d6}) bludgeoning damage from the impact."
+														"The walkway was shoddily constructed and shows signs of having been repaired many times after being damaged by wind. If more than 200 pounds is placed on the outermost half of it, the whole thing snaps off and tumbles down the mountainside. Any creature on the walkway when it breaks off must make a {@dc 16} Dexterity saving throw. On a successful save, the creature leaps off and falls {@condition prone} on the ground near the slope. On a failed save, the creature falls 150 feet onto icy rocks with goblin bones scattered among them, taking 52 ({@damage 15d6}) bludgeoning damage from the impact."
 													]
 												}
 											]
@@ -35043,7 +35043,7 @@
 															"id": "3bb",
 															"page": 147,
 															"entries": [
-																"Characters who open the upside-down chest must be careful not to let its contents fall out. The chest contains four {@item Potion of Resistance||potions of resistance} (one each of acid, cold, fire, and force). If no precautions are taken, the potions tumble out of the opened chest and shatter on the floor, becoming useless. Any character underneath the chest can try to catch a falling potion using a free hand, doing so with a successful {@dc 10} Dexterity saving throw."
+																"Characters who open the upside-down chest must be careful not to let its contents fall out. The chest contains four {@item Potion of Resistance||potions of resistance} (one each of {@item Potion of Acid Resistance||acid}, {@item Potion of Cold Resistance||cold}, {@item Potion of Fire Resistance||fire}, and {@item Potion of Force Resistance||force}). If no precautions are taken, the potions tumble out of the opened chest and shatter on the floor, becoming useless. Any character underneath the chest can try to catch a falling potion using a free hand, doing so with a successful {@dc 10} Dexterity saving throw."
 															]
 														}
 													]
@@ -35336,7 +35336,7 @@
 															]
 														},
 														"Casting {@spell dispel magic} on the illusory figure causes it to vanish. Otherwise, it disappears after giving its little speech. Once it goes away, the figment can't be summoned again for 24 hours.",
-														"Any creature that can understand Loross, the language favored by the wizards of Netheril, can translate the illusory wizard's words as follows:",
+														"Any creature that can understand {@language Loross|IDRotF}, the language favored by the wizards of Netheril, can translate the illusory wizard's words as follows:",
 														{
 															"type": "insetReadaloud",
 															"id": "3da",
@@ -35462,7 +35462,7 @@
 													]
 												},
 												"Six {@creature Reghed Warrior|IDRotF|tribal warriors} walk the perimeter. These guards tend to be younger warriors of the tribe.",
-												"A lone character can sneak into the camp undetected with a successful {@dc 10} Dexterity ({@skill Stealth}) check. If multiple characters try to sneak in together, have them make a {@dc 10} Dexterity ({@skill Stealth}) group check instead. If either check fails, the guards shout loud enough to put the camp on alert (see \"Camp Roster\" below).",
+												"A lone character can sneak into the camp undetected with a successful {@dc 10} Dexterity ({@skill Stealth}) check. If multiple characters try to sneak in together, have them make a {@dc 10} Dexterity ({@skill Stealth}) group check instead. If either check fails, the guards shout loud enough to put the camp on alert (see \"{@area Camp Roster|3e2|x}\" below).",
 												"Reghed nomads, regardless of clan or tribe, try to capture intruders rather than kill them, giving the chieftain (or king or queen) the chance to question or punish them, as appropriate.",
 												"Although most Reghed tribe members are human, you can include nonhumans as well.",
 												{
@@ -35608,7 +35608,7 @@
 											"page": 153,
 											"entries": [
 												"The Reghed nomads eke out a meager existence on the desolate tundra of Icewind Dale, yet this is a life to which they are accustomed. Auril's everlasting winter has made hunting and travel more challenging, to be sure, but the tribes are weathering these difficult times by rationing their food and letting nothing go to waste. If anything, the Frostmaiden's cruelty has hardened the nomads' determination to survive. By following herds for their food and occasionally restocking on wood, the Reghed can get by without relying on trade. They shun Ten-Towns and expect to prevail long after those feeble lights of civilization have been snuffed out.",
-												"A Reghed camp is a somber and subdued place, except for the barking of {@item Sled Dog|IDRotF|sled dogs} and the sounds of children playing in the snow. The warriors and hunters like to conserve their strength for when it's needed, preferring to spend their idle hours doing as little as possible. Telling familiar stories and inventing new ones that glorify the nomads' outlook on life are common pastimes (see the \"Reghed Stories\" sidebar), as is sharpening weapons.",
+												"A Reghed camp is a somber and subdued place, except for the barking of {@item Sled Dog|IDRotF|sled dogs} and the sounds of children playing in the snow. The warriors and hunters like to conserve their strength for when it's needed, preferring to spend their idle hours doing as little as possible. Telling familiar stories and inventing new ones that glorify the nomads' outlook on life are common pastimes (see the \"{@area Reghed Stories|3eb|x}\" sidebar), as is sharpening weapons.",
 												"Food is critical, of course, and certain beasts of the tundra are staples among the Reghed tribes. Knucklehead trout and seals are often prepared for eating very near the scene of the kill, filleted or chopped and generally eaten raw. {@creature Reindeer|IDRotF} meat, on the other hand, must be cooked before consumption. {@creature Reindeer|IDRotF} also provide the Reghed tribes with sinew, bone, and hide, all of which are used in the manufacture of weapons and armor.",
 												{
 													"type": "inset",
@@ -37125,7 +37125,7 @@
 															"id": "416",
 															"page": 159,
 															"entries": [
-																"Members of the Absolution Council gather here to weigh the merits of releasing prisoners whom one or more council members have recommended for parole. No prisoner can receive such consideration more than once a year. Prisoners up for parole are brought to this room in {@item manacles|PHB} and given a chance to sway the council members before votes are cast. The warden (see area R21), who always attends such meetings, sits in the middle chair and casts the tie-breaking vote, if necessary."
+																"Members of the Absolution Council gather here to weigh the merits of releasing prisoners whom one or more council members have recommended for parole. No prisoner can receive such consideration more than once a year. Prisoners up for parole are brought to this room in {@item manacles|PHB} and given a chance to sway the council members before votes are cast. The warden (see {@area area R21|417|x}), who always attends such meetings, sits in the middle chair and casts the tie-breaking vote, if necessary."
 															]
 														}
 													]
@@ -38785,7 +38785,7 @@
 														},
 														"A smaller, 10-foot-high cave to the northeast contains a goliath-sized {@item bedroll|PHB} that belongs to the goliath. She is Rahi Skydreamer Akannathi, a {@creature goliath warrior|IDRotF} with {@skill Animal Handling} {@skillCheck animal_handling 4} and {@skill Medicine} {@skillCheck medicine 4}. Rahi serves as the clan's spiritual guide and chief caretaker of the griffons living in and around Skytower Shelter. The {@creature Young Griffon (Tiny)|IDRotF|young griffon} in her care is less than a year old and has yet to overcome its fear of flying. Its mother, a {@creature griffon}, awakens and attacks if she, her offspring, or Rahi is threatened. If need be, Rahi can whistle to summon two more {@creature Griffon||griffons} perched on the nearby slopes; these reinforcements arrive on the third round of combat.",
 														"Like the other members of her clan, Rahi is distrusting of strangers and doesn't abide intrusions. A character who offers to help Rahi overcome the youngling's fear of flying can, with a successful {@dc 18} Charisma ({@skill Persuasion}) check, get Rahi's permission to approach the youngling. That character can then attempt a {@dc 15} Wisdom ({@skill Animal Handling}) check to calm it. On a failed check, the youngling tries to nip the character with its beak, and Rahi sends the character away. On a successful check, Rahi is impressed as the baby griffon warms to the character.",
-														"If the party earns Rahi's trust and friendship, she might approach a goliath member of the party and offer to teach that character how to tame a griffon. Given the time commitment necessary, this activity is most likely to occur after the adventure concludes or during a lengthy period of downtime (see the \"Griffon Taming\" sidebar below).",
+														"If the party earns Rahi's trust and friendship, she might approach a goliath member of the party and offer to teach that character how to tame a griffon. Given the time commitment necessary, this activity is most likely to occur after the adventure concludes or during a lengthy period of downtime (see the \"{@area Griffon Taming|430|x}\" sidebar below).",
 														{
 															"type": "inset",
 															"name": "Griffon Taming",
@@ -38799,8 +38799,8 @@
 																	"type": "list",
 																	"items": [
 																		"At birth, the {@creature Young Griffon (Tiny)|IDRotF|griffon} is Tiny and has 5 ({@dice 1d4 + 3}) hit points, a flying speed of 40 feet, and a Strength score of 2. It has a {@hit 0} bonus to hit on its attacks and deals 1 piercing damage with its beak and 1 slashing damage with its claws. Its challenge rating is 0 (10 XP).",
-																		"After 1 year, the {@creature Young Griffon (Small)|IDRotF|griffon} is Small and has 13 ({@dice 2d6 + 6}) hit points and a Strength score of 8. It has a {@hit 1} bonus to hit on its attacks and deals 2 ({@dice 1d4}) piercing damage with its beak and 2 ({@dice 1d4}) slashing damage with its claws. Its challenge rating is 1/4 (50 XP).",
-																		"After 2 years, the {@creature Young Griffon (Medium)|IDRotF|griffon} is Medium and has 32 ({@dice 5d6 + 15}) hit points and a Strength score of 12. It has a {@hit 3} bonus to hit on its attacks and deals 4 ({@dice 1d6 + 1}) piercing damage with its beak and 6 ({@dice 2d4 + 1}) slashing damage with its claws. Its challenge rating is 1 (200 XP).",
+																		"After 1 year, the {@creature Young Griffon (Small)|IDRotF|griffon} is Small and has 13 ({@dice 2d6 + 6}) hit points and a Strength score of 8. It has a {@hit 1} bonus to hit on its attacks and deals 2 ({@damage 1d4}) piercing damage with its beak and 2 ({@damage 1d4}) slashing damage with its claws. Its challenge rating is 1/4 (50 XP).",
+																		"After 2 years, the {@creature Young Griffon (Medium)|IDRotF|griffon} is Medium and has 32 ({@dice 5d6 + 15}) hit points and a Strength score of 12. It has a {@hit 3} bonus to hit on its attacks and deals 4 ({@damage 1d6 + 1}) piercing damage with its beak and 6 ({@damage 2d4 + 1}) slashing damage with its claws. Its challenge rating is 1 (200 XP).",
 																		"After 3 years, the {@creature griffon} is fully grown and tame enough to be ridden as a mount."
 																	]
 																}
@@ -38944,7 +38944,7 @@
 													"id": "43d",
 													"page": 165,
 													"entries": [
-														"Arn will agree to meet Ogolai on neutral ground, but only if Kaniaka (see area S4) urges him to do so. Ogolai will agree to meet Arn on neutral ground, but only if the characters heal the wounded aarakocra at Wyrmdoom Crag (see {@area area W6|454|x}). Both chieftains intend to bring an entourage of goliath warriors with them to the meeting, and it takes some additional diplomacy\u2014and perhaps a Charisma ({@skill Persuasion}) check or two\u2014to convince them to keep their delegations small."
+														"Arn will agree to meet Ogolai on neutral ground, but only if Kaniaka (see {@area area S4|429|x}) urges him to do so. Ogolai will agree to meet Arn on neutral ground, but only if the characters heal the wounded aarakocra at Wyrmdoom Crag (see {@area area W6|454|x}). Both chieftains intend to bring an entourage of goliath warriors with them to the meeting, and it takes some additional diplomacy\u2014and perhaps a Charisma ({@skill Persuasion}) check or two\u2014to convince them to keep their delegations small."
 													]
 												},
 												{
@@ -40270,7 +40270,7 @@
 																"Fifteen crude stone pillars stand on this raised arena. The bleachers carved into the back wall are sheathed in ice, and at the top of the seating section are burnt torch stubs in sconces and a narrow tunnel."
 															]
 														},
-														"The goliaths of Wyrmdoom Crag gather here at least once a day to watch children or adults enjoying a game of goat-ball (see the \"Goat-Ball\" sidebar). If the characters endear themselves to the goliaths, four {@creature Goliath Warrior|IDRotF|goliath warriors} from {@area area W7|456|x} challenge them to a friendly goat-ball match. Characters who turn down the challenge are free to watch a game instead. The goliaths don't mind a little betting on the side.",
+														"The goliaths of Wyrmdoom Crag gather here at least once a day to watch children or adults enjoying a game of goat-ball (see the \"{@area Goat-Ball|447|x}\" sidebar). If the characters endear themselves to the goliaths, four {@creature Goliath Warrior|IDRotF|goliath warriors} from {@area area W7|456|x} challenge them to a friendly goat-ball match. Characters who turn down the challenge are free to watch a game instead. The goliaths don't mind a little betting on the side.",
 														"The narrow tunnel above and behind the bleachers leads down to {@area area W6|454|x}.",
 														{
 															"type": "inset",
@@ -40627,7 +40627,7 @@
 													"id": "469",
 													"page": 173,
 													"entries": [
-														"Duergar have {@sense darkvision} and don't need light to see; even so, most rooms are heated by stone braziers filled with glowing-hot coals, and such areas are dimly lit.",
+														"Duergar have {@sense darkvision} and don't need light to see; even so, most rooms are heated by stone braziers filled with glowing-hot coals, and such areas are {@quickref Vision and Light||2||dimly lit}.",
 														{
 															"type": "list",
 															"style": "list-hang-notitle",
@@ -42878,7 +42878,7 @@
 													"page": 174,
 													"entries": [
 														"The western door opens into a closet that Xardorok has converted into a shrine. A shelf embedded in the south wall holds a 2-foot-tall statuette of Deep Duerra made of chardalyn. It depicts a nude female duergar with no facial features and a spiked crown atop her bald head. Stacked on smaller shelves around the statuette are seven mind flayer skulls. A character can identify the depiction with a successful {@dc 20} Intelligence ({@skill Religion}) check. An indentation in the statuette's base holds the key that unlocks the iron trunk in Xardorok's bedchamber. The characters can find the key if someone lifts the statuette and looks underneath it.",
-														"Anyone other than Xardorok who touches the statuette of Deep Duerra must make a {@dc 16} Wisdom saving throw, taking 18 ({@dice 4d8}) psychic damage on a failed save, or half as much damage on a successful one. Along with the psychic damage comes a terrible sensation of having one's brain devoured by an illithid. Once this effect has occurred, the statuette can be handled safely. Anyone who keeps the chardalyn statuette on their person for more than 1 hour gains a random form of indefinite madness (see \"{@table indefinite madness||Madness}\" in the {@book Dungeon Master's Guide|DMG})."
+														"Anyone other than Xardorok who touches the statuette of Deep Duerra must make a {@dc 16} Wisdom saving throw, taking 18 ({@damage 4d8}) psychic damage on a failed save, or half as much damage on a successful one. Along with the psychic damage comes a terrible sensation of having one's brain devoured by an illithid. Once this effect has occurred, the statuette can be handled safely. Anyone who keeps the chardalyn statuette on their person for more than 1 hour gains a random form of indefinite madness (see \"{@table indefinite madness||Madness}\" in the {@book Dungeon Master's Guide|DMG})."
 													]
 												},
 												{
@@ -42888,7 +42888,7 @@
 													"page": 174,
 													"entries": [
 														"The iron trunk is bolted to the floor. A character using {@item thieves' tools|PHB} can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. A {@spell knock} spell or similar magic also opens the trunk.",
-														"The trunk contains Xardorok's personal possessions (see \"Treasure\" below), and it is trapped. If all its contents are removed, hidden springs raise the trunk's false bottom to rise slightly, at which point the stone visage above the bed opens its mouth and belches a cloud of poisonous gas large enough to fill the room. The gas hangs in the air for 10 minutes, then dissipates. Any creature that starts its turn in the cloud must make a {@dc 14} Constitution saving throw, taking 22 ({@dice 4d10}) poison damage on a failed save, or half as much damage on a successful one."
+														"The trunk contains Xardorok's personal possessions (see \"Treasure\" below), and it is trapped. If all its contents are removed, hidden springs raise the trunk's false bottom to rise slightly, at which point the stone visage above the bed opens its mouth and belches a cloud of poisonous gas large enough to fill the room. The gas hangs in the air for 10 minutes, then dissipates. Any creature that starts its turn in the cloud must make a {@dc 14} Constitution saving throw, taking 22 ({@damage 4d10}) poison damage on a failed save, or half as much damage on a successful one."
 													]
 												},
 												{
@@ -42971,7 +42971,7 @@
 													"id": "485",
 													"page": 176,
 													"entries": [
-														"Turning the iron winch on the west wall raises and lowers the portcullis between areas X1 and {@area X2|470|x}."
+														"Turning the iron winch on the west wall raises and lowers the portcullis between areas {@area X1|46d|x} and {@area X2|470|x}."
 													]
 												}
 											]
@@ -43293,7 +43293,7 @@
 											"id": "4a7",
 											"page": 179,
 											"entries": [
-												"Between two sets of double doors is a corridor with a dozen arrow slits along its walls. Four {@creature duergar} guards are stationed in the hallways to either side (two per location). In addition to their normal weapons, these duergar carry {@item Heavy Crossbow|PHB|heavy crossbows} ({@hit 2} to hit) that deal 5 ({@dice 1d10}) piercing damage on a hit.",
+												"Between two sets of double doors is a corridor with a dozen arrow slits along its walls. Four {@creature duergar} guards are stationed in the hallways to either side (two per location). In addition to their normal weapons, these duergar carry {@item Heavy Crossbow|PHB|heavy crossbows} ({@hit 2} to hit) that deal 5 ({@damage 1d10}) piercing damage on a hit.",
 												{
 													"type": "image",
 													"href": {
@@ -43374,7 +43374,7 @@
 														"This room contains braziers of glowing-hot coals in the northwest corner and the southwest corner. Loud mechanical noises come from behind the double door in the middle of the east wall."
 													]
 												},
-												"Unless they were drawn to area X19 by sounds of combat there, two {@creature duergar} stand against the west wall, watching the doors to area X22. These duergar have secretly pledged their loyalty to {@creature Grandolpha Muzgardt|IDRotF} (see \"{@area The Muzgardt Conspiracy|45e|x}\") and try to thwart Xardorok at every turn. They allow characters to pass through the room unmolested and are 50 percent likely to know Xardorok's current whereabouts."
+												"Unless they were drawn to area X19 by sounds of combat there, two {@creature duergar} stand against the west wall, watching the doors to area X22. These duergar have secretly pledged their loyalty to {@creature Grandolpha Muzgardt|IDRotF} (see \"{@area The Muzgardt Conspiracy|45e|x}\") and try to thwart Xardorok at every turn. They allow characters to pass through the room unmolested and are {@chance 50|50 percent} likely to know Xardorok's current whereabouts."
 											]
 										},
 										{
@@ -43407,7 +43407,7 @@
 											"id": "4b3",
 											"page": 180,
 											"entries": [
-												"A 15-foot-high, 10-foot-wide iron gate is set into a 20-foot-high, 15-foot-wide wall that separates {@area area X16|4a2|x} from area X24. The gate has a bulky padlock on its eastern side. The duergar forewoman (see area X25) carries the iron key to the padlock. A character with {@item thieves' tools|PHB} can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. The check is made with disadvantage if the character must reach through the gate from {@area area X16|4a2|x} to get at the lock. A {@spell knock} spell or similar magic also opens the padlock.",
+												"A 15-foot-high, 10-foot-wide iron gate is set into a 20-foot-high, 15-foot-wide wall that separates {@area area X16|4a2|x} from area X24. The gate has a bulky padlock on its eastern side. The duergar forewoman (see {@area area X25|4b7|x}) carries the iron key to the padlock. A character with {@item thieves' tools|PHB} can use an action to try to pick the lock, doing so with a successful {@dc 20} Dexterity check. The check is made with disadvantage if the character must reach through the gate from {@area area X16|4a2|x} to get at the lock. A {@spell knock} spell or similar magic also opens the padlock.",
 												"Any attempt to breach the gate alerts the guards atop the watchtowers in the forge (areas X24\u2013X26).",
 												{
 													"type": "image",
@@ -43448,7 +43448,7 @@
 													"id": "4b6",
 													"page": 181,
 													"entries": [
-														"Any creature that touches the forge for the first time on a turn or starts its turn in contact with the forge takes 10 ({@dice 3d6}) fire damage.",
+														"Any creature that touches the forge for the first time on a turn or starts its turn in contact with the forge takes 10 ({@damage 3d6}) fire damage.",
 														"Characters who get close enough to peer through the vents in the side of the forge can see that it contains a large, beating heart. A successful {@dc 15} Intelligence ({@skill Arcana}) check reveals that the heart belongs to a red dragon and is clearly kept alive by magic. The forge grants the heart {@quickref Cover||3||three-quarters cover}. The heart is a Large object with AC 13, 27 hit points, vulnerability to cold damage, and immunity to fire and psychic damage. The heart stops beating when reduced to 0 hit points, rendering the forge inoperable."
 													]
 												},
@@ -43559,8 +43559,8 @@
 													"id": "4c2",
 													"page": 183,
 													"entries": [
-														"Xardorok deals an extra 5 ({@dice 1d10}) psychic damage to any creature he hits with a weapon attack, and he regains a number of hit points equal to the amount of psychic damage dealt.",
-														"A character who succeeds on a {@dc 20} Intelligence ({@skill Religion}) check recognizes the statue as a depiction of Deep Duerra (see the \"Deep Duerra\" sidebar). Dwarves have advantage on this check. The flame rising from the statue's head symbolizes Deep Duerra's destructive, all-consuming mind. If a creature uses an action to extinguish this fire, Xardorok loses his Psychic Conquest trait.",
+														"Xardorok deals an extra 5 ({@damage 1d10}) psychic damage to any creature he hits with a weapon attack, and he regains a number of hit points equal to the amount of psychic damage dealt.",
+														"A character who succeeds on a {@dc 20} Intelligence ({@skill Religion}) check recognizes the statue as a depiction of Deep Duerra (see the \"{@area Deep Duerra|4c1|x}\" sidebar). Dwarves have advantage on this check. The flame rising from the statue's head symbolizes Deep Duerra's destructive, all-consuming mind. If a creature uses an action to extinguish this fire, Xardorok loses his Psychic Conquest trait.",
 														"The creature chained to the statue's base is a {@creature mind flayer} with 9 hit points and no armor (AC 11). Klondorn, the duergar priest (see {@area area X31|4c8|x}), has amputated its face-tentacles and removed the part of its brain that enables the mind flayer to use its psionic powers. Consequently, it has no innate spellcasting abilities and no effective attacks. It retains its Magic Resistance and its telepathy, however. Its challenge rating is 0 (0 XP).",
 														"The mind flayer doesn't expect sympathy from the characters and shies away from them. If the characters question it, the mind flayer shares the following information with one of them telepathically:",
 														{
@@ -43677,7 +43677,7 @@
 														"Two sets of double doors frame a short corridor. Bolted to the walls are a dozen black boxes, each one measuring eight feet tall and one foot wide, that give off a low hum."
 													]
 												},
-												"Operating a lever in {@area area X36|4d9|x} deactivates the trap in this hall, which can't be disabled by any other means. Any creature that enters the hall for the first time on a turn or starts its turn in the hall is struck by bolts of lightning that leap from the boxes and must make a {@dc 15} Dexterity saving throw, taking 18 ({@dice 4d8}) lightning damage on a failed save, or half as much damage on a successful one."
+												"Operating a lever in {@area area X36|4d9|x} deactivates the trap in this hall, which can't be disabled by any other means. Any creature that enters the hall for the first time on a turn or starts its turn in the hall is struck by bolts of lightning that leap from the boxes and must make a {@dc 15} Dexterity saving throw, taking 18 ({@damage 4d8}) lightning damage on a failed save, or half as much damage on a successful one."
 											]
 										},
 										{
@@ -43739,7 +43739,7 @@
 													"id": "4d4",
 													"page": 184,
 													"entries": [
-														"The closed, upright sarcophagi are iron maidens. The room contains ten of these devices, each one with spikes lining the interior of its lid. A Small or Medium creature shackled inside an iron maiden takes 11 ({@dice 2d10}) piercing damage when the lid snaps shut. The creature takes this damage again at the start of each of its turns until it is released. A creature can use an action to try to break out of an iron maiden, doing so with a successful {@dc 20} Strength check."
+														"The closed, upright sarcophagi are iron maidens. The room contains ten of these devices, each one with spikes lining the interior of its lid. A Small or Medium creature shackled inside an iron maiden takes 11 ({@damage 2d10}) piercing damage when the lid snaps shut. The creature takes this damage again at the start of each of its turns until it is released. A creature can use an action to try to break out of an iron maiden, doing so with a successful {@dc 20} Strength check."
 													]
 												},
 												{
@@ -44525,7 +44525,7 @@
 														"Unrecognizable figures in cold weather clothing advance until they form a line twenty feet away from you. Each one clutches a {@item handaxe|PHB} threateningly. One of them points a gloved finger at you and shouts, \"Kill that one first!\""
 													]
 												},
-												"The character is singled out by {@dice 1d4 + 2} {@creature Commoner||commoners} who have become corrupted by the chardalyn dragon's Malevolent Presence. Each one wields a {@item handaxe|PHB} that deals 3 ({@dice 1d6}) slashing damage on a hit. These townsfolk act on the same initiative count.",
+												"The character is singled out by {@dice 1d4 + 2} {@creature Commoner||commoners} who have become corrupted by the chardalyn dragon's Malevolent Presence. Each one wields a {@item handaxe|PHB} that deals 3 ({@damage 1d6}) slashing damage on a hit. These townsfolk act on the same initiative count.",
 												"Rather than make saving throws for the commoners to end the effect of the dragon's Malevolent Presence on them, roll a {@dice d6} at the end of each of their turns. On a 6, the townsfolk regain their senses and cease to be hostile as the dragon's hold over them ends."
 											]
 										},
@@ -48361,7 +48361,7 @@
 													"id": "559",
 													"page": 204,
 													"entries": [
-														"The stairs, which descend 90 feet to {@area area G10|564|x}, are slippery. The slippery ice is {@quickref difficult terrain||3}. When a creature moves on these stairs for the first time on a turn, it must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check or fall {@condition prone}. If the check fails by 5 or more, the creature also tumbles 10 feet down the stairs and takes 3 ({@dice 1d6}) bludgeoning damage."
+														"The stairs, which descend 90 feet to {@area area G10|564|x}, are slippery. The slippery ice is {@quickref difficult terrain||3}. When a creature moves on these stairs for the first time on a turn, it must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check or fall {@condition prone}. If the check fails by 5 or more, the creature also tumbles 10 feet down the stairs and takes 3 ({@damage 1d6}) bludgeoning damage."
 													]
 												}
 											]
@@ -48380,7 +48380,7 @@
 													]
 												},
 												"The throne belonged to Vassavicken, the frost giant queen who originally occupied Grimskalle.",
-												"Auril has transformed seven of the icicles that cling to the ceiling into creatures that resemble piercers. They use the {@creature piercer} stat block, have immunity to cold damage, and deal 10 ({@dice 3d6}) piercing damage plus 10 ({@dice 3d6}) cold damage on a hit.",
+												"Auril has transformed seven of the icicles that cling to the ceiling into creatures that resemble piercers. They use the {@creature piercer} stat block, have immunity to cold damage, and deal 10 ({@damage 3d6}) piercing damage plus 10 ({@damage 3d6}) cold damage on a hit.",
 												{
 													"type": "entries",
 													"name": "Stairs Down",
@@ -48451,7 +48451,7 @@
 													]
 												},
 												"If Auril is home, so is her white {@creature roc}, Iskra. During the day, the roc sleeps in its nest. Shortly before midnight, the roc takes to the sky with the Frostmaiden on its back and doesn't return to the fortress until a few hours before sunrise. Without the roc to carry her around Icewind Dale, Auril can't cast her nightly spell, thus bringing an end to the everlasting winter.",
-												"The roc is too big to enter the fortress. If it takes damage from foes it can't reach, it gets clear of the fortress and climbs to a height that puts it outside the range of its enemies. If the roc grapples a foe, it heads toward open water with its prize; once there, it drops the {@condition grappled} creature into the water from a height of at least 200 feet. In addition to taking {@dice 20d6} bludgeoning damage from the fall, the victim must also contend with the {@hazard frigid water} (see \"{@area Frigid Water|023|x}\").",
+												"The roc is too big to enter the fortress. If it takes damage from foes it can't reach, it gets clear of the fortress and climbs to a height that puts it outside the range of its enemies. If the roc grapples a foe, it heads toward open water with its prize; once there, it drops the {@condition grappled} creature into the water from a height of at least 200 feet. In addition to taking {@damage 20d6} bludgeoning damage from the fall, the victim must also contend with the {@hazard frigid water} (see \"{@area Frigid Water|023|x}\").",
 												{
 													"type": "entries",
 													"name": "Treasure",
@@ -48511,7 +48511,7 @@
 													"id": "567",
 													"page": 206,
 													"entries": [
-														"From the ceiling to the floor, the stairs that lead up to {@area area G6|557|x} are enclosed by thick, 9-foot-high railings of sculpted ice. The stairs, like the floor, are {@quickref difficult terrain||3}. When a creature moves on these stairs for the first time on a turn, it must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check or fall {@condition prone}. If the check fails by 5 or more, the creature also tumbles 10 feet down the stairs and takes 3 ({@dice 1d6}) bludgeoning damage."
+														"From the ceiling to the floor, the stairs that lead up to {@area area G6|557|x} are enclosed by thick, 9-foot-high railings of sculpted ice. The stairs, like the floor, are {@quickref difficult terrain||3}. When a creature moves on these stairs for the first time on a turn, it must succeed on a {@dc 10} Dexterity ({@skill Acrobatics}) check or fall {@condition prone}. If the check fails by 5 or more, the creature also tumbles 10 feet down the stairs and takes 3 ({@damage 1d6}) bludgeoning damage."
 													]
 												}
 											]
@@ -48589,7 +48589,7 @@
 													"id": "56f",
 													"page": 207,
 													"entries": [
-														"A character can reach Vassavicken's corpse by chipping away the ice that encases her, but Thrym will not stand for such an act of defilement. If enough ice is chipped away or melted to expose any portion of Vassavicken's corpse to the air, Thrym's visage opens its mouth and breathes a cloud of magical cold energy that fills the entire room, sealing Vassavicken's corpse in ice once more. Any creature in the room when Thrym breathes must succeed on a {@dc 16} Constitution saving throw, taking 44 ({@dice 8d10}) cold damage on a failed save, or half as much damage on a successful one. Thrym's visage is impervious to damage from spells and weapons."
+														"A character can reach Vassavicken's corpse by chipping away the ice that encases her, but Thrym will not stand for such an act of defilement. If enough ice is chipped away or melted to expose any portion of Vassavicken's corpse to the air, Thrym's visage opens its mouth and breathes a cloud of magical cold energy that fills the entire room, sealing Vassavicken's corpse in ice once more. Any creature in the room when Thrym breathes must succeed on a {@dc 16} Constitution saving throw, taking 44 ({@damage 8d10}) cold damage on a failed save, or half as much damage on a successful one. Thrym's visage is impervious to damage from spells and weapons."
 													]
 												},
 												{
@@ -48935,7 +48935,7 @@
 													"type": "insetReadaloud",
 													"id": "58f",
 													"entries": [
-														"Arranged about this room are three tablets of ice, each ten feet tall, seven feet wide, and one foot thick. They sit upright in stands that are also carved from ice. Script has been chiseled into the surface of each tablet. Another door stands in the middle of the far wall."
+														"Arranged about this room are four tablets of ice, each ten feet tall, seven feet wide, and one foot thick. They sit upright in stands that are also carved from ice. Script has been chiseled into the surface of each tablet. Another door stands in the middle of the far wall."
 													]
 												},
 												"The inscriptions on the four ice tablets, in Common, spell out the tenets of Auril's faith:",
@@ -49097,7 +49097,7 @@
 							"id": "59b",
 							"page": 215,
 							"entries": [
-								"This chapter focuses on the characters' exploration of the ice caves. There's a good chance that {@creature Vellynne Harpell|IDRotF} is present as well, serving as an NPC guide. If she died earlier in the adventure, the characters can use {@item Professor Skant|IDRotF} as a substitute guide, assuming they retrieved Vellynne's {@i professor orb} from Auril's island in {@area chapter 5|538|x}. If neither Vellynne nor Professor Skant are around, you can furnish another NPC with the information needed to reach the Caves of Hunger. Likely candidates include {@creature Hengar Aesnvaard|IDRotF} (see \"Elk Tribe Escort\" below) and {@creature Dzaan's simulacrum|IDRotF} (see {@area appendix C|6fc|x}).",
+								"This chapter focuses on the characters' exploration of the ice caves. There's a good chance that {@creature Vellynne Harpell|IDRotF} is present as well, serving as an NPC guide. If she died earlier in the adventure, the characters can use {@item Professor Skant|IDRotF} as a substitute guide, assuming they retrieved Vellynne's {@i professor orb} from Auril's island in {@area chapter 5|538|x}. If neither Vellynne nor Professor Skant are around, you can furnish another NPC with the information needed to reach the Caves of Hunger. Likely candidates include {@creature Hengar Aesnvaard|IDRotF} (see \"{@area Elk Tribe Escort|5a0|x}\" below) and {@creature Dzaan's simulacrum|IDRotF} (see {@area appendix C|6fc|x}).",
 								{
 									"type": "entries",
 									"name": "Character Advancement",
@@ -54050,7 +54050,7 @@
 													]
 												},
 												"Seven {@creature Ice Mephit||ice mephits} created by Auril cling to the ceiling, their wings wrapped tightly around their bodies so that they are easily mistaken for icicles. Characters who have passive Wisdom ({@skill Perception}) scores of 13 or higher can distinguish the mephits from the scores of real icicles that festoon the ceiling.",
-												"The ice mephits are tasked with guarding the cave but do not enter melee combat willingly. An ice mephit's preferred tactic is to use its action to fly next to an icicle and break it off, causing it to fall on an enemy below. Any creature standing under a falling icicle must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@dice 2d6}) piercing damage from it.",
+												"The ice mephits are tasked with guarding the cave but do not enter melee combat willingly. An ice mephit's preferred tactic is to use its action to fly next to an icicle and break it off, causing it to fall on an enemy below. Any creature standing under a falling icicle must succeed on a {@dc 12} Dexterity saving throw or take 7 ({@damage 2d6}) piercing damage from it.",
 												{
 													"type": "entries",
 													"name": "Tekeli-li",
@@ -54092,7 +54092,7 @@
 													"id": "5c1",
 													"page": 220,
 													"entries": [
-														"The skeleton is the remains of a Netherese priest. It wears a silver {@item holy symbol|PHB} shaped like a four-pointed star (25 gp). A successful {@dc 15} Intelligence ({@skill History}) check identifies it as a holy symbol of Mystryl (see the \"Mystryl\" sidebar)."
+														"The skeleton is the remains of a Netherese priest. It wears a silver {@item holy symbol|PHB} shaped like a four-pointed star (25 gp). A successful {@dc 15} Intelligence ({@skill History}) check identifies it as a holy symbol of Mystryl (see the \"{@area Mystryl|5c4|x}\" sidebar)."
 													]
 												}
 											]
@@ -54173,7 +54173,7 @@
 													]
 												},
 												"Iron golems were used as sentries throughout Ythryn. This head is all that remains of a golem that was decapitated when the city crashed. It has been separated from the city and its body ever since. The potent magic used in the golem's construction has kept the head functional.",
-												"The head can't attack or use its Poison Breath in this state, nor can it speak. It can communicate by blinking the lights in its eyes\u2014one blink for no, two blinks for yes, three blinks for \"I don't know.\" It understands Elvish and Loross (see the \"Loross: The Netherese Tongue\" sidebar). If the characters know none of these languages, Professor Skant can communicate with the golem in Loross on their behalf.",
+												"The head can't attack or use its Poison Breath in this state, nor can it speak. It can communicate by blinking the lights in its eyes\u2014one blink for no, two blinks for yes, three blinks for \"I don't know.\" It understands Elvish and Loross (see the \"{@area Loross: The Netherese Tongue|5ca|x}\" sidebar). If the characters know none of these languages, Professor Skant can communicate with the golem in Loross on their behalf.",
 												"Here are examples of the questions the party might ask, and the golem's responses:",
 												{
 													"type": "list",
@@ -54604,7 +54604,7 @@
 														"This enormous cave has glassy walls and a smooth, domed ceiling forty feet overhead. The cavern contains two large pools, both of which have steam rising from them."
 													]
 												},
-												"Each pool is 15 feet deep. Submerged in the northern pool is a full-grown {@creature remorhaz} coiled around a cluster of eight remorhaz eggs, which look like oversized snowballs from a distance (see area H23 for more information about remorhaz eggs). A {@creature young remorhaz} is submerged in the southern pool and eagerly joins any battle involving its mother. The remorhazes' {@sense tremorsense|MM} alerts them to the presence of intruders.",
+												"Each pool is 15 feet deep. Submerged in the northern pool is a full-grown {@creature remorhaz} coiled around a cluster of eight remorhaz eggs, which look like oversized snowballs from a distance (see {@area area H23|5f0|x} for more information about remorhaz eggs). A {@creature young remorhaz} is submerged in the southern pool and eagerly joins any battle involving its mother. The remorhazes' {@sense tremorsense|MM} alerts them to the presence of intruders.",
 												"The remorhazes' bodies heat the pools, causing steam to rise from them. The water is not hot enough to deal damage. Without the body heat of a remorhaz to keep the water warm, a pool's surface freezes over in 1 hour. After 24 hours, the pool is frozen solid."
 											]
 										},
@@ -54657,7 +54657,7 @@
 														"Clinging to the thirty-foot-high ceiling of this cavern is a forest of icicles, some of which have grown to a length of five feet or more. Embedded in the south wall is a cylindrical, domed building made of seamless black stone and decorated with faintly glowing constellations. Rime-covered statues of human wizards stand in front of this building, gazing outward from atop three-foot-high stone pedestals. The building and statues are raised by a five-foot-high, curved stone platform enclosed by a low wall, with stone steps leading up to it."
 													]
 												},
-												"See area H28 for a description of the stone building's interior. The constellations on the building's outside wall shed {@quickref Vision and Light||2||dim light} out to a range of 15 feet\u2014just far enough to backlight the frost-covered statues that encircle it.",
+												"See {@area area H28|5fe|x} for a description of the stone building's interior. The constellations on the building's outside wall shed {@quickref Vision and Light||2||dim light} out to a range of 15 feet\u2014just far enough to backlight the frost-covered statues that encircle it.",
 												{
 													"type": "entries",
 													"name": "Statues",
@@ -54665,7 +54665,7 @@
 													"page": 226,
 													"entries": [
 														"{@item Professor Skant|IDRotF} can ascertain that the statues were sculpted by magic and that, given their costuming, they depict Netherese wizards. A character can do the same with a successful {@dc 15} Intelligence ({@skill History}) check.",
-														"Hiding behind the two westernmost statues are two male {@creature Drow Elite Warrior||drow elite warriors} named Meldirn and Tlaknar. They cast {@spell faerie fire} spells on intruders before attacking with their {@item Hand Crossbow|PHB|hand crossbows}. They are soon joined by Yilsebek, the {@creature drow mage} in area H28, who tries to engulf as many enemies as possible with his {@spell cloudkill} spell. For more information about the drow and why they're here, see area H28.",
+														"Hiding behind the two westernmost statues are two male {@creature Drow Elite Warrior||drow elite warriors} named Meldirn and Tlaknar. They cast {@spell faerie fire} spells on intruders before attacking with their {@item Hand Crossbow|PHB|hand crossbows}. They are soon joined by Yilsebek, the {@creature drow mage} in area H28, who tries to engulf as many enemies as possible with his {@spell cloudkill} spell. For more information about the drow and why they're here, see {@area area H28|5fe|x}.",
 														"If there are too many foes for the drow to deal with on their own, Yilsebek tries to summon a {@creature shadow demon} to assist. If defeat is inevitable, Yilsebek casts {@spell fly} on himself, heads up the ice slide toward {@area area H24|5f5|x}, and flees back to the Underdark through the remorhaz tunnels, leaving Meldirn and Tlaknar to fend for themselves."
 													]
 												}
@@ -54714,7 +54714,7 @@
 													]
 												},
 												"Frost-covered stone steps descend from the stone platform to the icy floor in the cavern's northernmost section, as shown on {@area map 6.1|71f|x}.",
-												"Auril the Frostmaiden has transformed ten of the icicles that cling to the ceiling into creatures resembling piercers. They use the {@creature piercer} stat block, have immunity to cold damage, and deal 10 ({@dice 3d6}) piercing damage plus 10 ({@dice 3d6}) cold damage on a hit. The drow in areas H27 and H28 are aware of the {@creature Ice Piercer|IDRotF|ice piercers}, having seen them creep along the ceiling, and do their best to avoid them."
+												"Auril the Frostmaiden has transformed ten of the icicles that cling to the ceiling into creatures resembling piercers. They use the {@creature piercer} stat block, have immunity to cold damage, and deal 10 ({@damage 3d6}) piercing damage plus 10 ({@damage 3d6}) cold damage on a hit. The drow in areas H27 and H28 are aware of the {@creature Ice Piercer|IDRotF|ice piercers}, having seen them creep along the ceiling, and do their best to avoid them."
 											]
 										},
 										{
@@ -54773,7 +54773,7 @@
 													]
 												},
 												"Something beyond mortal comprehension exists partially inside the wall of ice and partially within some distant, horrific demiplane. As this otherworldly entity peers into the cavern, visitors risk losing their sanity to its influence.",
-												"Any creature that comes within 20 feet of the wall of ice is targeted by a {@spell dominate monster} spell (save {@dc 15}). The entity can concentrate on up to ten such spells at once. Any creature that successfully saves against the spell resists it and can't be targeted by this effect again. On a failed save, the creature stands perfectly still and does nothing while the alien entity probes its mind for 1 hour. If a creature remains under the spell's effect for the full duration, it must make a {@dc 15} Intelligence saving throw at the end of the hour, taking 44 ({@dice 8d10}) psychic damage on a failed save, or half as much damage on a successful one. Whether the save succeeds or fails, a creature subjected to the hour-long probe also gains a randomly determined form of long-term madness, determined by rolling on the {@table long-term madness||Long-Term Madness table} in the {@book Dungeon Master's Guide|DMG}.",
+												"Any creature that comes within 20 feet of the wall of ice is targeted by a {@spell dominate monster} spell (save {@dc 15}). The entity can concentrate on up to ten such spells at once. Any creature that successfully saves against the spell resists it and can't be targeted by this effect again. On a failed save, the creature stands perfectly still and does nothing while the alien entity probes its mind for 1 hour. If a creature remains under the spell's effect for the full duration, it must make a {@dc 15} Intelligence saving throw at the end of the hour, taking 44 ({@damage 8d10}) psychic damage on a failed save, or half as much damage on a successful one. Whether the save succeeds or fails, a creature subjected to the hour-long probe also gains a randomly determined form of long-term madness, determined by rolling on the {@table long-term madness||Long-Term Madness table} in the {@book Dungeon Master's Guide|DMG}.",
 												"The ice wall has AC 13, vulnerability to fire damage, and immunity to cold, poison, and psychic damage. If the wall takes 50 points of damage or more, large cracks form along its surface, and the alien entity withdraws into its distant demiplane, never to return. As it withdraws, its {@spell dominate monster} spells end."
 											]
 										},
@@ -54831,7 +54831,7 @@
 													"id": "610",
 													"page": 227,
 													"entries": [
-														"The mummy's golden mask (750 gp) is a Netherese art object."
+														"The mummy's {@item Painted gold war mask||golden mask} (750 gp) is a Netherese art object."
 													]
 												}
 											]
@@ -55074,7 +55074,7 @@
 							"id": "621",
 							"page": 231,
 							"entries": [
-								"Before running your first game session in the necropolis, review the \"Iriolarthas the Demilich\" and \"The Fall of Ythryn\" sections below, as well as the \"Dealing with the Arcane Brotherhood\" and \"Auril's Wrath\" sections at the end of the chapter.",
+								"Before running your first game session in the necropolis, review the \"Iriolarthas the Demilich\" and \"The Fall of Ythryn\" sections below, as well as the \"{@area Dealing with the Arcane Brotherhood|6d7|x}\" and \"{@area Auril's Wrath|6df|x}\" sections at the end of the chapter.",
 								{
 									"type": "entries",
 									"name": "Character Advancement",
@@ -56010,7 +56010,7 @@
 												],
 												[
 													"15",
-													"A {@item driftglobe} (or another common magic item of your choice)"
+													"A {@item driftglobe} (or another {@filter common magic item|items|rarity=common} of your choice)"
 												],
 												[
 													"16\u201320",
@@ -56214,7 +56214,7 @@
 													"id": "639",
 													"page": 238,
 													"entries": [
-														"The first time a creature steps onto the playing field, a dome of crackling electricity encloses the entire stadium. Nothing can physically pass through this barrier, which is immune to all damage and can't be dispelled by {@spell dispel magic}. The barrier also extends into the Ethereal Plane, blocking ethereal travel. Any creature that touches the barrier for the first time on a turn takes 40 ({@dice 9d8}) lightning damage. When the barrier appears, read:",
+														"The first time a creature steps onto the playing field, a dome of crackling electricity encloses the entire stadium. Nothing can physically pass through this barrier, which is immune to all damage and can't be dispelled by {@spell dispel magic}. The barrier also extends into the Ethereal Plane, blocking ethereal travel. Any creature that touches the barrier for the first time on a turn takes 40 ({@damage 9d8}) lightning damage. When the barrier appears, read:",
 														{
 															"type": "insetReadaloud",
 															"id": "63a",
@@ -56234,7 +56234,7 @@
 													"id": "63b",
 													"page": 238,
 													"entries": [
-														"The trophy can't be removed from its pedestal until it is won. If a creature tries to move the trophy before then, the pedestal discharges a bolt of lightning that deals 18 ({@dice 4d8}) lightning damage to the creature. The trophy cup is made from mithral embedded with three blue spinel gemstones and is worth 1,800 gp. While carried by a member of the winning team, it functions as a {@item stone of good luck}.",
+														"The trophy can't be removed from its pedestal until it is won. If a creature tries to move the trophy before then, the pedestal discharges a bolt of lightning that deals 18 ({@damage 4d8}) lightning damage to the creature. The trophy cup is made from mithral embedded with three blue spinel gemstones and is worth 1,800 gp. While carried by a member of the winning team, it functions as a {@item stone of good luck}.",
 														{
 															"type": "inset",
 															"name": "Chain Lightning",
@@ -56242,7 +56242,7 @@
 															"page": 238,
 															"entries": [
 																"Chain Lightning is a game in which two teams of six players compete against each other. To win, a team must eliminate the other team's players by hitting them with a 3-inch-diameter iron ball. A player struck by the thrown ball is eliminated and teleported to the sidelines. The game ends when all of one team's players have been eliminated.",
-																"When the game begins, an iron ball magically appears in a random location on the arena floor roughly equidistant from the two teams. The ball is a simple ranged weapon with the finesse and thrown properties. Its range is 120 feet, and it deals {@dice 1d4} bludgeoning damage on a hit.",
+																"When the game begins, an iron ball magically appears in a random location on the arena floor roughly equidistant from the two teams. The ball is a simple ranged weapon with the finesse and thrown properties. Its range is 120 feet, and it deals {@damage 1d4} bludgeoning damage on a hit.",
 																"To simulate a game of Chain Lightning, follow these steps:",
 																{
 																	"type": "entries",
@@ -56264,7 +56264,7 @@
 																			"type": "list",
 																			"items": [
 																				"Hurling the ball between the tines of an electrified mast requires a successful ranged attack roll against AC 15. If this attack hits, the ball becomes electrically charged as it passes between the tines. Repeat step 1 to determine which team gets custody of the electrically charged ball.",
-																				"If the ball is thrown at a player on defense and it hits, the player struck by the ball is eliminated. If the ball is electrically charged when it hits, it deals an additional 3 ({@dice 1d6}) lightning damage to the eliminated player, and an arc of lightning shoots from the ball and automatically hits another randomly determined player on the same team. This second player takes 3 ({@dice 1d6}) lightning damage and is also eliminated. If the ball is thrown at a player and it misses, it loses its electrical charge if it has one. Repeat step 1 to determine which team gets custody of the ball."
+																				"If the ball is thrown at a player on defense and it hits, the player struck by the ball is eliminated. If the ball is electrically charged when it hits, it deals an additional 3 ({@damage 1d6}) lightning damage to the eliminated player, and an arc of lightning shoots from the ball and automatically hits another randomly determined player on the same team. This second player takes 3 ({@damage 1d6}) lightning damage and is also eliminated. If the ball is thrown at a player and it misses, it loses its electrical charge if it has one. Repeat step 1 to determine which team gets custody of the ball."
 																			]
 																		}
 																	]
@@ -56517,7 +56517,7 @@
 																],
 																[
 																	"5",
-																	"Charm of the Evoker. This charm allows you to cast the {@spell dancing lights} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, sparks explode all around you. These sparks deal 5 ({@dice 2d4}) lightning damage to each creature within 20 feet of you."
+																	"Charm of the Evoker. This charm allows you to cast the {@spell dancing lights} cantrip as an action at will. After 24 hours, this charm vanishes from you. Secret Effect: When this charm vanishes from you, sparks explode all around you. These sparks deal 5 ({@damage 2d4}) lightning damage to each creature within 20 feet of you."
 																],
 																[
 																	"6",
@@ -56669,7 +56669,7 @@
 													"id": "663",
 													"page": 243,
 													"entries": [
-														"The stone plinth upon which the orb rests is engraved with instructions written in Draconic: \"Ask and we shall find.\" To use the orb, one must place one's hands on it and speak the name of an object or a person. If the target exists on the same plane of existence as the orb, the character touching the orb experiences a vivid vision of the target's location and knows how far away it is and in what direction. Such insight, however, comes with a risk: a creature that receives a vision must make a {@dc 20} Constitution saving throw. On a failed save, the creature takes 10 ({@dice 3d6}) piercing damage as one of its eyes is magically plucked from its socket and teleported inside the orb (see \"{@book Injuries|DMG|9|Injuries}\" in the {@book Dungeon Master's Guide|DMG} for rules on losing an eye).",
+														"The stone plinth upon which the orb rests is engraved with instructions written in Draconic: \"Ask and we shall find.\" To use the orb, one must place one's hands on it and speak the name of an object or a person. If the target exists on the same plane of existence as the orb, the character touching the orb experiences a vivid vision of the target's location and knows how far away it is and in what direction. Such insight, however, comes with a risk: a creature that receives a vision must make a {@dc 20} Constitution saving throw. On a failed save, the creature takes 10 ({@damage 3d6}) piercing damage as one of its eyes is magically plucked from its socket and teleported inside the orb (see \"{@book Injuries|DMG|9|Injuries}\" in the {@book Dungeon Master's Guide|DMG} for rules on losing an eye).",
 														"If asked for the whereabouts of the missing wall engraving needed to complete the Rite of the Arcane Octad (see \"{@area Rite of the Arcane Octad|62c|x}\"), the orb provides a vision of where it fell inside the observatory ({@area area Y15|66d|x}). The orb is magically anchored to this chamber and cannot be removed or destroyed. The only limit to how many times it can be used is how many eyeballs the party has remaining."
 													]
 												}
@@ -56854,7 +56854,7 @@
 																],
 																[
 																	"3",
-																	"A {@creature Chimeric Baboon|IDRotF|baboon} with a bite attack that deals an extra 3 ({@dice 1d6}) poison damage on a hit"
+																	"A {@creature Chimeric Baboon|IDRotF|baboon} with a bite attack that deals an extra 3 ({@damage 1d6}) poison damage on a hit"
 																],
 																[
 																	"4",
@@ -58033,7 +58033,7 @@
 														"Chamber music washes over you as you enter this ballroom. In contrast to the desolate, frozen ruins outside, a dozen people mill around in here, dressed in flowing silk garments and holding colorful hand masks and feathered fans. Noble courtiers laugh and gossip as servants move among them, offering sugared treats on silver platters."
 													]
 												},
-												"The music, people, food, decor, and warmth are illusions with which the characters can interact (see \"Joining the Ball\" below). The scene can be ended with a successful {@spell dispel magic} spell ({@dc 19}). If the illusory ball is dispelled, the room's true contents are revealed:",
+												"The music, people, food, decor, and warmth are illusions with which the characters can interact (see \"{@area Joining the Ball|683|x}\" below). The scene can be ended with a successful {@spell dispel magic} spell ({@dc 19}). If the illusory ball is dispelled, the room's true contents are revealed:",
 												{
 													"type": "insetReadaloud",
 													"id": "682",
@@ -58266,7 +58266,7 @@
 														"You ascend into an oval hall glittering with frost. Carvings decorate the walls, and long icicles hang from the ceiling. A ten-foot-radius dome of translucent ice encloses the area around the shaft from which you emerge. At the far end of the hall, two blade-shaped patches of pitch darkness hover in the air to either side of a double door. A glowing green crystal roughly the size of a human fist is set into the arch above the doorway."
 													]
 												},
-												"A hemispherical wall of force, its outside coated with a thin layer of ice, covers the shaft leading down to area Y19j. This barrier was created by a {@spell wall of force} spell and is maintained by the glowing green crystal set above the doorway (see \"Green Crystal\" below). As long as this crystal is glowing, the wall of force can't be dispelled.",
+												"A hemispherical wall of force, its outside coated with a thin layer of ice, covers the shaft leading down to area Y19j. This barrier was created by a {@spell wall of force} spell and is maintained by the glowing green crystal set above the doorway (see \"{@area Green Crystal|69a|x}\" below). As long as this crystal is glowing, the wall of force can't be dispelled.",
 												"Two {@creature living blade of disaster|IDRotF|living blades of disaster} (see {@area appendix C|6fc|x}) guard the double door that blocks the way to area Y19l. The blades attack intruders that move in range of their {@sense blindsight} (30 feet), and the blades can pass right through the wall of force.",
 												{
 													"type": "entries",
@@ -58392,7 +58392,7 @@
 													]
 												},
 												"This chamber was built to house unstable magic items during experimentation, but it couldn't contain the artifact that Iriolarthas and his apprentices retrieved from the bottom of the Sea of Moving Ice. During a routine examination, the spindle briefly became active, dispelled magical effects throughout Ythryn, and caused the city to plunge into the Reghed Glacier. The spindle is now dormant but can be reactivated to wreak havoc on the Weave.",
-												"The spindle is immune to all damage and is unaffected by any magic in existence today. It can't be moved from this location. If it is targeted by a spell of 5th level or higher, an explosion of magical energy blasts from it: all magic items and magical effects within a three-mile radius (including those within the spire) are suppressed for 24 hours, and spellcasters are drained of any unexpended spell slots. Living spells, constructs, and other magically created creatures are unaffected. The pulse of energy suppresses magical traps throughout the city and causes the floating chamber above Skydock Spire ({@area area Y28|6cd|x}) to crash into to the ground, pulverizing it and dealing 99 ({@dice 18d10}) bludgeoning damage to each creature inside it.",
+												"The spindle is immune to all damage and is unaffected by any magic in existence today. It can't be moved from this location. If it is targeted by a spell of 5th level or higher, an explosion of magical energy blasts from it: all magic items and magical effects within a three-mile radius (including those within the spire) are suppressed for 24 hours, and spellcasters are drained of any unexpended spell slots. Living spells, constructs, and other magically created creatures are unaffected. The pulse of energy suppresses magical traps throughout the city and causes the floating chamber above Skydock Spire ({@area area Y28|6cd|x}) to crash into to the ground, pulverizing it and dealing 99 ({@damage 18d10}) bludgeoning damage to each creature inside it.",
 												{
 													"type": "image",
 													"href": {
@@ -58474,7 +58474,7 @@
 													]
 												},
 												"Have the players roll initiative for their characters, and roll initiative for all the other creatures present.",
-												"See the \"Iriolarthas the Demilich\" section at the start of the chapter for information about the demilich. Iriolarthas attacks anyone who takes its {@item staff of power} or spellbook from atop the tables (see \"Treasure\" below). The nothics defend the demilich and themselves.",
+												"See the \"{@area Iriolarthas the Demilich|623|x}\" section at the start of the chapter for information about the demilich. Iriolarthas attacks anyone who takes its {@item staff of power} or spellbook from atop the tables (see \"Treasure\" below). The nothics defend the demilich and themselves.",
 												"The shadowy, groaning rectangle on the north wall is a {@creature living demiplane|IDRotF} (see {@area appendix C|6fc|x}) that was created when Iriolarthas escaped Ythryn's fall. It moves toward the nearest intruder with the intent of trapping that creature into its extradimensional chamber. Anyone who is cast into this chamber must deal with five hostile creatures already trapped inside it: three {@creature galvan magen|IDRotF} (see {@area appendix C|75c|x}) and two {@creature Flesh Golem||flesh golems}. As the golems attack new arrivals, the magen use their Shocking Touch and Static Discharge actions to heal the golems' wounds.",
 												"The sunken library in the middle of the study has shelves lining its 10-foot-high walls and a ladder that can be pushed along a circular track to reach every shelf. Among the books and scrolls kept here is a bundle of parchment maps and schematics detailing aspects of Ythryn. Characters who study these papers for at least 1 hour learn the following facts:",
 												{
@@ -58562,7 +58562,7 @@
 														"A sixty-foot-tall obelisk of black stone, its surface covered in arcane runes, projects from the ground. A thin crack has formed on one side, stretching from the obelisk's base to its middle."
 													]
 												},
-												"Before Ythryn crashed, Iriolarthas relied on this obelisk as a precautionary measure in case Ythryn experienced a catastrophe. It was one of a few rare Netherese artifacts that could rewind time (see the \"Secret of the Obelisks\" sidebar). It was damaged during Ythryn's fall and, despite Iriolarthas's best efforts, the demilich could not repair it. Characters who learn about the obelisk in Iriolarthas's study ({@area area Y19q|6a9|x}) know how to activate it (see \"Activating the Obelisk\" below).",
+												"Before Ythryn crashed, Iriolarthas relied on this obelisk as a precautionary measure in case Ythryn experienced a catastrophe. It was one of a few rare Netherese artifacts that could rewind time (see the \"{@area Secret of the Obelisks|6b6|x}\" sidebar). It was damaged during Ythryn's fall and, despite Iriolarthas's best efforts, the demilich could not repair it. Characters who learn about the obelisk in Iriolarthas's study ({@area area Y19q|6a9|x}) know how to activate it (see \"{@area Activating the Obelisk|6b5|x}\" below).",
 												"A character who examines the obelisk and succeeds on a {@dc 10} Intelligence ({@skill Arcana}) check recognizes that the magic runes inscribed on the obelisk represent all eight schools of magic. If the check result exceeds the DC by 5 or more, the character also identifies runes relating to chronomancy, the art of magically manipulating time.",
 												{
 													"type": "entries",
@@ -58787,7 +58787,7 @@
 													"entries": [
 														"To conduct the orchestra through the end of their final symphony, a character must succeed on three consecutive {@dc 15} Charisma ({@skill Performance}) checks made 1 minute apart. A character who knows The Dark Between the Stars gains advantage on each check.",
 														"On the first successful check, the orchestra launches into a hauntingly beautiful performance. If the next check succeeds, listeners experience a falling sensation in the pits of their stomachs, mirroring Ythryn's downward plunge, as the music reaches a crescendo. If the third and final check succeeds, the conductor brings the piece to a satisfying close as the sound of ghostly applause rises from the audience and phantasmal black roses rain down on the musicians, who face the audience and bow before fading into the afterlife. A character who successfully conducts the orchestra gains inspiration.",
-														"On each failed check, the spirits become angry, and their antipathy toward the conductor deals 27 ({@dice 5d10}) psychic damage to each creature in the music hall."
+														"On each failed check, the spirits become angry, and their antipathy toward the conductor deals 27 ({@damage 5d10}) psychic damage to each creature in the music hall."
 													]
 												}
 											]
@@ -59058,7 +59058,7 @@
 							"id": "6e6",
 							"page": 262,
 							"entries": [
-								"If the characters don't stop Auril, her everlasting winter becomes unendurable to most of Icewind Dale's inhabitants. The hostile climate and the scarcity of food force indigenous creatures to migrate southward or die. As go the {@creature reindeer|IDRotF}, so go the Reghed tribesfolk. In time, even the lakes freeze solid, depriving Ten-Towners of the knucklehead trout upon which their survival depends. Within a year or two, Icewind Dale becomes a gods-forsaken wasteland as cold as Stygia. The bitter cold allows Levistus to open portals between Icewind Dale and the sixth layer of the Nine Hells, from which come forth ice devils under the archdevil's command. Knights of the Black Sword who survive to see these events come to pass try to maintain a foothold in the region, though they are opposed by duergar at every turn.",
+								"If the characters don't stop Auril, her everlasting winter becomes unendurable to most of Icewind Dale's inhabitants. The hostile climate and the scarcity of food force indigenous creatures to migrate southward or die. As go the reindeer, so go the Reghed tribesfolk. In time, even the lakes freeze solid, depriving Ten-Towners of the knucklehead trout upon which their survival depends. Within a year or two, Icewind Dale becomes a gods-forsaken wasteland as cold as Stygia. The bitter cold allows Levistus to open portals between Icewind Dale and the sixth layer of the Nine Hells, from which come forth ice devils under the archdevil's command. Knights of the Black Sword who survive to see these events come to pass try to maintain a foothold in the region, though they are opposed by duergar at every turn.",
 								"The ice devils help clear the way for the duergar, who aren't going anywhere unless the characters kill {@creature Xardorok Sunblight|IDRotF} and put an end to his line. Once Ten-Towns is no longer a threat to his supremacy, Xardorok does his utmost to conquer the rest of Icewind Dale. If left unchecked, the duergar become a controlling power in the region. The ice devils, once subservient to Levistus, are dragooned by Asmodeus into helping the duergar turn the Far North into a vassal kingdom secretly under the sway of the Nine Hells."
 							]
 						},

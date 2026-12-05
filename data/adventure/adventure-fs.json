@@ -178,7 +178,7 @@
 											"id": "865",
 											"page": 237,
 											"entries": [
-												"Any creature that comes into contact with the brazier or the fireplace for the first time on its turn, or that starts its turn there, takes 2 ({@dice 1d4}) fire damage."
+												"Any creature that comes into contact with the brazier or the fireplace for the first time on its turn, or that starts its turn there, takes 2 ({@damage 1d4}) fire damage."
 											]
 										},
 										{
@@ -1719,7 +1719,7 @@
 												"Ten empty bedrolls are arranged in a circle around a cold fire pit at the center of this cavern. Chicken bones, empty wine and spirits bottles, and other food waste litters the floor."
 											]
 										},
-										"One of the bedrolls covers the opening of a 10-foot-deep pit trap. The trap can be spotted with a {@dc 10} Wisdom ({@skill Perception}) check. If not spotted, anyone walking across the bedroll falls into the pit, taking 3 ({@dice 1d6}) bludgeoning damage and landing {@condition prone}. A creature that falls into the pit makes enough noise that the bandits in {@area area C2|87a|x} investigate.",
+										"One of the bedrolls covers the opening of a 10-foot-deep pit trap. The trap can be spotted with a {@dc 10} Wisdom ({@skill Perception}) check. If not spotted, anyone walking across the bedroll falls into the pit, taking 3 ({@damage 1d6}) bludgeoning damage and landing {@condition prone}. A creature that falls into the pit makes enough noise that the bandits in {@area area C2|87a|x} investigate.",
 										{
 											"type": "entries",
 											"name": "Treasure",
@@ -1770,7 +1770,7 @@
 											"id": "888",
 											"page": 240,
 											"entries": [
-												"Any creature that enters the area of the fire for the first time on its turn, or that starts its turn there, takes 3 ({@dice 1d6}) fire damage."
+												"Any creature that enters the area of the fire for the first time on its turn, or that starts its turn there, takes 3 ({@damage 1d6}) fire damage."
 											]
 										},
 										{
@@ -1959,7 +1959,7 @@
 												"The sound of wind and the biting cold die down as you enter the yurt. A cold fire pit marks the center of the hide-covered floor. An open crate containing packaged rations and a few other items stands next to the door."
 											]
 										},
-										"Once the characters are settled, Morgo wishes them luck and leaves to prepare for an expedition of her own (see the \"Can You Help Us?\" sidebar). The crate contains 50 days of rations, a 50-foot silk rope, a blanket, a grappling hook, a miner's pick, and a book titled {@i Adventure Sexy: Impress Potential Lovers with Great Deeds} by Scanlan Shorthalt.",
+										"Once the characters are settled, Morgo wishes them luck and leaves to prepare for an expedition of her own (see the \"{@area Can You Help Us?|89a|x}\" sidebar). The crate contains 50 days of rations, a 50-foot silk rope, a blanket, a grappling hook, a miner's pick, and a book titled {@i Adventure Sexy: Impress Potential Lovers with Great Deeds} by Scanlan Shorthalt.",
 										{
 											"type": "inset",
 											"name": "Can You Help Us?",
@@ -3017,7 +3017,7 @@
 											"id": "8c3",
 											"page": 246,
 											"entries": [
-												"These stone chests are locked (see \"{@area Salsvault Features|8a9|x}\" at the beginning of this section) and magically trapped. When a creature makes a failed attempt to pick the chest's lock, or attacks or attempts to force the chest open, the chest shoots a beam of cold energy at the creature. The beam is {@hit 4} to hit and deals 4 ({@dice 1d8}) cold damage on a hit.",
+												"These stone chests are locked (see \"{@area Salsvault Features|8a9|x}\" at the beginning of this section) and magically trapped. When a creature makes a failed attempt to pick the chest's lock, or attacks or attempts to force the chest open, the chest shoots a beam of cold energy at the creature. The beam is {@hit 4} to hit and deals 4 ({@damage 1d8}) cold damage on a hit.",
 												"A character who searches the exterior of either chest and succeeds on a {@dc 13} Wisdom ({@skill Perception}) check finds an archaic Draconic word for \"ice\" carved in tiny letters near the hinges. With a successful {@dc 10} Intelligence ({@skill Arcana}) check, a character senses that the inscription is connected to a trap. Scratching out the inscription with a tool or a weapon causes the trap to stop functioning on that chest.",
 												"Each chest is packed with fine sand, within which are nestled two vials of frigid woe (see the \"{@area Vials of Frigid Woe|890|x}\" sidebar earlier in this adventure)."
 											]
@@ -3028,7 +3028,7 @@
 											"id": "8c4",
 											"page": 246,
 											"entries": [
-												"A character who examines the lever notices spots of faded red paint on it with a successful {@dc 13} Wisdom ({@skill Perception}) check. As an action, a creature can pull the lever down, causing flames to shoot down from the ceiling in {@area area S5|8c7|x}. Even with the door closed, a hiss can be heard in this area when the flames are active. A creature can use an action to push the lever back up, which shuts off the flames. See area S5 for more information on this hazard."
+												"A character who examines the lever notices spots of faded red paint on it with a successful {@dc 13} Wisdom ({@skill Perception}) check. As an action, a creature can pull the lever down, causing flames to shoot down from the ceiling in {@area area S5|8c7|x}. Even with the door closed, a hiss can be heard in this area when the flames are active. A creature can use an action to push the lever back up, which shuts off the flames. See {@area area S5|8c7|x} for more information on this hazard."
 											]
 										},
 										{
@@ -3074,7 +3074,7 @@
 												"The only things to be seen in this room are eight chests built into the floor along the far wall."
 											]
 										},
-										"If the flames are active, each creature that enters this area or starts its turn there must make a {@dc 12} Dexterity saving throw, taking 4 ({@dice 1d8}) fire damage on a failed save, or half as much damage on a successful one.",
+										"If the flames are active, each creature that enters this area or starts its turn there must make a {@dc 12} Dexterity saving throw, taking 4 ({@damage 1d8}) fire damage on a failed save, or half as much damage on a successful one.",
 										"If the flames aren't active, a character who succeeds on a {@dc 13} Wisdom ({@skill Perception}) check notes a faint oily smell in the room and notices pin-sized holes covering the ceiling.",
 										{
 											"type": "entries",
@@ -3234,7 +3234,7 @@
 											"type": "list",
 											"items": [
 												"Each knife is a Tiny construct with 12 ({@dice 5d4}) hit points and a challenge rating of 1/8 (25 XP).",
-												"Instead of a longsword attack, each knife makes a melee attack ({@hit 4} to hit) that deals 3 ({@dice 1d4 + 1}) piercing damage on a hit."
+												"Instead of a longsword attack, each knife makes a melee attack ({@hit 4} to hit) that deals 3 ({@damage 1d4 + 1}) piercing damage on a hit."
 											]
 										},
 										"Old frozen cheese, bread, meat, and produce cover the floor, all well rimed and inedible."
@@ -3313,7 +3313,7 @@
 											]
 										},
 										"The mages of Salsvault stored animated weapons in this room, most of which were destroyed in the crash. Five {@creature Flying Sword||flying swords} lay among the debris, attacking any characters who enter.",
-										"The broken weapons on the floor make this area {@quickref difficult terrain||3}. Any creature that falls {@condition prone} in this room takes 2 ({@dice 1d4}) piercing damage."
+										"The broken weapons on the floor make this area {@quickref difficult terrain||3}. Any creature that falls {@condition prone} in this room takes 2 ({@damage 1d4}) piercing damage."
 									]
 								},
 								{
@@ -3432,7 +3432,7 @@
 											"id": "8f0",
 											"page": 249,
 											"entries": [
-												"A character with a passive Wisdom ({@skill Perception}) score of 11 or higher notices a stone chest built into the floor and submerged in the water against the back wall. The chest is locked (see \"Salsvault Features\" at the beginning of this section)."
+												"A character with a passive Wisdom ({@skill Perception}) score of 11 or higher notices a stone chest built into the floor and submerged in the water against the back wall. The chest is locked (see \"{@area Salsvault Features|8a9|x}\" at the beginning of this section)."
 											]
 										},
 										{
